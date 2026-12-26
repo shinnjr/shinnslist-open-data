@@ -1,0 +1,840 @@
+slug,state,jurisdiction,county_slug,parcel_count,adu_allowed_pct,duplex_allowed_pct,lot_split_pct,upzone_gap_parcels
+baci,MD,BACI,baltimore-city,224313,0.0,14.47,14.47,203756
+baco,MD,BACO,baltimore,278803,0.0,0.12,0.12,195764
+prin,MD,PRIN,prince-george-s,266105,0.0,16.57,16.57,186011
+mont,MD,MONT,montgomery,253235,0.0,4.53,4.53,159166
+columbus,OH,Columbus,franklin,288513,0.0,62.98,62.98,144790
+anne,MD,ANNE,anne-arundel,196029,0.0,24.27,24.27,111888
+fairfax-county,VA,FAIRFAX COUNTY,fairfax,355560,0.0,34.59,34.59,85953
+charlotte,NC,Charlotte,mecklenburg,340163,0.0,23.07,23.07,83115
+harf,MD,HARF,harford,87546,0.0,51.96,51.96,69686
+salt-lake-county,UT,Salt Lake County,salt-lake,341789,0.0,19.5,19.53,57343
+howa,MD,HOWA,howard,102298,0.0,27.77,27.77,56496
+fred,MD,FRED,frederick,85254,0.0,32.81,32.81,53517
+raleigh,NC,Raleigh,wake,147947,0.0,34.4,34.4,49530
+char,MD,CHAR,charles,65156,0.0,25.77,25.77,36768
+district-of-columbia,DC,District of Columbia,district-of-columbia,137295,0.0,36.32,36.32,34387
+providence,RI,Providence,providence,43392,0.0,74.26,74.26,32646
+stma,MD,STMA,st-mary-s,49057,0.0,3.84,3.84,30160
+frederick,MD,FREDERICK,frederick,29288,0.0,41.55,41.55,27508
+alle,MD,ALLE,allegany,24452,0.0,9.97,9.97,22263
+ocean-city,MD,OCEAN CITY,worcester,22666,0.0,61.73,61.73,21732
+mt,MT,MT,yellowstone,123002,0.0,30.01,30.01,21121
+manchester,NH,Manchester,hillsborough,29406,0.0,34.23,34.23,20786
+charleston,WV,Charleston,kanawha,28779,0.0,66.43,66.43,20647
+wash,MD,WASH,washington,41759,0.0,1.6,1.6,20167
+cos,CO,COS,el-paso,173718,0.0,15.8,15.8,17199
+anchorage,AK,Anchorage,anchorage,99600,0.0,25.86,25.86,17092
+rockville,MD,ROCKVILLE,montgomery,17089,0.0,22.16,22.16,16541
+honolulu,HI,Honolulu,honolulu,171760,0.0,6.94,6.94,16165
+new-haven,CT,New Haven,south-central-connecticut-planning-region,26576,0.0,57.71,57.71,15346
+cleveland,OH,Cleveland,cuyahoga,158609,0.0,9.6,9.6,15228
+worc,MD,WORC,worcester,27968,0.0,52.08,52.08,14567
+wico,MD,WICO,wicomico,28198,0.0,5.57,5.57,14130
+hamilton-county,OH,Hamilton County,hamilton,67102,0.0,20.33,20.33,13641
+calv,MD,CALV,calvert,39738,0.0,3.85,3.85,13450
+hagerstown,MD,HAGERSTOWN,washington,14306,0.0,3.22,3.22,13368
+tumwater,WA,Tumwater,thurston,21754,0.0,16.16,16.16,12214
+gaithersburg,MD,GAITHERSBURG,montgomery,14138,0.0,41.23,41.23,11963
+ceci,MD,CECI,cecil,37345,0.0,0.64,0.64,11347
+salisbury,MD,SALISBURY,wicomico,12234,0.0,8.14,8.14,10665
+east-providence,RI,East Providence,providence,15020,0.0,72.06,72.06,10173
+annapolis,MD,ANNAPOLIS,anne-arundel,11757,0.0,66.63,66.63,10107
+cumberland,MD,CUMBERLAND,allegany,10587,0.0,10.44,10.44,9119
+hillsborough,FL,Hillsborough,hillsborough,365657,0.0,3.15,3.15,8981
+buncombe,NC,Buncombe,buncombe,81043,0.0,19.5,19.5,8085
+derry,NH,Derry,rockingham,11559,0.0,3.04,3.04,7551
+unincorporated-thurston-county,WA,Unincorporated Thurston County,thurston,91540,0.0,7.7,7.7,7334
+kauai,HI,Kauai,kauai,24781,0.0,35.1,35.1,7216
+cambridge,MD,CAMBRIDGE,dorchester,7449,0.0,28.59,28.59,7082
+city-of-mansfield,OH,City of Mansfield,richland,24613,0.0,46.65,46.65,6747
+doral,FL,DORAL,miami-dade,14546,0.0,59.33,59.33,6733
+maui,HI,Maui,maui,51034,0.0,28.89,28.89,6681
+ws,NC,WS,forsyth,99644,0.0,6.47,6.47,6451
+woonsocket,RI,Woonsocket,providence,10619,0.0,90.97,90.97,6438
+carr,MD,CARR,carroll,59012,0.0,0.01,0.01,6397
+easton,MD,EASTON,talbot,7556,0.0,18.32,18.32,6090
+springfield,OH,SPRINGFIELD,hamilton,16770,0.0,80.57,80.57,5990
+havre-de-grace,MD,HAVRE DE GRACE,harford,7514,0.0,63.15,63.15,5894
+laurel,MD,LAUREL,prince-george-s,6379,0.0,45.85,45.85,5730
+lacey,WA,Lacey,thurston,43170,0.0,1.6,1.6,5478
+hialeah,FL,HIALEAH,miami-dade,37236,0.0,17.6,17.6,5332
+cincinnati,OH,CINCINNATI,hamilton,63229,0.0,8.26,8.26,5223
+quee,MD,QUEE,queen-anne-s,23777,0.0,15.49,15.49,5111
+olympia,WA,Olympia,thurston,38004,0.0,9.51,9.51,5081
+elkton,MD,ELKTON,cecil,5771,0.0,82.24,82.24,5010
+some,MD,SOME,somerset,13383,0.0,35.84,35.84,4797
+westminster,MD,WESTMINSTER,carroll,6663,0.0,0.77,0.77,4685
+middletown,RI,Middletown,newport,6634,0.0,0.35,0.35,4515
+pawtucket,RI,Pawtucket,providence,18967,0.0,53.46,53.46,4487
+fayette-county,OH,Fayette County,fayette,17136,0.0,7.87,7.87,4175
+belair,MD,BELAIR,harford,4778,0.0,54.04,54.04,4145
+madison-township,OH,Madison Township,richland,7288,0.0,78.9,78.9,4123
+aberdeen,MD,ABERDEEN,harford,6125,0.0,61.52,61.52,3768
+arapahoe-county,CO,Arapahoe County,arapahoe,36932,0.0,15.64,15.64,3741
+brunswick,MD,BRUNSWICK,frederick,3877,0.0,15.81,15.81,3458
+miami-gardens,FL,MIAMI GARDENS,miami-dade,28191,0.0,13.91,13.91,3344
+little-rock,AR,Little Rock,pulaski,16887,0.0,82.82,82.82,3330
+loudoun-county,VA,Loudoun County,loudoun,132540,0.0,3.3,3.3,3240
+laplata,MD,LAPLATA,charles,5027,0.0,25.28,25.28,3208
+epc,CO,EPC,el-paso,80712,0.0,32.91,32.91,3168
+dover,NH,Dover,strafford,8548,0.0,0.8,0.8,3139
+cumberland-ri,RI,Cumberland,providence,14070,0.0,12.19,12.19,3092
+greetp,OH,GREETP,hamilton,23260,0.0,19.76,19.76,3089
+concord,NH,Concord,merrimack,12700,0.0,0.0,0.0,2881
+miami-beach,FL,MIAMI BEACH,miami-dade,9469,0.0,30.74,30.74,2871
+caro,MD,CARO,caroline,11341,0.0,3.76,3.76,2744
+chesapeake-beach,MD,CHESAPEAKE BEACH,calvert,2763,0.0,53.89,53.89,2655
+hopkinton,NH,Hopkinton,merrimack,2766,0.0,79.03,79.03,2597
+barre-town,VT,Barre Town,washington,3563,0.0,0.0,0.0,2563
+frostburg,MD,FROSTBURG,allegany,2693,0.0,62.72,62.72,2551
+goffstown,NH,Goffstown,hillsborough,5746,0.0,22.9,22.9,2533
+yelm,WA,Yelm,thurston,8631,0.0,23.87,23.87,2415
+essex,VT,Essex,chittenden,3678,0.0,65.61,65.61,2413
+burlington,VT,Burlington,chittenden,8506,0.0,2.32,2.32,2376
+cutler-bay,FL,CUTLER BAY,miami-dade,13078,0.0,17.3,17.3,2310
+hampstead,MD,HAMPSTEAD,carroll,2704,0.0,0.0,0.0,2287
+south-burlington,VT,South Burlington,chittenden,5059,0.0,49.81,49.81,2282
+dorc,MD,DORC,dorchester,14433,0.0,5.11,5.11,2233
+fruitland,MD,FRUITLAND,wicomico,2763,0.0,30.11,30.11,2185
+barre-city,VT,Barre City,washington,3337,0.0,61.7,61.7,2059
+north-east,MD,NORTH EAST,cecil,2074,0.0,73.58,73.58,1959
+pocomoke-city,MD,POCOMOKE CITY,worcester,2221,0.0,72.67,72.67,1880
+berlin,MD,BERLIN,worcester,2081,0.0,58.39,58.39,1855
+coral-gables,FL,CORAL GABLES,miami-dade,13255,0.0,13.87,13.87,1839
+charlestown,NH,Charlestown,sullivan,2213,0.0,81.79,81.79,1810
+pembroke,NH,Pembroke,merrimack,2548,0.0,34.18,34.18,1795
+perryville,MD,PERRYVILLE,cecil,1825,0.0,43.62,43.62,1725
+vancouver,WA,Vancouver,clark,41626,0.0,4.62,4.62,1680
+alachua,FL,Alachua,alachua,69435,0.0,9.69,9.69,1670
+central-falls,RI,Central Falls,providence,2843,0.0,77.0,77.0,1662
+indian-head,MD,INDIAN HEAD,charles,1834,0.0,73.06,73.06,1657
+colchester,VT,Colchester,chittenden,5256,0.0,52.91,52.91,1646
+north-hampton,NH,North Hampton,rockingham,1871,0.0,42.44,42.44,1643
+north-miami,FL,NORTH MIAMI,miami-dade,10647,0.0,76.85,76.85,1627
+denton,MD,DENTON,caroline,1958,0.0,0.66,0.66,1624
+crisfield,MD,CRISFIELD,somerset,1894,0.0,59.29,59.29,1616
+leonardtown,MD,LEONARDTOWN,st-mary-s,1891,0.0,62.67,62.67,1605
+deep-creek,MD,DEEP CREEK,garrett,9531,0.0,11.12,11.12,1599
+east-cleveland,OH,East Cleveland,cuyahoga,6839,0.0,22.61,22.61,1546
+delmar,MD,DELMAR,wicomico,1554,0.0,68.92,68.92,1544
+middletown-md,MD,MIDDLETOWN,frederick,1886,0.0,34.46,34.46,1444
+chestertown,MD,CHESTERTOWN,kent,2091,0.0,48.06,48.06,1443
+springfield-vt,VT,Springfield,windsor,3863,0.0,0.0,0.0,1423
+keene,NH,Keene,cheshire,7418,0.0,0.0,0.0,1409
+maderia,OH,MADERIA,hamilton,3815,0.0,74.94,74.94,1352
+manhattan,KS,Manhattan,riley,26219,0.0,19.91,19.91,1333
+hawaii,HI,Hawaii,hawaii,135404,0.0,0.98,0.98,1327
+capitola,CA,Capitola,monterey,4430,0.0,29.68,29.68,1315
+florida-city,FL,FLORIDA CITY,miami-dade,6658,0.0,55.92,55.92,1295
+sykesville,MD,SYKESVILLE,carroll,1693,0.0,13.41,13.41,1271
+garr,MD,GARR,garrett,18639,0.0,0.64,0.64,1241
+mount-airy,MD,MOUNT AIRY,carroll,4102,0.0,30.94,30.94,1188
+hooksett,NH,Hooksett,merrimack,4679,0.0,5.71,5.71,1187
+westernport,MD,WESTERNPORT,allegany,1141,0.0,0.0,0.0,1115
+smithsburg,MD,SMITHSBURG,washington,1104,0.0,0.0,0.0,1095
+strongsville,OH,Strongsville,cuyahoga,17460,0.0,6.27,6.27,1094
+homestead,FL,HOMESTEAD,miami-dade,20719,0.0,69.54,69.54,1073
+richmond,RI,Richmond,washington,3843,0.0,85.58,85.58,1071
+north-beach,MD,NORTH BEACH,calvert,1054,0.0,47.25,47.25,1026
+woodlawn,OH,WOODLAWN,hamilton,1535,0.0,70.36,70.36,1021
+plaistow,NH,Plaistow,rockingham,2612,0.0,0.0,0.0,1020
+emmitsburg,MD,EMMITSBURG,frederick,1095,0.0,47.31,47.31,1018
+mountain-lake-park,MD,MOUNTAIN LAKE PARK,garrett,1018,0.0,3.44,3.44,1015
+princess-anne,MD,PRINCESS ANNE,somerset,1322,0.0,7.41,7.41,989
+snow-hill,MD,SNOW HILL,worcester,1103,0.0,77.33,77.33,976
+city-of-ontario,OH,City of Ontario,richland,3721,0.0,26.15,26.15,973
+georgia,VT,Georgia,franklin,2192,0.0,0.0,0.0,962
+hancock,MD,HANCOCK,washington,1053,0.0,0.0,0.0,957
+federalsburg,MD,FEDERALSBURG,caroline,1159,0.0,47.97,47.97,954
+barton,VT,Barton,orleans,1627,0.0,19.48,19.48,943
+rock-hall,MD,ROCK HALL,kent,1131,0.0,18.74,18.74,927
+milton,VT,Milton,chittenden,4027,0.0,22.99,22.99,926
+franklin,NH,Franklin,merrimack,3458,0.0,24.61,24.61,924
+boonsboro,MD,BOONSBORO,washington,1506,0.0,0.0,0.0,907
+cleveland-heights,OH,Cleveland Heights,cuyahoga,15928,0.0,5.64,5.64,899
+northfield,VT,Northfield,washington,1994,0.0,1.25,1.25,879
+trappe,MD,TRAPPE,talbot,918,0.0,52.29,52.29,877
+norwood,OH,NORWOOD,hamilton,7191,0.0,51.18,51.18,853
+talb,MD,TALB,talbot,12620,0.0,0.0,0.0,848
+fountain,CO,Fountain,el-paso,10801,0.0,72.0,72.0,835
+oakland,MD,OAKLAND,garrett,1164,0.0,36.94,36.94,826
+kent,MD,KENT,kent,9576,0.0,0.08,0.08,807
+centreville,MD,CENTREVILLE,queen-anne-s,1995,0.0,38.55,38.55,770
+manchester-md,MD,MANCHESTER,carroll,2094,0.0,0.0,0.0,761
+windsor,VT,Windsor,windsor,1334,0.0,0.0,0.0,749
+greensboro,MD,GREENSBORO,caroline,881,0.0,15.78,15.78,744
+north-miami-beach,FL,NORTH MIAMI BEACH,miami-dade,8653,0.0,13.2,13.2,742
+charlestown-md,MD,CHARLESTOWN,cecil,861,0.0,86.18,86.18,742
+cl,NC,CL,forsyth,8201,0.0,8.82,8.82,723
+morgantown,WV,Morgantown,monongalia,11578,0.0,11.69,11.69,709
+sycmtp,OH,SYCMTP,hamilton,8476,0.0,8.2,8.2,695
+rocky-river,OH,Rocky River,cuyahoga,6956,0.0,11.6,11.6,678
+randolph,VT,Randolph,orange,2141,0.0,0.0,0.0,660
+st-michaels,MD,ST. MICHAELS,talbot,890,0.0,18.43,18.43,660
+westlake,OH,Westlake,cuyahoga,10214,0.0,6.45,6.45,659
+middlebury,VT,Middlebury,addison,2588,0.0,42.23,42.23,644
+concord-vt,VT,Concord,essex,1010,0.0,0.0,0.0,633
+highgate,VT,Highgate,franklin,1744,0.0,0.0,0.0,626
+williamsport,MD,WILLIAMSPORT,washington,677,0.0,13.0,13.0,622
+tilton,NH,Tilton,belknap,1626,0.0,9.47,9.47,611
+londonderry,VT,Londonderry,windham,1502,0.0,39.81,39.81,598
+marlborough,NH,Marlborough,cheshire,1106,0.0,73.78,73.78,591
+highland-heights,OH,Highland Heights,cuyahoga,3625,0.0,16.28,16.28,590
+ridgely,MD,RIDGELY,caroline,706,0.0,25.07,25.07,590
+waterbury,VT,Waterbury,washington,2297,0.0,0.0,0.0,578
+belmont,NH,Belmont,belknap,4192,0.0,13.72,13.72,575
+hartford,VT,Hartford,windsor,4260,0.0,22.07,22.07,571
+aventura,FL,AVENTURA,miami-dade,1498,0.0,37.85,37.85,567
+enfield,NH,Enfield,grafton,2731,0.0,20.65,20.65,564
+northumberland,NH,Northumberland,coos,1349,0.0,0.0,0.0,561
+swanton,VT,Swanton,franklin,3042,0.0,18.21,18.21,554
+oxford,MD,OXFORD,talbot,643,0.0,49.3,49.3,544
+garfield-heights,OH,Garfield Heights,cuyahoga,12360,0.0,4.32,4.32,534
+fc,NC,FC,forsyth,36295,0.0,1.46,1.46,529
+pittsville,MD,PITTSVILLE,wicomico,817,0.0,64.5,64.5,527
+morristown,VT,Morristown,lamoille,2671,0.0,0.0,0.0,524
+dunbarton,NH,Dunbarton,merrimack,1456,0.0,23.42,23.42,514
+palmer-lake,CO,Palmer Lake,el-paso,1565,0.0,18.15,18.15,511
+collier,FL,Collier,collier,293706,0.0,32.5,40.95,507
+parma,OH,Parma,cuyahoga,30974,0.0,1.61,1.61,499
+killington,VT,Killington,rutland,1636,0.0,30.38,30.38,497
+lockland,OH,LOCKLAND,hamilton,1582,0.0,59.54,59.54,495
+north-royalton,OH,North Royalton,cuyahoga,10053,0.0,10.42,10.42,493
+warner,NH,Warner,merrimack,1804,0.0,56.43,56.43,490
+funkstown,MD,FUNKSTOWN,washington,493,0.0,0.0,0.0,488
+lebanon,NH,Lebanon,grafton,4292,0.0,11.28,11.28,484
+hebron,MD,HEBRON,wicomico,529,0.0,1.89,1.89,482
+londonderry-nh,NH,Londonderry,rockingham,10559,0.0,5.05,5.05,481
+monument,CO,Monument,el-paso,5713,0.0,48.08,48.08,474
+willards,MD,WILLARDS,wicomico,520,0.0,11.73,11.73,473
+bristol,VT,Bristol,addison,1664,0.0,0.0,0.0,451
+miami-lakes,FL,MIAMI LAKES,miami-dade,8107,0.0,17.22,17.22,440
+chesapeake-city,MD,CHESAPEAKE CITY,cecil,438,0.0,35.84,35.84,431
+saint-johnsbury,VT,Saint Johnsbury,caledonia,2939,0.0,14.6,14.6,429
+chichester,NH,Chichester,merrimack,1287,0.0,33.1,33.1,426
+bethel,VT,Bethel,windsor,1157,0.0,0.0,0.0,420
+vergennes,VT,Vergennes,addison,943,0.0,0.0,0.0,415
+manatee,FL,Manatee,manatee,6080,0.0,6.81,6.81,414
+litchfield,NH,Litchfield,hillsborough,2798,0.0,14.55,14.55,407
+brook-park,OH,Brook Park,cuyahoga,7815,0.0,5.13,5.13,401
+ke,NC,KE,forsyth,12369,0.0,3.14,3.14,388
+boscawen,NH,Boscawen,merrimack,1420,0.0,27.11,27.11,385
+grantsville,MD,GRANTSVILLE,garrett,395,0.0,37.47,37.47,371
+symmtp,OH,SYMMTP,hamilton,6027,0.0,6.09,6.09,367
+wa,NC,WA,forsyth,2958,0.0,12.07,12.07,357
+sweetwater,FL,SWEETWATER,miami-dade,2193,0.0,37.03,37.03,354
+queenstown,MD,QUEENSTOWN,queen-anne-s,376,0.0,61.44,61.44,352
+sharptown,MD,SHARPTOWN,wicomico,410,0.0,85.61,85.61,351
+northfield-nh,NH,Northfield,merrimack,1970,0.0,17.72,17.72,349
+union-bridge,MD,UNION BRIDGE,carroll,435,0.0,0.0,0.0,346
+richmond-vt,VT,Richmond,chittenden,1703,0.0,0.0,0.0,334
+port-deposit,MD,PORT DEPOSIT,cecil,498,0.0,30.92,30.92,329
+sharpsburg,MD,SHARPSBURG,washington,322,0.0,0.0,0.0,322
+north-bay-village,FL,NORTH BAY VILLAGE,miami-dade,505,0.0,0.0,0.0,316
+washington-grove,MD,WASHINGTON GROVE,montgomery,331,0.0,0.0,0.0,304
+enosburgh-enosburg-falls,VT,Enosburgh Enosburg Falls,franklin,540,0.0,0.0,0.0,302
+newport,RI,Newport,newport,7554,0.0,3.97,3.97,300
+millington,MD,MILLINGTON,kent,319,0.0,82.13,82.13,297
+bedford,OH,Bedford,cuyahoga,5266,0.0,82.61,82.61,284
+kv,NC,KV,forsyth,281,0.0,100.0,100.0,281
+shelburne,VT,Shelburne,chittenden,2671,0.0,10.48,10.48,280
+galena,MD,GALENA,kent,319,0.0,0.31,0.31,276
+rochester,NH,Rochester,strafford,10585,0.0,3.34,3.34,271
+friendsville,MD,FRIENDSVILLE,garrett,290,0.0,24.83,24.83,262
+loch-lynn-heights,MD,LOCH LYNN HEIGHTS,garrett,263,0.0,11.03,11.03,261
+south-miami,FL,SOUTH MIAMI,miami-dade,3464,0.0,4.33,4.33,259
+betterton,MD,BETTERTON,kent,309,0.0,79.94,79.94,247
+church-hill,MD,CHURCH HILL,queen-anne-s,414,0.0,3.62,3.62,246
+colutp,OH,COLUTP,hamilton,2460,0.0,12.07,12.07,245
+bay-harbor-islands,FL,BAY HARBOR ISLANDS,miami-dade,579,0.0,42.31,42.31,245
+lakewood,OH,Lakewood,cuyahoga,14539,0.0,57.53,57.53,244
+parma-heights,OH,Parma Heights,cuyahoga,6597,0.0,3.56,3.56,235
+bennington,VT,Bennington,bennington,5155,0.0,4.52,4.52,233
+west-miami,FL,WEST MIAMI,miami-dade,1614,0.0,14.44,14.44,233
+sudlersville,MD,SUDLERSVILLE,queen-anne-s,232,0.0,6.9,6.9,232
+warrensville-heights,OH,Warrensville Heights,cuyahoga,4008,0.0,5.76,5.76,231
+exeter,NH,Exeter,rockingham,4196,0.0,55.91,55.91,227
+myersville,MD,MYERSVILLE,frederick,708,0.0,21.75,21.75,222
+solon,OH,Solon,cuyahoga,9261,0.0,2.71,2.71,221
+montpelier,VT,Montpelier,washington,2653,0.0,8.03,8.03,213
+hampton-falls,NH,Hampton Falls,rockingham,1134,0.0,18.43,18.43,209
+euclid,OH,Euclid,cuyahoga,17016,0.0,1.2,1.2,204
+epping,NH,Epping,rockingham,2785,0.0,0.0,0.0,201
+opa-locka,FL,OPA-LOCKA,miami-dade,3739,0.0,16.29,16.29,200
+city-of-shelby,OH,City of Shelby,richland,4823,0.0,50.59,50.59,197
+newmarket,NH,Newmarket,rockingham,2615,0.0,40.27,40.27,191
+clear-spring,MD,CLEAR SPRING,washington,192,0.0,34.9,34.9,188
+shaker-heights,OH,Shaker Heights,cuyahoga,8985,0.0,2.04,2.04,183
+orange,NC,Orange,orange,59303,0.0,0.91,0.91,176
+maple-heights,OH,Maple Heights,cuyahoga,10922,0.0,1.6,1.6,175
+essex-junction,VT,Essex Junction,chittenden,2666,0.0,58.4,58.4,175
+south-euclid,OH,South Euclid,cuyahoga,9086,0.0,1.92,1.92,174
+east-new-market,MD,EAST NEW MARKET,dorchester,344,0.0,50.58,50.58,174
+manchester-vt,VT,Manchester,bennington,2342,0.0,7.39,7.39,173
+vienna,MD,VIENNA,dorchester,240,0.0,8.75,8.75,173
+keedysville,MD,KEEDYSVILLE,washington,489,0.0,0.0,0.0,170
+richmond-heights,OH,Richmond Heights,cuyahoga,3658,0.0,35.48,35.48,167
+starksboro,VT,Starksboro,addison,889,0.0,0.0,0.0,163
+westmoreland,NH,Westmoreland,cheshire,1084,0.0,0.0,0.0,162
+weybridge,VT,Weybridge,addison,441,0.0,0.0,0.0,162
+derby,VT,Derby,orleans,2405,0.0,12.18,12.18,161
+east-montpelier,VT,East Montpelier,washington,1221,0.0,10.07,10.07,157
+jay,VT,Jay,orleans,680,0.0,0.0,0.0,153
+monkton,VT,Monkton,addison,1027,0.0,0.0,0.0,150
+claremont,NH,Claremont,sullivan,5190,0.0,4.51,4.51,149
+le,NC,LE,forsyth,6613,0.0,2.21,2.21,146
+north-olmsted,OH,North Olmsted,cuyahoga,11300,0.0,1.28,1.28,145
+jackson-township,OH,Jackson Township,richland,1628,0.0,36.43,36.43,145
+ryegate,VT,Ryegate,caledonia,738,0.0,0.0,0.0,142
+portsmouth,NH,Portsmouth,rockingham,6257,0.0,2.21,2.21,138
+accident,MD,ACCIDENT,garrett,210,0.0,26.19,26.19,138
+cornwall,VT,Cornwall,addison,705,0.0,0.0,0.0,135
+milton-nh,NH,Milton,strafford,2434,0.0,0.0,0.0,134
+moretown,VT,Moretown,washington,974,0.0,13.76,13.76,134
+olmsted-falls,OH,Olmsted Falls,cuyahoga,3129,0.0,4.25,4.25,133
+brandon,VT,Brandon,rutland,2029,0.0,0.0,0.0,133
+new-market,MD,NEW MARKET,frederick,660,0.0,20.91,20.91,133
+brattleboro,VT,Brattleboro,windham,3902,0.0,3.36,3.36,131
+burke,VT,Burke,caledonia,1110,0.0,11.8,11.8,131
+bakersfield,VT,Bakersfield,franklin,759,0.0,0.0,0.0,130
+mardela-springs,MD,MARDELA SPRINGS,wicomico,233,0.0,55.79,55.79,130
+westford,VT,Westford,chittenden,982,0.0,13.03,13.03,128
+bratenahl,OH,Bratenahl,cuyahoga,615,0.0,52.52,52.52,127
+sunny-isles-beach,FL,SUNNY ISLES BEACH,miami-dade,721,0.0,21.64,21.64,126
+preston,MD,PRESTON,caroline,371,0.0,33.69,33.69,125
+danville,VT,Danville,caledonia,1615,0.0,0.99,0.99,124
+laytonsville,MD,LAYTONSVILLE,montgomery,317,0.0,59.94,59.94,124
+new-shoreham,RI,New Shoreham,washington,2161,0.0,5.69,5.69,123
+medley,FL,MEDLEY,miami-dade,973,0.0,12.64,12.64,123
+seabrook,NH,Seabrook,rockingham,2452,0.0,4.93,4.93,121
+rye-beach-village-district,NH,Rye Beach Village District,rockingham,191,0.0,0.0,0.0,121
+goldsboro,MD,GOLDSBORO,caroline,124,0.0,0.0,0.0,119
+sunapee,NH,Sunapee,sullivan,3200,0.0,3.5,3.5,112
+north-bend,OH,North Bend,hamilton,760,0.0,31.97,31.97,111
+pinecrest,FL,PINECREST,miami-dade,5663,0.0,4.29,4.29,110
+brentwood,NH,Brentwood,rockingham,1643,0.0,6.39,6.39,105
+salisbury-vt,VT,Salisbury,addison,698,0.0,0.0,0.0,97
+smithfield,RI,Smithfield,providence,7381,0.0,1.29,1.29,95
+whiting,VT,Whiting,addison,227,0.0,0.0,0.0,94
+barclay,MD,BARCLAY,queen-anne-s,106,0.0,18.87,18.87,94
+tenino,WA,Tenino,thurston,1923,0.0,14.46,14.46,92
+ripton,VT,Ripton,addison,477,0.0,0.0,0.0,92
+st-johns,FL,St. Johns,st-johns,152322,0.0,61.28,61.28,91
+middlesex,VT,Middlesex,washington,939,0.0,0.53,0.53,91
+north-smithfield,RI,North Smithfield,providence,4694,0.0,1.87,1.87,88
+fairview-park,OH,Fairview Park,cuyahoga,6266,0.0,1.39,1.39,87
+bedford-heights,OH,Bedford Heights,cuyahoga,3324,0.0,42.0,42.0,87
+saint-george,VT,Saint George,chittenden,246,0.0,0.0,0.0,86
+highland-hills,OH,Highland Hills,cuyahoga,206,0.0,41.75,41.75,86
+lincoln,RI,Lincoln,providence,7335,0.0,1.16,1.16,85
+berea,OH,Berea,cuyahoga,7278,0.0,1.17,1.17,85
+fairlee,VT,Fairlee,orange,679,0.0,12.52,12.52,85
+dorset,VT,Dorset,bennington,1583,0.0,5.31,5.31,84
+seven-hills,OH,Seven Hills,cuyahoga,5484,0.0,2.35,2.35,81
+brookeville,MD,BROOKEVILLE,montgomery,80,0.0,2.5,2.5,80
+carmel-bts,CA,Carmel BTS,monterey,3267,0.0,2.42,2.42,79
+secretary,MD,SECRETARY,dorchester,285,0.0,99.3,99.3,79
+hillsboro,MD,HILLSBORO,caroline,78,0.0,55.13,55.13,77
+plymouth,NH,Plymouth,grafton,2123,0.0,3.58,3.58,76
+ferrisburgh,VT,Ferrisburgh,addison,1501,0.0,5.0,5.0,75
+berlin-vt,VT,Berlin,washington,1309,0.0,5.73,5.73,75
+miami-springs,FL,MIAMI SPRINGS,miami-dade,3892,0.0,0.0,0.0,74
+marydel,MD,MARYDEL,caroline,71,0.0,30.99,30.99,71
+newbury,VT,Newbury,orange,1683,0.0,16.22,16.22,69
+middleburg-heights,OH,Middleburg Heights,cuyahoga,5848,0.0,14.53,14.53,68
+richford,VT,Richford,franklin,1192,0.0,5.54,5.54,66
+mayfield-heights,OH,Mayfield Heights,cuyahoga,5742,0.0,1.06,1.06,61
+brooklyn,OH,Brooklyn,cuyahoga,4135,0.0,1.43,1.43,59
+henderson,MD,HENDERSON,caroline,63,0.0,26.98,26.98,59
+manitou,CO,Manitou,el-paso,2800,0.0,0.0,0.0,57
+beachwood,OH,Beachwood,cuyahoga,3629,0.0,1.54,1.54,56
+east-greenwich,RI,East Greenwich,kent,4860,0.0,1.11,1.11,54
+key-biscayne,FL,KEY BISCAYNE,miami-dade,1505,0.0,9.24,9.24,54
+chester,VT,Chester,windsor,1964,0.0,2.7,2.7,53
+new-castle,NH,New Castle,rockingham,591,0.0,26.23,26.23,53
+waltham,VT,Waltham,addison,209,0.0,23.92,23.92,53
+university-heights,OH,University Heights,cuyahoga,4428,0.0,1.08,1.08,48
+bow,NH,Bow,merrimack,3164,0.0,1.52,1.52,48
+village-of-lexington,OH,Village of Lexington,richland,2244,0.0,34.63,34.63,47
+rye,NH,Rye,rockingham,2764,0.0,1.66,1.66,46
+orange-oh,OH,Orange,cuyahoga,1429,0.0,3.15,3.15,45
+miami-shores,FL,MIAMI SHORES,miami-dade,3399,0.0,2.35,2.35,42
+harrtp,OH,HARRTP,hamilton,1818,0.0,3.63,3.63,42
+new-durham,NH,New Durham,strafford,2281,0.0,1.62,1.62,37
+candia,NH,Candia,rockingham,1881,0.0,1.91,1.91,36
+greenland,NH,Greenland,rockingham,1629,0.0,2.21,2.21,36
+green-mountain-falls,CO,Green Mountain Falls,el-paso,623,0.0,6.58,6.58,35
+orwell,VT,Orwell,addison,725,0.0,0.0,0.0,34
+hialeah-gardens,FL,HIALEAH GARDENS,miami-dade,3190,0.0,5.08,5.08,33
+new-hampton,NH,New Hampton,belknap,1707,0.0,1.82,1.82,31
+hollis,NH,Hollis,hillsborough,3515,0.0,0.83,0.83,29
+hardwick,VT,Hardwick,caledonia,1533,0.0,1.89,1.89,29
+bal-harbour,FL,BAL HARBOUR,miami-dade,259,0.0,72.59,72.59,29
+raymond,NH,Raymond,rockingham,4324,0.0,0.65,0.65,28
+fairfax,VT,Fairfax,franklin,2008,0.0,1.39,1.39,28
+woodstock-town,VT,Woodstock Town,windsor,1554,0.0,0.06,0.06,26
+chelsea,VT,Chelsea,orange,910,0.0,2.75,2.75,25
+biscayne-park,FL,BISCAYNE PARK,miami-dade,1078,0.0,40.26,40.26,24
+palmetto-bay,FL,PALMETTO BAY,miami-dade,7751,0.0,2.89,2.89,23
+fair-haven,VT,Fair Haven,rutland,1325,0.0,1.66,1.66,22
+chagrin-falls,OH,Chagrin Falls,cuyahoga,1735,0.0,1.21,1.21,21
+south-kingstown,RI,South Kingstown,washington,12368,0.0,0.15,0.15,18
+village-of-plymouth,OH,Village of Plymouth,richland,1151,0.0,68.46,68.46,17
+bennington-landgrove,VT,Bennington Landgrove,bennington,241,0.0,7.05,7.05,17
+durham,NH,Durham,strafford,2395,0.0,0.67,0.67,16
+la-plata,MD,LA PLATA,charles,18,0.0,50.0,50.0,16
+littleton,NH,Littleton,grafton,3402,0.0,0.44,0.44,15
+williston,VT,Williston,chittenden,3160,0.0,0.44,0.44,14
+nvcog,CT,NVCOG,naugatuck-valley-planning-region,2292,0.0,0.61,0.61,14
+lyndhurst,OH,Lyndhurst,cuyahoga,6078,0.0,0.2,0.2,12
+olmsted-township,OH,Olmsted Township,cuyahoga,4268,0.0,0.26,0.26,11
+brecksville,OH,Brecksville,cuyahoga,5294,0.0,0.19,0.19,10
+virginia-gardens,FL,VIRGINIA GARDENS,miami-dade,565,0.0,1.77,1.77,10
+north-randall,OH,North Randall,cuyahoga,242,0.0,4.13,4.13,10
+newburgh-heights,OH,Newburgh Heights,cuyahoga,894,0.0,1.01,1.01,9
+bolton,VT,Bolton,chittenden,484,0.0,1.86,1.86,9
+independence,OH,Independence,cuyahoga,3824,0.0,0.21,0.21,8
+new-york-city,NY,New York City,nassau,80,0.0,10.0,10.0,8
+mayfield,OH,Mayfield,cuyahoga,1324,0.0,0.53,0.53,7
+columbia,OH,COLUMBIA,hamilton,7,0.0,100.0,100.0,7
+bay-village,OH,Bay Village,cuyahoga,6534,0.0,0.09,0.09,6
+queen-anne,MD,QUEEN ANNE,queen-anne-s,111,0.0,5.41,5.41,6
+charlestown-ri,RI,Charlestown,washington,5962,0.0,0.07,0.07,4
+bradford-town,VT,Bradford Town,orange,1343,0.0,0.3,0.3,4
+boston,MA,Boston,suffolk,98424,0.0,2.87,2.87,3
+arlington-county,VA,Arlington County,arlington,38737,0.0,12.97,12.97,3
+oakwood,OH,Oakwood,cuyahoga,2039,0.0,0.15,0.15,3
+bristol-ri,RI,Bristol,bristol,8289,0.0,0.22,0.22,2
+moreland-hills,OH,Moreland Hills,cuyahoga,1647,0.0,0.12,0.12,2
+shoreham,VT,Shoreham,addison,681,0.0,0.0,0.0,2
+broadview-heights,OH,Broadview Heights,cuyahoga,6620,0.0,0.02,0.02,1
+miamtp,OH,MIAMTP,hamilton,4866,0.0,16.32,16.32,1
+stratham,NH,Stratham,rockingham,2435,0.0,0.04,0.04,1
+stockbridge,VT,Stockbridge,windsor,979,0.0,0.1,0.1,1
+quonset,RI,Quonset,washington,290,0.0,0.34,0.34,1
+woodmere,OH,Woodmere,cuyahoga,288,0.0,0.35,0.35,1
+unincorporated,FL,UNINCORPORATED,miami-dade,302174,0.0,0.0,0.0,0
+brevard,FL,Brevard,brevard,129764,0.0,23.27,23.27,0
+madison,WI,Madison,dane,81871,0.0,0.0,0.0,0
+johnston,NC,Johnston,johnston,76395,0.0,8.13,8.13,0
+miami,FL,MIAMI,miami-dade,66648,0.0,0.0,0.0,0
+wake-county,NC,Wake County,wake,60272,0.0,0.0,0.0,0
+alexandria,VA,Alexandria,alexandria,47355,0.0,6.38,6.38,0
+warwick,RI,Warwick,kent,37814,0.0,0.0,0.0,0
+cranston,RI,Cranston,providence,31771,0.0,0.0,0.0,0
+hartford-ct,CT,Hartford,capitol-planning-region,28349,0.0,0.0,0.0,0
+colerain,OH,COLERAIN,hamilton,26635,0.0,0.0,0.0,0
+cabarrus,NC,Cabarrus,cabarrus,24037,0.0,0.0,0.0,0
+nashua,NH,Nashua,hillsborough,20539,0.0,0.0,0.0,0
+anderson,OH,ANDERSON,hamilton,19648,0.0,0.81,0.81,0
+coventry,RI,Coventry,kent,12984,0.0,0.0,0.0,0
+lacey-or,OR,Lacey,columbia,11824,0.0,0.0,0.0,0
+westerly,RI,Westerly,washington,11782,0.0,0.0,0.0,0
+unincorporated-thurston-county-or,OR,Unincorporated Thurston County,columbia,11702,0.0,0.0,0.0,0
+johnston-ri,RI,Johnston,providence,11600,0.0,0.0,0.0,0
+north-kingstown,RI,North Kingstown,washington,11290,0.0,0.0,0.0,0
+north-providence,RI,North Providence,providence,10504,0.0,0.0,0.0,0
+salem,NH,Salem,rockingham,10378,0.0,0.0,0.0,0
+narragansett,RI,Narragansett,washington,10092,0.0,0.0,0.0,0
+west-warwick,RI,West Warwick,kent,9777,0.0,0.0,0.0,0
+vancouver-or,OR,Vancouver,columbia,9476,0.0,0.0,0.0,0
+olympia-or,OR,Olympia,columbia,9443,0.0,0.0,0.0,0
+portsmouth-ri,RI,Portsmouth,newport,8368,0.0,0.0,0.0,0
+merrimack,NH,Merrimack,hillsborough,8170,0.0,0.0,0.0,0
+tiverton,RI,Tiverton,newport,7591,0.0,0.0,0.0,0
+bedford-nh,NH,Bedford,hillsborough,7326,0.0,0.0,0.0,0
+town-of-herndon,VA,TOWN OF HERNDON,fairfax,7314,0.0,0.0,0.0,0
+hudson,NH,Hudson,hillsborough,7177,0.0,26.84,26.84,0
+barrington,RI,Barrington,bristol,6572,0.0,0.0,0.0,0
+hampton,NH,Hampton,rockingham,6537,0.0,0.0,0.0,0
+laconia,NH,Laconia,belknap,6460,0.0,0.0,0.0,0
+burrillville,RI,Burrillville,providence,6285,0.0,0.0,0.0,0
+forest-park,OH,FOREST PARK,hamilton,6177,0.0,83.49,83.49,0
+town-of-vienna,VA,TOWN OF VIENNA,fairfax,6076,0.0,0.0,0.0,0
+meredith,NH,Meredith,belknap,5791,0.0,0.0,0.0,0
+rutland-city,VT,Rutland City,rutland,5744,0.0,0.0,0.0,0
+windham,NH,Windham,rockingham,5677,0.0,0.0,0.0,0
+tumwater-or,OR,Tumwater,columbia,5471,0.0,0.0,0.0,0
+pelham,NH,Pelham,hillsborough,5400,0.0,0.0,0.0,0
+alton,NH,Alton,belknap,5130,0.0,0.0,0.0,0
+glocester,RI,Glocester,providence,4986,0.0,7.72,7.72,0
+barrington-nh,NH,Barrington,strafford,4939,0.0,0.0,0.0,0
+milford,NH,Milford,hillsborough,4766,0.0,0.0,0.0,0
+scituate,RI,Scituate,providence,4692,0.0,0.0,0.0,0
+amherst,NH,Amherst,hillsborough,4687,0.0,0.0,0.0,0
+montgomery,OH,MONTGOMERY,hamilton,4569,0.0,0.0,0.0,0
+berlin-nh,NH,Berlin,coos,4396,0.0,15.61,15.61,0
+ks,KS,KS,riley,4323,0.0,74.83,74.83,0
+weare,NH,Weare,hillsborough,4318,0.0,0.0,0.0,0
+gilford,NH,Gilford,belknap,4225,0.0,0.0,0.0,0
+warren,RI,Warren,bristol,4215,0.0,0.0,0.0,0
+springdale,OH,SPRINGDALE,hamilton,4020,0.0,11.02,11.02,0
+washington-township,OH,Washington Township,richland,3894,0.0,4.31,4.31,0
+hopkinton-ri,RI,Hopkinton,washington,3784,0.0,0.0,0.0,0
+cheviot,OH,CHEVIOT,hamilton,3670,0.0,0.0,0.0,0
+hillsborough-nh,NH,Hillsborough,hillsborough,3645,0.0,0.0,0.0,0
+jamestown,RI,Jamestown,newport,3612,0.0,0.0,0.0,0
+hampstead-nh,NH,Hampstead,rockingham,3469,0.0,0.0,0.0,0
+barnstead,NH,Barnstead,belknap,3437,0.0,0.0,0.0,0
+little-compton,RI,Little Compton,newport,3385,0.0,0.0,0.0,0
+somersworth,NH,Somersworth,strafford,3347,0.0,1.49,1.49,0
+mifflin-township,OH,Mifflin Township,richland,3322,0.0,3.13,3.13,0
+swanzey,NH,Swanzey,cheshire,3306,0.0,0.0,0.0,0
+gilmanton,NH,Gilmanton,belknap,3162,0.0,0.0,0.0,0
+atkinson,NH,Atkinson,rockingham,3118,0.0,0.0,0.0,0
+exeter-ri,RI,Exeter,washington,3111,0.0,0.0,0.0,0
+saint-albans-town,VT,Saint Albans Town,franklin,3074,0.0,0.0,0.0,0
+newport-nh,NH,Newport,sullivan,3056,0.0,7.1,7.1,0
+farmington,NH,Farmington,strafford,3027,0.0,0.0,0.0,0
+wilmington,VT,Wilmington,windham,3006,0.0,0.0,0.0,0
+springfield-township,OH,Springfield Township,richland,2974,0.0,0.13,0.13,0
+stowe-town,VT,Stowe Town,lamoille,2966,0.0,0.0,0.0,0
+bristol-nh,NH,Bristol,grafton,2947,0.0,0.0,0.0,0
+peterborough,NH,Peterborough,hillsborough,2927,0.0,0.0,0.0,0
+pepper-pike,OH,Pepper Pike,cuyahoga,2922,0.0,0.0,0.0,0
+kingston,NH,Kingston,rockingham,2910,0.0,0.0,0.0,0
+hanover,NH,Hanover,grafton,2872,0.0,0.0,0.0,0
+rindge,NH,Rindge,cheshire,2837,0.0,0.0,0.0,0
+northwood,NH,Northwood,rockingham,2820,0.0,0.0,0.0,0
+campton,NH,Campton,grafton,2749,0.0,0.0,0.0,0
+nottingham,NH,Nottingham,rockingham,2741,0.0,0.0,0.0,0
+sandown,NH,Sandown,rockingham,2598,0.0,0.0,0.0,0
+loudon,NH,Loudon,merrimack,2553,0.0,0.0,0.0,0
+new-london,NH,New London,merrimack,2545,0.0,43.65,53.75,0
+thornton,NH,Thornton,grafton,2510,0.0,0.0,0.0,0
+new-boston,NH,New Boston,hillsborough,2504,0.0,0.0,0.0,0
+west-greenwich,RI,West Greenwich,kent,2501,0.0,0.0,0.0,0
+canaan,NH,Canaan,grafton,2495,0.0,0.0,0.0,0
+chesterfield,NH,Chesterfield,cheshire,2495,0.0,0.0,0.0,0
+jaffrey,NH,Jaffrey,cheshire,2491,0.0,0.0,0.0,0
+auburn,NH,Auburn,rockingham,2450,0.0,12.29,12.29,0
+yelm-or,OR,Yelm,columbia,2430,0.0,0.0,0.0,0
+strafford,NH,Strafford,strafford,2402,0.0,0.0,0.0,0
+deerfield,NH,Deerfield,rockingham,2400,0.0,0.0,0.0,0
+newbury-nh,NH,Newbury,merrimack,2393,0.0,0.0,0.0,0
+pittsburg,NH,Pittsburg,coos,2359,0.0,0.0,0.0,0
+castleton,VT,Castleton,rutland,2329,0.0,0.0,0.0,0
+epsom,NH,Epsom,merrimack,2308,0.0,0.0,0.0,0
+brookline,NH,Brookline,hillsborough,2291,0.0,0.0,0.0,0
+foster,RI,Foster,providence,2276,0.0,0.0,0.0,0
+haverhill,NH,Haverhill,grafton,2238,0.0,0.0,0.0,0
+winchester,NH,Winchester,cheshire,2233,0.0,0.0,0.0,0
+lyndon,VT,Lyndon,caledonia,2224,0.0,0.0,0.0,0
+new-ipswich,NH,New Ipswich,hillsborough,2217,0.0,0.0,0.0,0
+bethlehem,NH,Bethlehem,grafton,2215,0.0,0.0,0.0,0
+dover-vt,VT,Dover,windham,2209,0.0,0.0,0.0,0
+sanbornton,NH,Sanbornton,belknap,2190,0.0,0.0,0.0,0
+crosby,OH,CROSBY,hamilton,2175,0.0,0.0,0.0,0
+lincoln-nh,NH,Lincoln,grafton,2172,0.0,0.0,0.0,0
+grantham,NH,Grantham,sullivan,2146,0.0,0.0,0.0,0
+rockingham,VT,Rockingham,windham,2146,0.0,0.0,0.0,0
+saint-albans-city,VT,Saint Albans City,franklin,2141,0.0,0.0,0.0,0
+jericho,VT,Jericho,chittenden,2104,0.0,0.0,0.0,0
+stoddard,NH,Stoddard,cheshire,2061,0.0,0.0,0.0,0
+chester-nh,NH,Chester,rockingham,2044,0.0,0.0,0.0,0
+washington,NH,Washington,sullivan,2039,0.0,0.0,0.0,0
+newport-city,VT,Newport City,orleans,2011,0.0,0.0,0.0,0
+fremont,NH,Fremont,rockingham,1949,0.0,0.0,0.0,0
+henniker,NH,Henniker,merrimack,1922,0.0,0.0,0.0,0
+ludlow-town,VT,Ludlow Town,windsor,1914,0.0,0.0,0.0,0
+warren-vt,VT,Warren,washington,1907,0.0,0.0,0.0,0
+wilton,NH,Wilton,hillsborough,1884,0.0,0.0,0.0,0
+fitzwilliam,NH,Fitzwilliam,cheshire,1879,0.0,0.0,0.0,0
+hinesburg,VT,Hinesburg,chittenden,1871,0.0,1.39,1.39,0
+newton,NH,Newton,rockingham,1852,0.0,0.0,0.0,0
+charlotte-vt,VT,Charlotte,chittenden,1850,0.0,0.0,0.0,0
+shaftsbury,VT,Shaftsbury,bennington,1821,0.0,0.0,0.0,0
+antrim,NH,Antrim,hillsborough,1818,0.0,0.0,0.0,0
+pittsfield,NH,Pittsfield,merrimack,1816,0.0,0.0,0.0,0
+troy-township,OH,Troy Township,richland,1778,0.0,3.09,3.09,0
+winhall,VT,Winhall,bennington,1763,0.0,0.0,0.0,0
+hinsdale,NH,Hinsdale,cheshire,1741,0.0,0.0,0.0,0
+holderness,NH,Holderness,grafton,1734,0.0,0.0,0.0,0
+whitefield,NH,Whitefield,coos,1727,0.0,0.0,0.0,0
+colebrook,NH,Colebrook,coos,1716,0.0,0.0,0.0,0
+poultney,VT,Poultney,rutland,1709,0.0,0.0,0.0,0
+danville-nh,NH,Danville,rockingham,1656,0.0,0.0,0.0,0
+winooski,VT,Winooski,chittenden,1656,0.0,0.0,0.0,0
+alexandria-nh,NH,Alexandria,grafton,1650,0.0,0.0,0.0,0
+monroe-township,OH,Monroe Township,richland,1649,0.0,0.0,0.0,0
+lee,NH,Lee,strafford,1646,0.0,0.0,0.0,0
+walpole,NH,Walpole,cheshire,1625,0.0,0.0,0.0,0
+sutton,NH,Sutton,merrimack,1621,0.0,0.0,0.0,0
+westminster-vt,VT,Westminster,windham,1610,0.0,0.0,0.0,0
+norwich,VT,Norwich,windsor,1599,0.0,0.0,0.0,0
+canterbury,NH,Canterbury,merrimack,1585,0.0,0.0,0.0,0
+weathersfield,VT,Weathersfield,windsor,1583,0.0,0.0,0.0,0
+pownal,VT,Pownal,bennington,1537,0.0,0.0,0.0,0
+gorham,NH,Gorham,coos,1525,0.0,0.0,0.0,0
+andover,NH,Andover,merrimack,1524,0.0,0.0,0.0,0
+thetford,VT,Thetford,orange,1494,0.0,0.0,0.0,0
+grafton,NH,Grafton,grafton,1478,0.0,0.0,0.0,0
+pittsford,VT,Pittsford,rutland,1469,0.0,0.0,0.0,0
+alstead,NH,Alstead,cheshire,1414,0.0,0.0,0.0,0
+underhill,VT,Underhill,chittenden,1404,0.0,0.0,0.0,0
+arlington,VT,Arlington,bennington,1388,0.0,0.0,0.0,0
+bradford,NH,Bradford,merrimack,1384,0.0,0.0,0.0,0
+bridgewater,NH,Bridgewater,grafton,1372,0.0,0.0,0.0,0
+webster,NH,Webster,merrimack,1371,0.0,0.0,0.0,0
+stewartstown,NH,Stewartstown,coos,1336,0.0,0.0,0.0,0
+middleton,NH,Middleton,strafford,1333,0.0,0.0,0.0,0
+surfside,FL,SURFSIDE,miami-dade,1330,0.0,0.0,0.0,0
+plainfield,NH,Plainfield,sullivan,1330,0.0,0.0,0.0,0
+milan,NH,Milan,coos,1306,0.0,0.0,0.0,0
+rumney,NH,Rumney,grafton,1303,0.0,0.0,0.0,0
+lisbon,NH,Lisbon,grafton,1300,0.0,0.0,0.0,0
+allenstown,NH,Allenstown,merrimack,1292,0.0,0.0,15.79,0
+franconia,NH,Franconia,grafton,1281,0.0,0.0,0.0,0
+deering,NH,Deering,hillsborough,1258,0.0,0.0,0.0,0
+gates-mills,OH,Gates Mills,cuyahoga,1257,0.0,0.0,0.0,0
+carroll,NH,Carroll,coos,1251,0.0,22.06,22.06,0
+village-of-bellville,OH,Village of Bellville,richland,1245,0.0,3.29,3.29,0
+grand-isle,VT,Grand Isle,grand-isle,1239,0.0,0.0,0.0,0
+barnet,VT,Barnet,caledonia,1217,0.0,0.0,0.0,0
+newfane,VT,Newfane,windham,1216,0.0,0.0,0.0,0
+clarendon,VT,Clarendon,rutland,1209,0.0,0.0,0.0,0
+hancock-nh,NH,Hancock,hillsborough,1202,0.0,0.0,0.0,0
+springfield-nh,NH,Springfield,sullivan,1202,0.0,0.0,0.0,0
+woodstock,NH,Woodstock,grafton,1190,0.0,0.0,0.0,0
+hyde-park-town,VT,Hyde Park Town,lamoille,1187,0.0,0.0,0.0,0
+rainier,WA,Rainier,thurston,1183,0.0,0.0,0.0,0
+mountain-lakes-village-district,NH,Mountain Lakes Village District,grafton,1182,0.0,0.0,0.0,0
+weller-township,OH,Weller Township,richland,1181,0.0,0.0,0.0,0
+whitingham,VT,Whitingham,windham,1172,0.0,0.0,0.0,0
+wallingford,VT,Wallingford,rutland,1171,0.0,0.0,0.0,0
+ashland,NH,Ashland,grafton,1166,0.0,0.0,0.0,0
+mont-vernon,NH,Mont Vernon,hillsborough,1155,0.0,0.0,0.0,0
+jefferson,NH,Jefferson,coos,1152,0.0,0.0,0.0,0
+calais,VT,Calais,washington,1142,0.0,0.0,0.0,0
+cornish,NH,Cornish,sullivan,1138,0.0,0.0,0.0,0
+plymouth-vt,VT,Plymouth,windsor,1135,0.0,0.0,0.0,0
+danbury,NH,Danbury,merrimack,1134,0.0,0.0,0.0,0
+bath,NH,Bath,grafton,1126,0.0,0.0,0.0,0
+south-hero,VT,South Hero,grand-isle,1121,0.0,0.0,0.0,0
+rollinsford,NH,Rollinsford,strafford,1115,0.0,0.0,0.0,0
+lyme,NH,Lyme,grafton,1114,0.0,0.0,0.0,0
+dublin,NH,Dublin,cheshire,1095,0.0,0.0,0.0,0
+unity,NH,Unity,sullivan,1094,0.0,0.0,0.0,0
+brighton,VT,Brighton,essex,1089,0.0,0.0,0.0,0
+troy,NH,Troy,cheshire,1087,0.0,0.0,0.0,0
+acworth,NH,Acworth,sullivan,1084,0.0,0.0,0.0,0
+franklin-township,OH,Franklin Township,richland,1082,0.0,0.0,0.0,0
+lempster,NH,Lempster,sullivan,1079,0.0,0.0,0.0,0
+fayston,VT,Fayston,washington,1075,0.0,0.0,0.0,0
+francestown,NH,Francestown,hillsborough,1071,0.0,0.0,0.0,0
+wardsboro,VT,Wardsboro,windham,1069,0.0,0.0,0.0,0
+troy-vt,VT,Troy,orleans,1055,0.0,0.0,0.0,0
+fairfield,VT,Fairfield,franklin,1051,0.0,0.0,0.0,0
+west-rutland,VT,West Rutland,rutland,1044,0.0,0.0,0.0,0
+waitsfield,VT,Waitsfield,washington,1043,0.0,0.0,0.0,0
+columbia-nh,NH,Columbia,coos,1037,0.0,0.0,0.0,0
+greenville,NH,Greenville,hillsborough,1032,0.0,0.0,0.0,0
+dummerston,VT,Dummerston,windham,1029,0.0,0.0,0.0,0
+putney,VT,Putney,windham,1022,0.0,0.0,0.0,0
+north-hero,VT,North Hero,grand-isle,1021,0.0,0.0,0.0,0
+richmond-nh,NH,Richmond,cheshire,1019,0.0,0.0,0.0,0
+franklin-vt,VT,Franklin,franklin,1016,0.0,0.0,0.0,0
+woodbury,VT,Woodbury,washington,1013,0.0,0.0,0.0,0
+kensington,NH,Kensington,rockingham,1009,0.0,0.0,0.0,0
+lyndeborough,NH,Lyndeborough,hillsborough,1009,0.0,0.0,0.0,0
+orford,NH,Orford,grafton,1003,0.0,0.0,0.0,0
+warren-nh,NH,Warren,grafton,996,0.0,0.0,0.0,0
+greenfield,NH,Greenfield,hillsborough,993,0.0,0.0,0.0,0
+center-harbor,NH,Center Harbor,belknap,991,0.0,0.0,0.0,0
+cabot,VT,Cabot,washington,991,0.0,0.0,0.0,0
+wolcott,VT,Wolcott,lamoille,987,0.0,0.0,0.0,0
+rochester-vt,VT,Rochester,windsor,975,0.0,0.0,0.0,0
+harrisville,NH,Harrisville,cheshire,970,0.0,0.0,0.0,0
+dalton,NH,Dalton,coos,969,0.0,0.0,0.0,0
+greensboro-vt,VT,Greensboro,orleans,965,0.0,0.0,0.0,0
+newport-town,VT,Newport Town,orleans,959,0.0,0.0,0.0,0
+salisbury-nh,NH,Salisbury,merrimack,958,0.0,0.0,0.0,0
+new-haven-vt,VT,New Haven,addison,955,0.0,0.0,0.0,0
+huntington,VT,Huntington,chittenden,951,0.0,0.0,0.0,0
+montgomery-vt,VT,Montgomery,franklin,948,0.0,0.0,0.0,0
+east-kingston,NH,East Kingston,rockingham,933,0.0,0.0,0.0,0
+wentworth,NH,Wentworth,grafton,933,0.0,0.0,0.0,0
+barnard,VT,Barnard,windsor,926,0.0,0.0,0.0,0
+mason,NH,Mason,hillsborough,919,0.0,0.0,0.0,0
+sheldon,VT,Sheldon,franklin,916,0.0,0.0,0.0,0
+hebron-nh,NH,Hebron,grafton,908,0.0,0.0,0.0,0
+brookfield,VT,Brookfield,orange,904,0.0,0.0,0.0,0
+stratford,NH,Stratford,coos,897,0.0,0.0,0.0,0
+morgan,VT,Morgan,orleans,892,0.0,0.0,0.0,0
+brooklyn-heights,OH,Brooklyn Heights,cuyahoga,886,0.0,0.0,0.0,0
+bloominggrove-township,OH,Bloominggrove Township,richland,881,0.0,0.0,0.0,0
+sandusky-township,OH,Sandusky Township,richland,876,0.0,0.0,0.0,0
+hubbardton,VT,Hubbardton,rutland,868,0.0,0.0,0.0,0
+marshfield,VT,Marshfield,washington,856,0.0,0.0,0.0,0
+waterford,VT,Waterford,caledonia,852,0.0,0.0,0.0,0
+pawlet,VT,Pawlet,rutland,825,0.0,0.0,0.0,0
+sharon-township,OH,Sharon Township,richland,820,0.0,0.0,0.0,0
+bennington-nh,NH,Bennington,hillsborough,815,0.0,0.0,0.0,0
+duxbury,VT,Duxbury,washington,813,0.0,0.0,0.0,0
+groton,VT,Groton,caledonia,811,0.0,0.0,0.0,0
+bucoda,WA,Bucoda,thurston,808,0.0,74.38,74.38,0
+lincoln-vt,VT,Lincoln,addison,806,0.0,0.0,0.0,0
+hill,NH,Hill,merrimack,805,0.0,0.0,0.0,0
+readsboro,VT,Readsboro,bennington,803,0.0,0.0,0.0,0
+piermont,NH,Piermont,grafton,802,0.0,0.0,0.0,0
+madbury,NH,Madbury,strafford,801,0.0,0.0,0.0,0
+enosburgh,VT,Enosburgh,franklin,801,0.0,0.0,0.0,0
+errol,NH,Errol,coos,800,0.0,0.0,0.0,0
+el-portal,FL,EL PORTAL,miami-dade,791,0.0,0.0,0.0,0
+berkshire,VT,Berkshire,franklin,791,0.0,0.0,0.0,0
+newfields,NH,Newfields,rockingham,789,0.0,0.0,0.0,0
+west-windsor,VT,West Windsor,windsor,789,0.0,0.76,0.76,0
+fletcher,VT,Fletcher,franklin,780,0.0,0.0,0.0,0
+addison,VT,Addison,addison,772,0.0,0.0,0.0,0
+sugar-hill,NH,Sugar Hill,grafton,770,0.0,0.0,0.0,0
+proctor,VT,Proctor,rutland,770,0.0,0.0,0.0,0
+mendon,VT,Mendon,rutland,767,0.0,0.0,0.0,0
+perry-township,OH,Perry Township,richland,766,0.0,0.0,0.0,0
+leicester,VT,Leicester,addison,764,0.0,0.0,0.0,0
+groton-nh,NH,Groton,grafton,760,0.0,0.0,0.0,0
+lowell,VT,Lowell,orleans,751,0.0,0.0,0.0,0
+lyman,NH,Lyman,grafton,750,0.0,0.0,0.0,0
+stark,NH,Stark,coos,747,0.0,0.0,0.0,0
+village-of-butler,OH,Village of Butler,richland,743,0.0,16.82,16.82,0
+peacham,VT,Peacham,caledonia,728,0.0,0.0,0.0,0
+bridport,VT,Bridport,addison,715,0.0,33.71,33.71,0
+sunderland,VT,Sunderland,bennington,713,0.0,0.0,0.0,0
+stamford,VT,Stamford,bennington,712,0.0,0.0,0.0,0
+temple,NH,Temple,hillsborough,707,0.0,0.0,0.0,0
+shrewsbury,VT,Shrewsbury,rutland,703,0.0,0.0,0.0,0
+washington-vt,VT,Washington,orange,702,0.0,0.0,0.0,0
+marlow,NH,Marlow,cheshire,696,0.0,9.91,9.91,0
+strafford-vt,VT,Strafford,orange,690,0.0,0.0,0.0,0
+elmore,VT,Elmore,lamoille,689,0.0,0.0,0.0,0
+westmore,VT,Westmore,orleans,684,0.0,0.0,0.0,0
+halifax,VT,Halifax,windham,683,0.0,0.0,0.0,0
+canaan-vt,VT,Canaan,essex,675,0.0,19.7,19.7,0
+weston,VT,Weston,windsor,675,0.0,0.0,0.0,0
+seabrook-beach-village-district,NH,Seabrook Beach Village District,rockingham,673,0.0,0.0,0.0,0
+nelson,NH,Nelson,cheshire,668,0.0,0.0,0.0,0
+goshen,NH,Goshen,sullivan,665,0.0,0.0,0.0,0
+croydon,NH,Croydon,sullivan,663,0.0,0.0,0.0,0
+braintree,VT,Braintree,orange,658,0.0,0.0,0.0,0
+marlboro,VT,Marlboro,windham,656,0.0,0.0,0.0,0
+pomfret,VT,Pomfret,windsor,627,0.0,0.0,0.0,0
+monroe,NH,Monroe,grafton,625,0.0,0.0,0.0,0
+benson,VT,Benson,rutland,624,0.0,0.0,0.0,0
+plainfield-vt,VT,Plainfield,washington,623,0.0,0.0,0.0,0
+sutton-vt,VT,Sutton,caledonia,618,0.0,0.0,0.0,0
+gilsum,NH,Gilsum,cheshire,615,0.0,0.0,0.0,0
+clarksville,NH,Clarksville,coos,613,0.0,0.0,0.0,0
+rupert,VT,Rupert,bennington,602,0.0,0.0,0.0,0
+andover-vt,VT,Andover,windsor,594,0.0,0.0,0.0,0
+ludlow-village,VT,Ludlow Village,windsor,563,0.0,0.0,0.0,0
+windham-vt,VT,Windham,windham,556,0.0,0.0,0.0,0
+lonaconing,MD,LONACONING,allegany,540,0.0,0.0,0.0,0
+stratton,VT,Stratton,windham,539,0.0,0.0,0.0,0
+landaff,NH,Landaff,grafton,537,0.0,0.0,0.0,0
+surry,NH,Surry,cheshire,535,0.0,0.0,0.0,0
+reading,VT,Reading,windsor,535,0.0,0.0,0.0,0
+vershire,VT,Vershire,orange,528,0.0,0.0,0.0,0
+sudbury,VT,Sudbury,rutland,495,0.0,0.0,0.0,0
+peru,VT,Peru,bennington,493,0.0,0.0,0.0,0
+sullivan,NH,Sullivan,cheshire,485,0.0,0.0,0.0,0
+waterville-valley,NH,Waterville Valley,grafton,482,0.0,0.0,0.0,0
+dorchester,NH,Dorchester,grafton,476,0.0,0.0,0.0,0
+westfield,VT,Westfield,orleans,475,0.0,0.0,0.0,0
+newington,NH,Newington,rockingham,472,0.0,0.0,0.0,0
+randolph-nh,NH,Randolph,coos,471,0.0,0.0,0.0,0
+tenino-or,OR,Tenino,columbia,471,0.0,0.0,0.0,0
+south-hampton,NH,South Hampton,rockingham,464,0.0,0.0,0.0,0
+langdon,NH,Langdon,sullivan,463,0.0,0.0,0.0,0
+woodford,VT,Woodford,bennington,455,0.0,0.0,0.0,0
+tinmouth,VT,Tinmouth,rutland,450,0.0,0.0,0.0,0
+dummer,NH,Dummer,coos,442,0.0,0.0,0.0,0
+north-bennington,VT,North Bennington,bennington,433,0.0,0.0,0.0,0
+manchester-village,VT,Manchester Village,bennington,428,0.0,0.0,0.0,0
+village-of-lucas,OH,Village of Lucas,richland,400,0.0,13.25,13.25,0
+golden-beach,FL,GOLDEN BEACH,miami-dade,399,0.0,0.0,0.0,0
+bentleyville,OH,Bentleyville,cuyahoga,391,0.0,0.0,0.0,0
+village-of-shiloh,OH,Village of Shiloh,richland,389,0.0,5.91,5.91,0
+easton-nh,NH,Easton,grafton,385,0.0,0.0,0.0,0
+maidstone,VT,Maidstone,essex,382,0.0,0.0,0.0,0
+shelburne-nh,NH,Shelburne,coos,367,0.0,0.0,0.0,0
+hunting-valley,OH,Hunting Valley,cuyahoga,366,0.0,0.0,0.0,0
+north-walpole-village-district,NH,North Walpole Village District,cheshire,364,0.0,0.0,0.0,0
+sandgate,VT,Sandgate,bennington,363,0.0,0.0,0.0,0
+panton,VT,Panton,addison,358,0.0,6.7,6.7,0
+kirby,VT,Kirby,caledonia,355,0.0,0.0,0.0,0
+cecilton,MD,CECILTON,cecil,328,0.0,0.0,0.0,0
+norton,VT,Norton,essex,293,0.0,0.0,0.0,0
+windsor-nh,NH,Windsor,hillsborough,283,0.0,0.0,0.0,0
+guildhall,VT,Guildhall,essex,282,0.0,0.0,0.0,0
+benton,NH,Benton,grafton,273,0.0,0.0,0.0,0
+orange-nh,NH,Orange,grafton,271,0.0,0.0,0.0,0
+sharon,NH,Sharon,hillsborough,271,0.0,0.0,0.0,0
+woodstock-village,VT,Woodstock Village,windsor,263,0.0,0.0,0.0,0
+stowe-town-stowe-village,VT,Stowe Town Stowe Village,lamoille,256,0.0,13.67,13.67,0
+averill,VT,Averill,essex,254,0.0,0.0,0.0,0
+haverhill-corner-precinct,NH,Haverhill Corner Precinct,grafton,231,0.0,0.0,0.0,0
+hyde-park-town-hyde-park-village,VT,Hyde Park Town Hyde Park Village,lamoille,228,0.0,0.0,0.0,0
+little-boar-s-head,NH,Little Boar's Head,rockingham,224,0.0,0.0,0.0,0
+roxbury,NH,Roxbury,cheshire,222,0.0,0.0,0.0,0
+stannard,VT,Stannard,caledonia,219,0.0,0.0,0.0,0
+west-haven,VT,West Haven,rutland,207,0.0,0.0,0.0,0
+bucoda-or,OR,Bucoda,columbia,200,0.0,0.0,0.0,0
+hopkinton-village-precinct,NH,Hopkinton Village Precinct,merrimack,180,0.0,0.0,0.0,0
+wentworth-location,NH,Wentworth Location,coos,176,0.0,0.0,0.0,0
+ellsworth,NH,Ellsworth,grafton,153,0.0,0.0,0.0,0
+brunswick-vt,VT,Brunswick,essex,144,0.0,0.0,0.0,0
+goshen-vt,VT,Goshen,addison,137,0.0,0.0,0.0,0
+lemington,VT,Lemington,essex,131,0.0,0.0,0.0,0
+granby,VT,Granby,essex,124,0.0,0.0,0.0,0
+baltimore,VT,Baltimore,windsor,117,0.0,0.0,0.0,0
+pease-development-authority,NH,Pease Development Authority,rockingham,108,0.0,0.0,0.0,0
+old-bennington,VT,Old Bennington,bennington,94,0.0,0.0,0.0,0
+barnesville,MD,BARNESVILLE,montgomery,92,0.0,0.0,0.0,0
+millsfield,NH,Millsfield,coos,88,0.0,0.0,0.0,0
+success,NH,Success,coos,87,0.0,0.0,0.0,0
+burkittsville,MD,BURKITTSVILLE,frederick,86,0.0,0.0,0.0,0
+odell,NH,Odell,coos,77,0.0,0.0,0.0,0
+rainier-or,OR,Rainier,columbia,76,0.0,0.0,0.0,0
+church-creek,MD,CHURCH CREEK,dorchester,74,0.0,13.51,13.51,0
+chesterfield-county,VA,Chesterfield County,colonial-heights,65,0.0,0.0,0.0,0
+cambridge-nh,NH,Cambridge,coos,61,0.0,0.0,0.0,0
+dixville,NH,Dixville,coos,53,0.0,0.0,0.0,0
+chagrin-falls-township,OH,Chagrin Falls Township,cuyahoga,52,0.0,0.0,0.0,0
+indian-creek-village,FL,INDIAN CREEK VILLAGE,miami-dade,45,0.0,0.0,0.0,0
+lancaster,NH,Lancaster,coos,45,0.0,0.0,0.0,0
+warren-gore,VT,Warren Gore,essex,45,0.0,0.0,0.0,0
+templeville,MD,TEMPLEVILLE,queen-anne-s,40,0.0,0.0,0.0,0
+ferdinand,VT,Ferdinand,essex,39,0.0,0.0,0.0,0
+eldorado,MD,ELDORADO,dorchester,37,0.0,0.0,0.0,0
+buels-gore,VT,Buels Gore,chittenden,24,0.0,0.0,0.0,0
+wilmot,NH,Wilmot,merrimack,21,0.0,0.0,0.0,0
+dix-s-grant,NH,Dix's Grant,coos,17,0.0,0.0,0.0,0
+knox-county,TN,Knox County,chester,13,0.0,0.0,0.0,0
+glastenbury,VT,Glastenbury,bennington,13,0.0,0.0,0.0,0
+crawford-s-purchase,NH,Crawford's Purchase,coos,12,0.0,0.0,0.0,0
+sargent-s-purchase,NH,Sargent's Purchase,coos,12,0.0,0.0,0.0,0
+green-s-grant,NH,Green's Grant,coos,11,0.0,0.0,0.0,0
+but,CA,BUT,sierra,9,0.0,0.0,0.0,0
+thompson-and-meserve-s-purchase,NH,Thompson and Meserve's Purchase,coos,9,0.0,0.0,0.0,0
+hamilton-county-tn,TN,Hamilton County,chester,9,0.0,0.0,0.0,0
+pinkham-s-grant,NH,Pinkham's Grant,coos,8,0.0,0.0,0.0,0
+atkinson-and-gilmanton-academy-gran,NH,Atkinson and Gilmanton Academy Gran,coos,6,0.0,0.0,0.0,0
+hp,NC,HP,forsyth,4,0.0,0.0,0.0,0
+bean-s-grant,NH,Bean's Grant,coos,4,0.0,0.0,0.0,0
+chandler-s-purchase,NH,Chandler's Purchase,coos,4,0.0,0.0,0.0,0
+martin-s-location,NH,Martin's Location,coos,4,0.0,0.0,0.0,0
+second-college-grant,NH,Second College Grant,coos,4,0.0,0.0,0.0,0
+lewis,VT,Lewis,essex,4,0.0,0.0,0.0,0
+bean-s-purchase,NH,Bean's Purchase,coos,2,0.0,0.0,0.0,0
+erving-s-location,NH,Erving's Location,coos,2,0.0,0.0,0.0,0
+low-and-burbank-s-grant,NH,Low and Burbank's Grant,coos,2,0.0,0.0,0.0,0
+green,OH,GREEN,hamilton,2,0.0,100.0,100.0,0
+warners-grant,VT,Warners Grant,essex,2,0.0,0.0,0.0,0
+milton-me,ME,Milton,york,1,0.0,0.0,0.0,0
+brookfield-nh,NH,Brookfield,strafford,1,0.0,0.0,0.0,0
+cutt-s-grant,NH,Cutt's Grant,coos,1,0.0,0.0,0.0,0
+hadley-s-purchase,NH,Hadley's Purchase,coos,1,0.0,0.0,0.0,0
+kilkenny,NH,Kilkenny,coos,1,0.0,0.0,0.0,0
+livermore,NH,Livermore,grafton,1,0.0,0.0,0.0,0
+wakefield,NH,Wakefield,strafford,1,0.0,0.0,0.0,0
+wolfeboro,NH,Wolfeboro,strafford,1,0.0,0.0,0.0,0

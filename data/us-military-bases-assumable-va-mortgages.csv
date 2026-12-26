@@ -1,0 +1,747 @@
+slug,name,state,county_slug,branch,assumable_total,assumable_va,assumable_sub4,est_monthly_savings_usd,lat,lng
+mark-center,Mark Center,VA,alexandria-city,DoD Washington HQ,165199,165199,116690,996.0,38.82995,-77.1175
+charles-county-usarc,Charles County USARC,MD,charles,U.S. Army Reserve,155577,155577,108244,662.0,38.58581,-76.95412
+adelphi-laboratory-center,Adelphi Laboratory Center,MD,montgomery,U.S. Army,150654,150654,105853,762.0,39.03287,-76.96042
+fort-detrick-glen-haven-annex,Fort Detrick Glen Haven Annex,MD,montgomery,U.S. Army,148504,148504,104902,762.0,39.03343,-77.04177
+navsuppact-bethesda-md,NAVSUPPACT Bethesda MD,MD,montgomery,U.S. Navy,148504,148504,104902,762.0,39.00192,-77.09039
+joint-base-myer-henderson-hall,Joint Base Myer-Henderson Hall,VA,arlington,U.S. Army,148286,148286,104794,1047.0,38.87534,-77.0612
+arlington-national-cemetery,Arlington National Cemetery,VA,arlington,U.S. Army,148286,148286,104794,1047.0,38.87782,-77.06904
+arlington-service-ctr,Arlington Service Ctr,VA,arlington,U.S. Navy,148286,148286,104794,1047.0,38.86773,-77.07934
+naval-observatory,Naval Observatory,DC,district-of-columbia,U.S. Navy,148286,148286,104794,898.0,38.92143,-77.06703
+defense-advanced-research-projects-agency,Defense Advanced Research Projects Agency,VA,arlington,DoD Washington HQ,148286,148286,104794,1047.0,38.87875,-77.10865
+air-force-office-of-scientific-research,Air Force Office of Scientific Research,VA,arlington,DoD Washington HQ,148286,148286,104794,1047.0,38.88086,-77.10861
+pentagon,Pentagon,VA,arlington,DoD Washington HQ,148286,148286,104794,1047.0,38.87201,-77.05459
+naval-support-facility-carderock,Naval Support Facility Carderock,MD,montgomery,U.S. Navy,143859,143859,102432,762.0,38.9749,-77.19233
+fort-belvoir,Fort Belvoir,VA,alexandria-city,U.S. Army,142570,142570,100653,996.0,38.71231,-77.16038
+joint-base-andrews,Joint Base Andrews,MD,prince-george-s,U.S. Air Force,142708,142708,100070,649.0,38.80517,-76.87447
+nmic-suitland,NMIC Suitland,MD,prince-george-s,U.S. Navy,142708,142708,100070,649.0,38.84884,-76.93669
+joint-base-anacostia-bolling,Joint Base Anacostia-Bolling,DC,district-of-columbia,U.S. Air Force,142708,142708,100070,898.0,38.84417,-77.01505
+naval-support-activity-wash,Naval Support Activity Wash,DC,district-of-columbia,U.S. Navy,142708,142708,100070,898.0,38.87416,-76.99531
+naval-research-laboratory-blossom-point,Naval Research Laboratory - Blossom Point,MD,charles,U.S. Army,144443,144443,99479,662.0,38.42182,-77.09225
+naval-support-facility-indian-head,Naval Support Facility Indian Head,MD,charles,U.S. Navy,137736,137736,95623,662.0,38.58498,-77.18352
+stump-neck-area,Stump Neck Area,MD,charles,U.S. Navy,133826,133826,92738,662.0,38.54832,-77.21687
+gambrills-md,Gambrills MD,MD,anne-arundel,U.S. Navy,115637,115637,79858,690.0,39.05671,-76.67628
+fort-meade,Fort Meade,MD,anne-arundel,U.S. Army,115161,115161,79532,690.0,39.10583,-76.74369
+marine-corps-museum,Marine Corps Museum,VA,stafford,U.S. Marine Corps,113461,113461,79457,799.0,38.52036,-77.36473
+marine-corps-base-quantico,Marine Corps Base Quantico,VA,stafford,U.S. Marine Corps,113461,113461,79457,799.0,38.55244,-77.45733
+joint-base-langley-eustis,Joint Base Langley-Eustis,VA,newport-news-city,U.S. Air Force,128290,128290,76981,420.0,37.11719,-76.51667
+fort-monroe,Fort Monroe,VA,hampton-city,U.S. Army,127920,127920,76769,415.0,37.01302,-76.30438
+naval-suffolk-facility,Naval Suffolk Facility,VA,portsmouth-city,U.S. Navy,127944,127944,76743,381.0,36.88512,-76.42324
+naval-station-norfolk,Naval Station Norfolk,VA,norfolk-city,U.S. Navy,127696,127696,76655,452.0,36.94331,-76.30151
+st-juliens-creek-east,St Juliens Creek East,VA,portsmouth-city,U.S. Navy,123881,123881,73692,381.0,36.78796,-76.31017
+craney-island,Craney Island,VA,portsmouth-city,U.S. Navy,122980,122980,73425,381.0,36.88897,-76.3603
+fire-fighters-school,Fire Fighters School,VA,norfolk-city,U.S. Navy,122980,122980,73425,452.0,36.92156,-76.32273
+elizabeth-rvr-channel,Elizabeth Rvr Channel,VA,portsmouth-city,U.S. Navy,122756,122756,73311,381.0,36.86726,-76.33245
+lafayette-rvr-complex,Lafayette Rvr Complex,VA,norfolk-city,U.S. Navy,122756,122756,73311,452.0,36.90227,-76.30234
+sda-area,SDA Area,VA,norfolk-city,U.S. Navy,122756,122756,73311,452.0,36.92004,-76.31664
+navsuppact-hampton-roads-va,NAVSUPPACT Hampton Roads VA,VA,norfolk-city,U.S. Navy,122756,122756,73311,452.0,36.92506,-76.29963
+navmedcen-portsmouth-va,NAVMEDCEN Portsmouth VA,VA,portsmouth-city,U.S. Navy,122415,122415,73097,381.0,36.84613,-76.308
+navsuppact-norfolk-nsy,NAVSUPPACT Norfolk NSY,VA,portsmouth-city,U.S. Navy,121522,121522,72528,381.0,36.81648,-76.29941
+nnsy-south-gate,NNSY South Gate,VA,portsmouth-city,U.S. Navy,121522,121522,72528,381.0,36.80371,-76.29536
+nnsy-scott-center,NNSY Scott Center,VA,portsmouth-city,U.S. Navy,121522,121522,72528,381.0,36.80935,-76.31246
+paradise-creek-north,Paradise Creek North,VA,portsmouth-city,U.S. Navy,121522,121522,72528,381.0,36.8033,-76.30388
+nnsy-st-helena,NNSY St Helena,VA,portsmouth-city,U.S. Navy,121231,121231,72389,381.0,36.82555,-76.28927
+alf-fentress-chesapke,ALF Fentress Chesapke,VA,virginia-beach-city,U.S. Navy,121447,121447,72014,544.0,36.69427,-76.13297
+march-arb,March ARB,CA,orange,AFR,96469,96469,71192,1053.0,33.8896,-117.27754
+ng-state-military-reservation-camp-pendleton,NG State Military Reservation Camp Pendleton,VA,virginia-beach-city,Army National Guard,113022,113022,67138,544.0,36.81605,-75.97934
+northwest-chesapeake-va,Northwest Chesapeake VA,VA,chesapeake-city,U.S. Navy,112132,112132,66943,585.0,36.5591,-76.26749
+goldwater-angb,Goldwater ANGB,AZ,maricopa,Air National Guard,206229,90936,64722,555.0,33.42583,-112.01168
+ng-buckeye-ts,NG Buckeye TS,AZ,maricopa,Army National Guard,206229,90936,64722,555.0,33.4644,-112.6018
+naval-air-station-oceana-dam-neck-annex,Naval Air Station Oceana Dam Neck Annex,VA,virginia-beach-city,U.S. Navy,106587,106587,63884,544.0,36.78878,-75.96572
+usmcb-camp-pendleton,USMCB Camp Pendleton,CA,san-diego,U.S. Army Reserve,106572,79973,61888,1026.0,33.21308,-117.39726
+broadway-complex,Broadway Complex,CA,san-diego,U.S. Navy,106572,79973,61888,1026.0,32.71365,-117.17202
+national-city,National City,CA,san-diego,U.S. Navy,106572,79973,61888,1026.0,32.67209,-117.11327
+imperial-beach-nolf,Imperial Beach NOLF,CA,san-diego,U.S. Navy,106572,79973,61888,1026.0,32.5624,-117.11201
+silver-strand-south,Silver Strand South,CA,san-diego,U.S. Navy,106572,79973,61888,1026.0,32.59697,-117.12817
+old-town-site-1,Old Town Site 1,CA,san-diego,U.S. Navy,106572,79973,61888,1026.0,32.74867,-117.19701
+amphib-base-coronado-west,Amphib Base Coronado West,CA,san-diego,U.S. Navy,106572,79973,61888,1026.0,32.67132,-117.16765
+south-point,South Point,CA,san-diego,U.S. Navy,106572,79973,61888,1026.0,32.66778,-117.24052
+fallbrook-california,Fallbrook California,CA,orange,U.S. Navy,79973,79973,61888,1053.0,33.35888,-117.28319
+dryside,Dryside,CA,san-diego,U.S. Navy,106572,79973,61888,1026.0,32.68488,-117.11947
+mission-gorge-rec-area,Mission Gorge Rec Area,CA,san-diego,U.S. Navy,106572,79973,61888,1026.0,32.80484,-117.094
+camp-morena,Camp Morena,CA,san-diego,U.S. Navy,106572,79973,61888,1026.0,32.71236,-116.51582
+navbase-coronado,NAVBASE Coronado,CA,san-diego,U.S. Navy,106572,79973,61888,1026.0,32.70002,-117.20709
+amphib-base-coronado-east,Amphib Base Coronado East,CA,san-diego,U.S. Navy,106572,79973,61888,1026.0,32.66194,-117.15362
+naval-base-san-diego,Naval Base San Diego,CA,san-diego,U.S. Navy,106572,79973,61888,1026.0,32.67576,-117.12275
+naval-base-point-loma,Naval Base Point Loma,CA,san-diego,U.S. Navy,106572,79973,61888,1026.0,32.6962,-117.24582
+balboa-hospital,Balboa Hospital,CA,san-diego,U.S. Navy,106572,79973,61888,1026.0,32.72627,-117.14504
+former-ntc,Former NTC,CA,san-diego,U.S. Marine Corps,106572,79973,61888,1026.0,32.72935,-117.22099
+harbor-drive,Harbor Drive,CA,san-diego,U.S. Marine Corps,106572,79973,61888,1026.0,32.72936,-117.20729
+marine-corps-air-station-miramar,Marine Corps Air Station Miramar,CA,san-diego,U.S. Marine Corps,106572,79973,61888,1026.0,32.87689,-117.0859
+mcrd-san-diego,MCRD San Diego,CA,san-diego,U.S. Marine Corps,106572,79973,61888,1026.0,32.74017,-117.19769
+mcrd-san-diego-ca,MCRD San Diego,CA,san-diego,U.S. Marine Corps,106572,79973,61888,1026.0,32.74017,-117.19769
+navsuppact-annapolis,NAVSUPPACT Annapolis,MD,anne-arundel,U.S. Navy,85968,85968,57409,690.0,38.98204,-76.48385
+manchester,Manchester,WA,kitsap,U.S. Navy,81052,81052,57328,690.0,47.56611,-122.54564
+naval-support-facility-dahlgren,Naval Support Facility Dahlgren,VA,king-george,U.S. Navy,84077,84077,57230,670.0,38.33982,-77.03254
+upper-yard-annapolis,Upper Yard Annapolis,MD,anne-arundel,U.S. Navy,85469,85469,57104,690.0,38.98866,-76.49437
+yorktown-fuel-depot,Yorktown Fuel Depot,VA,york,U.S. Navy,97947,97947,56584,624.0,37.21591,-76.48604
+chesapeake-bay-detach,Chesapeake Bay Detach,MD,calvert,U.S. Navy,83541,83541,55931,659.0,38.65845,-76.53192
+navacad-north-severn,NAVACAD North Severn,MD,anne-arundel,U.S. Navy,81357,81357,54265,690.0,38.98838,-76.46641
+pumpkin-neck,Pumpkin Neck,VA,king-george,U.S. Navy,79543,79543,54120,670.0,38.30199,-77.04219
+the-farish-memorial-recreational-annex,The Farish Memorial Recreational Annex,CO,teller,U.S. Air Force,79216,79216,53324,641.0,38.99916,-104.99964
+usaf-academy-site-2,USAF Academy Site 2,CO,teller,U.S. Air Force,79216,79216,53324,641.0,38.99849,-104.86988
+ng-martindale-aasf,NG Martindale - AASF,TX,bexar,Army National Guard,123001,87895,52157,443.0,29.43176,-98.37944
+fort-carson,Fort Carson,CO,el-paso,U.S. Army,83188,77291,50834,663.0,38.55874,-104.82677
+ng-atlanta-united-ave,NG Atlanta United Ave,GA,fulton,Army National Guard,83683,83683,50827,449.0,33.7218,-84.35961
+ng-bremerton,NG Bremerton,WA,kitsap,Army National Guard,68332,68332,47723,690.0,47.55271,-122.68132
+naval-base-kitsap-bremerton-wa,Naval Base Kitsap Bremerton WA,WA,kitsap,U.S. Navy,68332,68332,47723,690.0,47.55724,-122.6447
+fort-gillem-enclave-site,Fort Gillem Enclave Site,GA,clayton,U.S. Army,78716,78716,47376,326.0,33.62221,-84.32976
+schriever-space-force-base,Schriever Space Force Base,CO,el-paso,U.S. Air Force,83188,68905,45910,663.0,38.80579,-104.52047
+cheyenne-mountain-space-force-station,Cheyenne Mountain Space Force Station,CO,el-paso,U.S. Air Force,83188,68905,45910,663.0,38.7404,-104.84494
+peterson-space-force-base,Peterson Space Force Base,CO,el-paso,U.S. Air Force,83188,68905,45910,663.0,38.82434,-104.69481
+usaf-academy-auxiliary-airfield,USAF Academy Auxiliary Airfield,CO,el-paso,U.S. Air Force,83188,68640,45721,663.0,38.76029,-104.30134
+macdill-air-force-base,MacDill Air Force Base,FL,hillsborough,U.S. Air Force,73812,72939,45399,502.0,27.84361,-82.50103
+pinellas-park-afrc,Pinellas Park AFRC,FL,pinellas,U.S. Army Reserve,72939,72939,45399,476.0,27.85355,-82.67476
+ng-oglethorpe-armory,NG Oglethorpe Armory,GA,clayton,Army National Guard,75336,75336,45335,326.0,33.61738,-84.30992
+grand-prairie-reserve-complex,Grand Prairie Reserve Complex,TX,dallas,U.S. Army Reserve,74601,74601,44571,414.0,32.73996,-96.95644
+ng-anthony-cometa-complex,NG Anthony Cometa Complex,NV,clark,Army National Guard,128180,62445,42669,566.0,36.01738,-115.20067
+nellis-air-force-base,Nellis Air Force Base,NV,clark,U.S. Air Force,128180,62445,42669,566.0,36.26831,-114.98489
+ng-floyd-edsall-training-center,NG Floyd Edsall Training Center,NV,clark,Army National Guard,128180,62445,42669,566.0,36.29092,-115.04126
+warner-springs-rts,Warner Springs Rts,CA,san-diego,U.S. Navy,106572,56507,41125,1026.0,33.32806,-116.69989
+dobbins-arb,Dobbins ARB,GA,cobb,AFR,66118,66118,40873,510.0,33.91725,-84.51964
+air-force-plant-6,Air Force Plant 6,GA,cobb,U.S. Air Force,66118,66118,40873,510.0,33.92233,-84.52705
+ng-general-lucius-d-clay-national-guard-center,NG General Lucius D Clay National Guard Center,GA,cobb,Army National Guard,66118,66118,40873,510.0,33.91362,-84.52902
+naval-research-laboratory-tilghman,Naval Research Laboratory - Tilghman,MD,talbot,U.S. Navy,61046,61046,40872,511.0,38.67835,-76.34355
+ng-los-alamitos-jftb,NG Los Alamitos JFTB,CA,orange,Army National Guard,48161,48161,38215,1053.0,33.79121,-118.05223
+los-angeles-air-force-base,Los Angeles Air Force Base,CA,los-angeles,U.S. Air Force,109153,48161,38215,896.0,33.92059,-118.38172
+los-angeles-space-force-annex-no4,Los Angeles Space Force Annex No4,CA,los-angeles,U.S. Air Force,109153,48161,38215,896.0,33.85877,-118.23576
+norwalk-2,Norwalk 2,CA,orange,AFR,48161,48161,38215,1053.0,33.89318,-118.07017
+long-beach-fuel-complex,Long Beach Fuel Complex,CA,orange,U.S. Navy,48161,48161,38215,1053.0,33.74202,-118.23341
+san-pedro-fuel-depot,San Pedro Fuel Depot,CA,los-angeles,U.S. Navy,109153,48161,38215,896.0,33.77305,-118.30103
+navwpnsta-seal-beach,NAVWPNSTA Seal Beach,CA,orange,U.S. Navy,48161,48161,38215,1053.0,33.75047,-118.06419
+ng-saginaw,NG Saginaw,TX,tarrant,Army National Guard,73055,63224,37275,460.0,32.8551,-97.35037
+nolf-spencer,NOLF Spencer,FL,santa-rosa,U.S. Navy,62648,62648,37049,504.0,30.62534,-87.13978
+navsta-everett-wa,NAVSTA Everett WA,WA,snohomish,U.S. Navy,51191,51191,36832,802.0,47.97941,-122.24323
+elmer-e-fryar-usarc,Elmer E Fryar USARC,CO,jefferson,U.S. Army Reserve,51120,51120,36738,732.0,39.72468,-105.11373
+ng-mta-gunpowder-military-reservation,NG MTA Gunpowder Military Reservation,MD,baltimore,Army National Guard,54812,54812,36669,462.0,39.43238,-76.50501
+naval-base-kitsap-bangor,Naval Base Kitsap Bangor,WA,kitsap,U.S. Navy,51392,51392,36620,690.0,47.72339,-122.71484
+naval-base-kitsap-keyport,Naval Base Kitsap - Keyport,WA,kitsap,U.S. Navy,51392,51392,36620,690.0,47.69748,-122.6213
+rocky-mountain-arsenal,Rocky Mountain Arsenal,CO,denver,U.S. Army,50783,50783,36498,632.0,39.8448,-104.83907
+jacksonville-iap,Jacksonville IAP,FL,duval,Air National Guard,61907,61907,36292,433.0,30.29343,-81.80268
+dla-drms,DLA - DRMS,FL,duval,U.S. Navy,61737,61737,36207,433.0,30.19812,-81.70869
+tillie-fowler-park,Tillie Fowler Park,FL,duval,U.S. Navy,61737,61737,36207,433.0,30.23789,-81.70327
+nas-jacksonville-fl,NAS Jacksonville FL,FL,duval,U.S. Navy,61071,61071,35826,433.0,30.21951,-81.68499
+cheatham-annex,Cheatham Annex,VA,williamsburg-city,U.S. Navy,63282,63282,35669,552.0,37.28503,-76.61912
+navsta-mayport-fl,NAVSTA Mayport FL,FL,duval,U.S. Navy,60557,60557,35598,433.0,30.38156,-81.42489
+marine-corps-support-facility-blount-island,Marine Corps Support Facility Blount Island,FL,duval,U.S. Marine Corps,60557,60557,35598,433.0,30.40131,-81.52497
+ng-cumming,NG Cumming,GA,forsyth,Army National Guard,55817,55817,35481,610.0,34.22433,-84.11305
+martin-state-airport,Martin State Airport,MD,baltimore-city,Air National Guard,52881,52881,35261,331.0,39.33181,-76.41508
+buckley-space-force-base,Buckley Space Force Base,CO,denver,U.S. Air Force,48672,48672,34986,632.0,39.7066,-104.75756
+ng-mta-camp-fretterd,NG MTA Camp Fretterd,MD,carroll,Army National Guard,52578,52578,34765,611.0,39.49799,-76.8457
+army-research-lab-orlando-simulations-and-training-technology-center,Army Research Lab - Orlando Simulations and Training Technology Center,FL,seminole,U.S. Army,53381,53381,32894,510.0,28.58618,-81.19748
+eglin-afb-site-2-santa-rosa-island,Eglin AFB Site 2 Santa Rosa Island,FL,okaloosa,U.S. Air Force,55092,55092,32703,513.0,30.39446,-86.74274
+eglin-air-force-auxiliary-field-6,Eglin Air Force Auxiliary Field 6,FL,okaloosa,U.S. Air Force,55092,55092,32703,513.0,30.63176,-86.74097
+nolf-santa-rosa,NOLF Santa Rosa,FL,santa-rosa,U.S. Navy,55092,55092,32703,504.0,30.60928,-86.93881
+nolf-choctaw,NOLF Choctaw,FL,santa-rosa,U.S. Navy,55092,55092,32703,504.0,30.5062,-86.9569
+nolf-holley,NOLF Holley,FL,santa-rosa,U.S. Navy,55092,55092,32703,504.0,30.42538,-86.89253
+nas-whiting-field-milton-fl,NAS Whiting Field Milton FL,FL,santa-rosa,U.S. Navy,55092,55092,32703,504.0,30.71116,-87.01979
+nolf-harold,NOLF Harold,FL,santa-rosa,U.S. Navy,55092,55092,32703,504.0,30.67911,-86.88461
+fort-detrick,Fort Detrick,MD,frederick,U.S. Army,46872,46872,32562,669.0,39.44117,-77.42498
+ng-silver-bell-army-heliport,NG Silver Bell Army Heliport,AZ,pinal,Army National Guard,52496,50016,32433,479.0,32.52287,-111.33346
+nas-fort-worth-jrb-tx,NAS Fort Worth JRB TX,TX,tarrant,U.S. Navy Reserve,73055,54321,31922,460.0,32.76888,-97.43374
+air-force-plant-4,Air Force Plant 4,TX,tarrant,U.S. Air Force,73055,54321,31922,460.0,32.77404,-97.45044
+ng-fort-worth-shoreview,NG Fort Worth - Shoreview,TX,tarrant,Army National Guard,73055,54321,31922,460.0,32.7782,-97.45862
+travis-system-annex-no-2,Travis System Annex No 2,CA,solano,U.S. Air Force,41434,41434,31865,846.0,38.3255,-121.92357
+aberdeen-proving-ground,Aberdeen Proving Ground,MD,harford,U.S. Army,47551,47551,31456,542.0,39.38972,-76.21848
+flc-fuel-depot-heckscher,FLC Fuel Depot Heckscher,FL,duval,U.S. Navy,57153,54814,31450,433.0,30.40019,-81.62744
+jacksonville-fl-maint,Jacksonville FL Maint,FL,duval,U.S. Marine Corps Reserve,57153,54814,31450,433.0,30.40537,-81.62151
+ellington-field-joint-reserve-base,Ellington Field Joint Reserve Base,TX,harris,Air National Guard,121328,52703,31179,403.0,29.61608,-95.17048
+lake-allatoona-area,Lake Allatoona Area,GA,bartow,U.S. Navy,50307,50307,30741,406.0,34.09253,-84.72259
+fort-walker,Fort Walker,VA,caroline,U.S. Army,46523,46523,30461,484.0,38.11803,-77.27591
+olf-whitehouse,OLF Whitehouse,FL,duval,U.S. Navy,57153,50291,29037,433.0,30.35534,-81.86983
+cecil-field-nadep,Cecil Field NADEP,FL,duval,U.S. Navy,57153,50272,29023,433.0,30.22832,-81.88254
+hurlburt-field,Hurlburt Field,FL,okaloosa,U.S. Air Force,44708,44708,27167,513.0,30.4292,-86.69871
+destin-moreno-point,Destin Moreno Point,FL,okaloosa,U.S. Army,44708,44708,27167,513.0,30.4111,-86.4989
+eglin-afb-site-4-okaloosa-island,Eglin AFB Site 4 Okaloosa Island,FL,okaloosa,U.S. Air Force,44708,44708,27167,513.0,30.39192,-86.54705
+naval-logistics-support-annex-orlando,Naval Logistics Support Annex Orlando,FL,seminole,U.S. Navy,43508,43508,27077,510.0,28.58409,-81.1968
+ng-raleigh,NG Raleigh,NC,wake,Army National Guard,43809,43809,26694,552.0,35.80918,-78.71208
+det-phil-pny-annex,Det Phil Pny Annex,PA,philadelphia,U.S. Navy,41615,41615,25866,325.0,39.89177,-75.17868
+ng-camp-withycombe-clackamas,NG Camp Withycombe Clackamas,OR,multnomah,Army National Guard,34225,34225,25363,660.0,45.41245,-122.55798
+ng-orlando-naval-training-center,NG Orlando Naval Training Center,FL,orange,Army National Guard,42843,40101,25229,519.0,28.44629,-81.33866
+cni-navmag-indian-island,CNI NAVMAG Indian Island,WA,island,U.S. Navy,34524,34524,24424,691.0,48.05324,-122.72622
+nas-jrb-willow-grove-pa,NAS JRB Willow Grove PA,PA,bucks,U.S. Navy,36864,36864,22945,510.0,40.19978,-75.1479
+corry-station,Corry Station,FL,escambia,U.S. Navy,39391,39391,22914,411.0,30.40285,-87.29008
+olf-bronson,OLF Bronson,FL,escambia,U.S. Navy,39391,39391,22914,411.0,30.3836,-87.41312
+saufley-field,Saufley Field,FL,escambia,U.S. Navy,39391,39391,22914,411.0,30.47064,-87.34118
+naval-support-activity-philadelphia,Naval Support Activity Philadelphia,PA,philadelphia,U.S. Navy,36963,36963,22861,325.0,40.0413,-75.09458
+glenview,Glenview,IL,lake,U.S. Navy,37444,37444,22822,382.0,42.09162,-87.83681
+portland-iap-ang,Portland IAP ANG,OR,multnomah,Air National Guard,30337,30337,22570,660.0,45.57838,-122.59552
+naval-station-great-lakes-il,Naval Station Great Lakes IL,IL,lake,U.S. Navy,36156,36156,21861,382.0,42.31345,-87.83763
+gl-camp-jpj,GL Camp JPJ,IL,lake,U.S. Navy,36156,36156,21861,382.0,42.30035,-87.85392
+parks-reserve-forces-tng-area,Parks Reserve Forces Tng Area,CA,alameda,U.S. Army Reserve,27529,27529,21694,1053.0,37.73082,-121.89657
+st-louis-4-ord-plant,St Louis 4/Ord Plant,MO,st-louis-city,U.S. Army Reserve,36427,36427,21642,287.0,38.69608,-90.26782
+st-louis-air-force-station,St Louis Air Force Station,MO,st-louis-city,U.S. Air Force,36416,36416,21633,287.0,38.59121,-90.20834
+helemano-military-reservation,Helemano Military Reservation,HI,honolulu,U.S. Army,33544,29746,21624,1139.0,21.536,-158.01944
+makua-mil-reserve,Makua Mil Reserve,HI,honolulu,U.S. Army,33544,29746,21624,1139.0,21.53032,-158.2068
+usa-field-station-kunia,USA Field Station Kunia,HI,honolulu,U.S. Army,33544,29746,21624,1139.0,21.47482,-158.05366
+bellows,Bellows,HI,honolulu,U.S. Air Force,33544,29746,21624,1139.0,21.36368,-157.71022
+cso-barbers-point-hi,CSO Barbers Point HI,HI,honolulu,U.S. Navy,33544,29746,21624,1139.0,21.31319,-158.05165
+kaena-point-space-force-station,Kaena Point Space Force Station,HI,honolulu,U.S. Air Force,33544,29746,21624,1139.0,21.56352,-158.24515
+joint-base-pearl-harbor-hickam,Joint Base Pearl Harbor-Hickam,HI,honolulu,U.S. Navy,33544,29746,21624,1139.0,21.39294,-158.04062
+hickam-petrol-strg-ann,Hickam Petrol Strg Ann,HI,honolulu,U.S. Navy,33544,29746,21624,1139.0,21.45512,-158.03402
+mc-trng-area-bellows,MC Trng Area Bellows,HI,honolulu,U.S. Marine Corps,33544,29746,21624,1139.0,21.36215,-157.71827
+marine-corps-base-hawaii-camp-h-m-smith,"Marine Corps Base Hawaii, Camp H.M. Smith",HI,honolulu,U.S. Marine Corps,33544,29746,21624,1139.0,21.38659,-157.90548
+marine-corps-base-hawaii,Marine Corps Base Hawaii,HI,honolulu,U.S. Marine Corps,33544,29746,21624,1139.0,21.44532,-157.75116
+fort-de-russy,Fort De Russy,HI,honolulu,U.S. Army,33544,29746,21624,1139.0,21.28179,-157.83387
+pearl-city-annex,Pearl City Annex,HI,honolulu,U.S. Marine Corps,33544,29746,21624,1139.0,21.38355,-157.97136
+puuloa-oahu,Puuloa-Oahu,HI,honolulu,U.S. Marine Corps,33544,29746,21624,1139.0,21.31825,-157.98805
+wheeler-army-airfield,Wheeler Army Airfield,HI,honolulu,U.S. Army,33544,29746,21624,1139.0,21.4755,-158.0355
+charlotte-douglas-iap,Charlotte/Douglas IAP,NC,mecklenburg,Air National Guard,35223,35223,21593,495.0,35.21636,-80.92988
+ng-lawrenceville,NG Lawrenceville,NJ,mercer,Army National Guard,33867,33867,21566,420.0,40.26981,-74.74468
+ewvra-shepherd-field,EWVRA Shepherd Field,WV,berkeley,Air National Guard,31874,31874,21546,402.0,39.40602,-77.98461
+davis-monthan-air-force-base,Davis-Monthan Air Force Base,AZ,santa-cruz,U.S. Air Force,31582,31582,21035,371.0,32.1608,-110.84872
+tucson-iap,Tucson IAP,AZ,santa-cruz,Air National Guard,31582,31582,21035,371.0,32.1314,-110.94925
+air-force-plant-44,Air Force Plant 44,AZ,santa-cruz,U.S. Air Force,31582,31582,21035,371.0,32.09751,-110.94159
+ng-collegeville-fms-4,NG Collegeville FMS 4,PA,montgomery,Army National Guard,32837,32837,20499,488.0,40.21462,-75.42842
+ng-sandson-aasf,NG Sandson AASF,VA,henrico,Army National Guard,32628,32628,20279,442.0,37.49415,-77.31266
+fort-cavazos,Fort Cavazos,TX,coryell,U.S. Army,37591,37591,20167,362.0,31.21576,-97.7369
+ng-spring-city-readiness-center,NG Spring City Readiness Center,PA,montgomery,Army National Guard,31290,31290,19986,488.0,40.18988,-75.5564
+patriot-golf-course,Patriot Golf Course,MA,middlesex,U.S. Air Force,28652,28652,19849,786.0,42.50261,-71.26806
+nga-arnold-site,NGA Arnold Site,MO,jefferson,U.S. Air Force,33141,33141,19806,331.0,38.41618,-90.3986
+joint-base-charleston,Joint Base Charleston,SC,berkeley,U.S. Air Force,32985,32985,19625,507.0,33.01821,-80.08824
+joliet-usarc-jta,Joliet USARC/JTA,IL,will,U.S. Army Reserve,32054,32054,19616,400.0,41.42436,-88.14258
+military-ocean-terminal-concord,Military Ocean Terminal Concord,CA,contra-costa,U.S. Army,25040,25040,19588,935.0,38.05169,-122.01902
+ozol-defense-fuel-support-point,Ozol Defense Fuel Support Point,CA,contra-costa,U.S. Air Force,25040,25040,19588,935.0,38.02587,-122.16707
+savannah-hilton-head-iap,Savannah/Hilton Head IAP,GA,chatham,Air National Guard,35613,35613,19527,429.0,32.12642,-81.18976
+hunter-army-airfield,Hunter Army Airfield,GA,chatham,U.S. Army,35613,35613,19527,429.0,32.00965,-81.15356
+combat-capabilities-development-command-soldier-center,Combat Capabilities Development Command Soldier Center,MA,norfolk,U.S. Army,28076,28076,19423,782.0,42.28994,-71.36243
+mcentire-joint-national-guard-base,McEntire Joint National Guard Base,SC,richland,Air National Guard,36768,36768,19267,379.0,33.9227,-80.80038
+fort-jackson,Fort Jackson,SC,richland,U.S. Army,36089,36089,18987,379.0,34.04001,-80.8267
+ng-havre-de-grace-military-res,NG Havre De Grace Military Res,MD,cecil,Army National Guard,30103,30103,18985,469.0,39.53266,-76.10412
+hill-air-force-base,Hill Air Force Base,UT,weber,U.S. Air Force,26946,26946,18854,562.0,41.12811,-111.99124
+salt-lake-city-iap,Salt Lake City IAP,UT,salt-lake,Air National Guard,36097,26946,18854,621.0,40.78964,-111.95666
+potrero-hills-storage-annex,Potrero Hills Storage Annex,CA,solano,U.S. Air Force,23979,23979,18743,846.0,38.20368,-121.93495
+ng-arden-hills-army-training-site,NG Arden Hills Army Training Site,MN,ramsey,Army National Guard,27433,27433,18517,401.0,45.09488,-93.16111
+det-concord-brac,Det Concord (BRAC),CA,contra-costa,U.S. Navy,23664,23664,18476,935.0,37.99247,-121.98427
+ng-rosemount-ng-armory,NG Rosemount NG Armory,MN,dakota,Army National Guard,27331,27331,18471,503.0,44.74775,-93.12761
+joint-base-mcguire-dix-lakehurst,Joint Base McGuire-Dix-Lakehurst,NJ,burlington,U.S. Air Force,28947,28947,18188,444.0,40.01015,-74.50278
+fort-campbell,Fort Campbell,TN,stewart,U.S. Army,34149,34149,18185,379.0,36.62215,-87.62455
+army-futures-command,Army Futures Command,TX,travis,U.S. Army,29275,29275,18166,558.0,30.26898,-97.741
+ng-bergstrom-abia,NG Bergstrom - (Abia),TX,travis,Army National Guard,29275,29275,18166,558.0,30.17631,-97.6721
+ng-camp-mabry,NG Camp Mabry,TX,travis,Army National Guard,29275,29275,18166,558.0,30.31862,-97.76158
+fort-benjamin-harrison,Fort Benjamin Harrison,IN,marion,U.S. Army,35798,30459,17776,298.0,39.8591,-86.02359
+minn-st-paul,Minn-St Paul,MN,ramsey,AFR,26084,26084,17676,401.0,44.89319,-93.2069
+ng-nashville,NG Nashville,TN,davidson,Army National Guard,28518,28518,17599,509.0,36.09911,-86.7586
+twin-cities-aap,Twin Cities AAP,MN,ramsey,U.S. Army,25930,25930,17565,401.0,45.09815,-93.17424
+mcclellan-afb,McClellan AFB,CA,sacramento,U.S. Air Force,47342,22796,17300,685.0,38.66284,-121.40321
+army-research-office,Army Research Office,NC,durham,U.S. Army,27041,27041,17225,477.0,35.99394,-78.89885
+nwirp-bedford-ma,NWIRP Bedford MA,MA,middlesex,U.S. Navy,24782,24782,17152,786.0,42.47729,-71.28918
+ng-ayer,NG Ayer,MA,middlesex,Army National Guard,24782,24782,17152,786.0,42.54887,-71.58455
+def-gen-supply-center,Def Gen Supply Center,VA,richmond-city,U.S. Army,27861,27861,17088,394.0,37.42193,-77.44665
+travis-air-force-base,Travis Air Force Base,CA,solano,U.S. Air Force,22040,22040,17087,846.0,38.26409,-121.94229
+marine-corps-air-station-new-river,Marine Corps Air Station New River,NC,onslow,U.S. Marine Corps,33064,33064,17031,380.0,34.65284,-77.43946
+nashville-iap,Nashville IAP,TN,davidson,Air National Guard,27281,27281,16980,509.0,36.111,-86.67497
+ng-indianapolis-38-id,NG Indianapolis 38 ID,IN,marion,Army National Guard,35798,28726,16978,298.0,39.74438,-86.22816
+fort-leavenworth,Fort Leavenworth,KS,leavenworth,U.S. Army,28872,28872,16967,427.0,39.36416,-94.91826
+new-castle-airport,New Castle Airport,DE,new-castle,Air National Guard,27654,27654,16816,431.0,39.68651,-75.59756
+marine-corps-base-camp-lejeune,Marine Corps Base Camp Lejeune,NC,onslow,U.S. Marine Corps,32644,32447,16756,380.0,34.6256,-77.40367
+fort-stewart,Fort Stewart,GA,bryan,U.S. Army,32389,32389,16663,526.0,31.99363,-81.61677
+tinker-air-force-base,Tinker Air Force Base,OK,oklahoma,U.S. Air Force,30269,30269,16609,335.0,35.41538,-97.39047
+naval-air-station-patuxent-river,Naval Air Station Patuxent River,MD,st-mary-s,U.S. Navy,25815,25815,16480,603.0,38.28199,-76.42026
+ng-norman-csms,NG Norman CSMS,OK,cleveland,Army National Guard,30119,30119,16461,347.0,35.2652,-97.48082
+sea-plane-base,Sea Plane Base,WA,island,U.S. Navy,21993,21993,16228,691.0,48.29422,-122.6009
+selfridge-angb,Selfridge ANGB,MI,macomb,Air National Guard,26731,26731,16168,309.0,42.61158,-82.83143
+detroit-arsenal,Detroit Arsenal,MI,macomb,U.S. Army,26731,26731,16168,309.0,42.49733,-83.04133
+ng-vts-smyrna,NG VTS Smyrna,TN,rutherford,Army National Guard,26048,26048,16166,531.0,36.01807,-86.50357
+lake-city-army-ammunition-plant,Lake City Army Ammunition Plant,MO,jackson,U.S. Army,27015,27015,16113,325.0,39.09685,-94.25015
+will-rogers-world-airport,Will Rogers World Airport,OK,oklahoma,Air National Guard,28784,28784,15854,335.0,35.40766,-97.61167
+tinker-aerospace-addition,Tinker Aerospace Addition,OK,oklahoma,U.S. Air Force,28777,28746,15813,335.0,35.40083,-97.39699
+fort-eisenhower,Fort Eisenhower,GA,richmond,U.S. Army,28002,28002,15744,325.0,33.35666,-82.23728
+redstone-arsenal,Redstone Arsenal,AL,madison,U.S. Army,28070,27976,15735,470.0,34.63285,-86.65717
+marysville-wa,Marysville WA,WA,snohomish,U.S. Navy,25853,21272,15721,802.0,48.1237,-122.17106
+jim-creek,Jim Creek,WA,snohomish,U.S. Navy,25853,21272,15721,802.0,48.19978,-121.92568
+cso-nas-south-weymouth,CSO NAS South Weymouth,MA,norfolk,U.S. Navy,21988,21988,15676,782.0,42.15611,-70.93375
+ng-mta-camp-butner,NG MTA Camp Butner,NC,granville,Army National Guard,23963,23963,15486,428.0,36.20153,-78.80134
+nolf-silverhill,NOLF Silverhill,AL,baldwin,U.S. Navy,27653,27653,15244,434.0,30.56183,-87.80951
+nolf-summerdale,NOLF Summerdale,AL,baldwin,U.S. Navy,27653,27653,15244,434.0,30.50816,-87.6465
+ng-boyd-m-cook-armory,NG Boyd M Cook Armory,MD,frederick,Army National Guard,24092,24092,15236,669.0,39.69462,-77.50101
+ng-camp-swift,NG Camp Swift,TX,bastrop,Army National Guard,23877,23877,15194,468.0,30.26168,-97.29456
+scott-air-force-base,Scott Air Force Base,IL,st-clair,U.S. Air Force,25886,25886,14988,357.0,38.54147,-89.8537
+ng-river-road-training-site,NG River Road Training Site,DE,new-castle,Army National Guard,24285,24285,14802,431.0,39.63349,-75.60725
+bristol-county-usarc,Bristol County USARC,MA,bristol,U.S. Army Reserve,21463,21463,14578,620.0,41.89744,-71.07663
+fort-hamilton,Fort Hamilton,NY,kings,U.S. Army,21119,21119,14497,1082.0,40.60819,-74.02814
+wright-patterson-air-force-base,Wright-Patterson Air Force Base,OH,greene,U.S. Air Force,26042,26042,14469,418.0,39.81742,-84.0507
+shaw-air-force-base,Shaw Air Force Base,SC,sumter,U.S. Air Force,27922,27922,14417,338.0,33.97497,-80.4703
+springfield-beckley,Springfield Beckley,OH,clark,Air National Guard,25570,25570,14227,248.0,39.84908,-83.83548
+ng-shelbyville,NG Shelbyville,IN,shelby,Army National Guard,23987,23987,13990,278.0,39.57896,-85.81102
+ng-mead-ts-fms-06-utes-02,NG Mead TS/FMS 06/Utes 02,NE,saunders,Army National Guard,22882,22882,13786,346.0,41.1936,-96.4384
+mead-lta,Mead LTA,NE,saunders,U.S. Army Reserve,22825,22825,13760,346.0,41.14311,-96.41603
+fort-monmouth-main-post,Fort Monmouth Main Post,NJ,monmouth,U.S. Army,20315,20315,13724,658.0,40.30705,-74.05835
+ng-snake-creek-ts-miramar,NG Snake Creek TS Miramar,FL,broward,Army National Guard,47111,20756,13704,578.0,25.96247,-80.30482
+dania-beach-lauderdale,Dania Beach (Lauderdale),FL,broward,U.S. Navy,47111,20756,13704,578.0,26.09208,-80.10998
+ng-camp-ashland,NG Camp Ashland,NE,sarpy,Army National Guard,22670,22670,13663,485.0,41.079,-96.33629
+ng-mta-clarks-hill-reservation,NG MTA Clarks Hill Reservation,SC,mccormick,Army National Guard,23826,23826,13626,406.0,33.79445,-82.27777
+ng-beightler-armory,NG Beightler Armory,OH,franklin,Army National Guard,33011,23004,13576,357.0,40.08921,-83.06744
+navpmossp-magna-utah,NAVPMOSSP Magna Utah,UT,salt-lake,U.S. Navy,36097,18945,13570,621.0,40.67839,-112.0733
+hanscom-air-force-base,Hanscom Air Force Base,MA,middlesex,U.S. Air Force,19312,19312,13545,786.0,42.45833,-71.27727
+poinsett-electronic-combat-range,Poinsett Electronic Combat Range,SC,sumter,U.S. Air Force,25349,25349,13139,338.0,33.79613,-80.4818
+picatinny-arsenal,Picatinny Arsenal,NJ,morris,U.S. Army,19706,19706,13130,691.0,40.95442,-74.54449
+ng-worcester-skyline-drive,NG Worcester Skyline Drive,MA,worcester,Army National Guard,20967,19422,13057,537.0,42.2805,-71.77807
+ng-rickenbacker,NG Rickenbacker,OH,franklin,Army National Guard,33011,22163,13046,357.0,39.80503,-82.95146
+rickenbacker,Rickenbacker,OH,franklin,Air National Guard,33011,22163,13046,357.0,39.81273,-82.94412
+cape-canaveral-space-force-station,Cape Canaveral Space Force Station,FL,brevard,U.S. Air Force,41006,22710,13018,465.0,28.47832,-80.57039
+patrick-space-force-base,Patrick Space Force Base,FL,brevard,U.S. Air Force,41006,22710,13018,465.0,28.23387,-80.60801
+defense-supply-center-columbus,Defense Supply Center Columbus,OH,franklin,U.S. Army,33011,21862,12988,357.0,39.97961,-82.89853
+bratenahl,Bratenahl,OH,cuyahoga,U.S. Navy,30710,23105,12868,242.0,41.54246,-81.62617
+ng-wilder,NG Wilder,ID,canyon,Army National Guard,19048,19048,12672,530.0,43.67253,-116.96798
+camp-williams,Camp Williams,UT,salt-lake,Army National Guard,36097,17866,12655,621.0,40.42737,-112.01808
+ng-camp-fogarty-tng-site,NG Camp Fogarty Tng Site,RI,kent,Army National Guard,19829,19829,12630,482.0,41.61543,-71.49902
+ng-camp-fogarty-tng-site-ri,NG Camp Fogarty Tng Site,RI,kent,Army National Guard,19829,19829,12630,482.0,41.61543,-71.49902
+boise-air-terminal,Boise Air Terminal,ID,ada,Air National Guard,19806,18735,12489,627.0,43.55688,-116.22247
+ng-gowen-field-boise,NG Gowen Field Boise,ID,ada,Army National Guard,19806,18735,12489,627.0,43.55716,-116.22226
+brooklyn-ny,Brooklyn NY,NY,kings,U.S. Marine Corps Reserve,18140,18140,12458,1082.0,40.58149,-73.88085
+defense-distrib-depot-susq,Defense Distrib Depot Susq,PA,dauphin,U.S. Army,20144,20144,12414,311.0,40.20819,-76.83928
+waterfront,Waterfront,NJ,monmouth,U.S. Navy,17920,17920,12279,658.0,40.42204,-74.07044
+fort-knox,Fort Knox,KY,bullitt,U.S. Army,20807,20807,12174,370.0,37.90718,-85.88342
+naval-weapons-station-earle-nj,Naval Weapons Station Earle NJ,NJ,monmouth,U.S. Navy,17678,17678,12032,658.0,40.25386,-74.16085
+atlantic-city-iap,Atlantic City IAP,NJ,ocean,Air National Guard,20328,19409,12018,501.0,39.70565,-74.43437
+offutt-air-force-base,Offutt Air Force Base,NE,sarpy,U.S. Air Force,20117,20117,11983,485.0,41.11857,-95.90875
+ng-mta-camp-curtis-guil,NG MTA Camp Curtis Guil,MA,essex,Army National Guard,16600,16600,11953,796.0,42.5447,-71.07266
+1lt-john-a-fera-usarc,1LT John A Fera USARC,MA,essex,U.S. Army Reserve,16600,16600,11953,796.0,42.5886,-70.94451
+ft-nathaniel-greene-usarc,Ft Nathaniel Greene USARC,RI,washington,U.S. Army Reserve,18415,18415,11794,607.0,41.38282,-71.48335
+ng-rio-rancho-ts,NG Rio Rancho TS,NM,bernalillo,Army National Guard,28585,18687,11783,409.0,35.37348,-106.65203
+ng-warwick,NG Warwick,RI,bristol,Army National Guard,17583,17583,11696,643.0,41.73339,-71.42447
+barin-field,Barin Field,AL,baldwin,U.S. Navy,21109,21109,11685,434.0,30.39122,-87.6319
+nolf-wolf,NOLF Wolf,AL,baldwin,U.S. Navy,21109,21109,11685,434.0,30.34433,-87.54104
+naval-weapons-station-seal-beach-detachment-norco,Naval Weapons Station Seal Beach Detachment Norco,CA,orange,U.S. Navy,29170,14021,11547,1053.0,33.92377,-117.56946
+louisville-iap-standiford-fl-site-1,Louisville IAP-Standiford FL Site 1,KY,jefferson,Air National Guard,24758,19377,11471,327.0,38.17787,-85.7236
+nolf-brewton,NOLF Brewton,AL,escambia,U.S. Navy,18780,18780,11440,249.0,31.04865,-87.06447
+ng-picacho-aviation-ts,NG Picacho Aviation TS,AZ,pinal,Army National Guard,52496,18434,11398,479.0,32.66292,-111.48803
+wilson-usarc,Wilson USARC,NC,wilson,U.S. Army Reserve,21146,21146,11345,324.0,35.76457,-77.96393
+riverbank-aap,Riverbank AAP,CA,stanislaus,U.S. Army,17581,15212,11335,596.0,37.71688,-120.91934
+fort-benning,Fort Benning,GA,chattahoochee,U.S. Army,20719,20719,11144,287.0,32.39199,-84.81102
+beale-air-force-base,Beale Air Force Base,CA,yuba,U.S. Air Force,14580,14580,10985,611.0,39.12106,-121.39547
+ng-alcantra-armory-complex,NG Alcantra Armory Complex,AK,anchorage,Army National Guard,17245,17245,10983,616.0,61.60305,-149.37485
+memphis-iap,Memphis IAP,TN,shelby,Air National Guard,25434,19182,10856,389.0,35.0255,-89.96655
+fremont-usarc,Fremont USARC,NE,dodge,U.S. Army Reserve,18087,18087,10807,291.0,41.44273,-96.52053
+navsuppfac-beaufort-sc,NAVSUPPFAC Beaufort SC,SC,beaufort,U.S. Navy,18550,18550,10803,532.0,32.389,-80.68199
+ng-camp-atterbury,NG Camp Atterbury,IN,bartholomew,Army National Guard,19012,19012,10758,299.0,39.29758,-86.04642
+navsuppact-midsouth-memphis-tn,NAVSUPPACT Midsouth Memphis TN,TN,shelby,U.S. Navy,25434,18849,10693,389.0,35.33142,-89.87078
+indiana-army-ammunition-plant,Indiana Army Ammunition Plant,IN,clark,U.S. Army,17930,17930,10675,338.0,38.45227,-85.60601
+carlisle-barracks,Carlisle Barracks,PA,cumberland,U.S. Army,17578,17578,10571,391.0,40.20751,-77.16893
+navsuppact-mechanicsburg-pa,NAVSUPPACT Mechanicsburg PA,PA,cumberland,U.S. Navy,16808,16808,10201,391.0,40.2275,-76.98646
+ng-camp-adair-corvallis,NG Camp Adair Corvallis,OR,polk,Army National Guard,14446,14446,10148,583.0,44.71434,-123.27071
+mcghee-tyson-airport,McGhee Tyson Airport,TN,blount,Air National Guard,17863,17863,10119,430.0,35.81156,-84.0036
+nswc-carderock-div,NSWC Carderock Div,TN,shelby,U.S. Navy,25434,17672,10024,389.0,35.08835,-90.14138
+little-rock-air-force-base,Little Rock Air Force Base,AR,pulaski,U.S. Air Force,18281,18281,9883,314.0,34.904,-92.13847
+arbuckle-airfield,Arbuckle Airfield,FL,highlands,U.S. Air Force,18526,18526,9827,323.0,27.65218,-81.34766
+ng-camp-orchard-cantonement-area,NG Camp Orchard Cantonement Area,ID,ada,Army National Guard,19806,14349,9717,627.0,43.29628,-116.05742
+quonset-state-airport,Quonset State Airport,RI,newport,Air National Guard,14821,14821,9663,717.0,41.59685,-71.41842
+def-distr-reg-west-sharpe-site,Def Distr Reg West Sharpe Site,CA,san-joaquin,U.S. Army,24212,12899,9657,671.0,37.83989,-121.26865
+ng-lathrop,NG Lathrop,CA,san-joaquin,Army National Guard,24212,12899,9657,671.0,37.85398,-121.26904
+ng-knightstown,NG Knightstown,IN,rush,Army National Guard,17587,17587,9567,203.0,39.77135,-85.51687
+gen-mitchell-iap,Gen Mitchell IAP,WI,milwaukee,Air National Guard,17724,15236,9476,311.0,42.94105,-87.88799
+general-mitchell-iap-guard-east,General Mitchell IAP Guard East,WI,milwaukee,Air National Guard,17724,15236,9476,311.0,42.94411,-87.88286
+webster-field,Webster Field,MD,st-mary-s,U.S. Navy,14854,14854,9474,603.0,38.14584,-76.42785
+ng-camp-joseph-t-robinson,NG Camp Joseph T Robinson,AR,pulaski,Army National Guard,17340,17340,9448,314.0,34.90025,-92.30698
+eldridge-harrington-usarc,Eldridge-Harrington USARC,AR,faulkner,U.S. Army Reserve,17340,17340,9448,344.0,35.05969,-92.40997
+kirtland-air-force-base,Kirtland Air Force Base,NM,bernalillo,U.S. Air Force,28585,15060,9384,409.0,34.99764,-106.48187
+ng-mcnary-field-salem-aasf,NG McNary Field Salem AASF,OR,polk,Army National Guard,13340,13340,9382,583.0,44.91174,-122.99984
+sewage-evaporation-pond,Sewage Evaporation Pond,CA,kings,U.S. Navy,13618,13618,9368,513.0,36.24376,-119.88353
+nas-lemoore-ca,NAS Lemoore CA,CA,kings,U.S. Navy,13618,13618,9368,513.0,36.31909,-119.93407
+naval-research-laboratory-stennis-space-center,Naval Research Laboratory - Stennis Space Center,MS,hancock,U.S. Navy,16572,16572,9248,312.0,30.37952,-89.60267
+ng-fort-barfoot-mtc-and-fms-15,NG Fort Barfoot MTC & FMS 15,VA,nottoway,Army National Guard,15223,15223,9247,293.0,37.03673,-77.90927
+tooele-army-depot,Tooele Army Depot,UT,salt-lake,U.S. Army,36097,12689,9035,621.0,40.42716,-112.38171
+fort-adams-ri,Fort Adams RI,RI,newport,U.S. Navy,13445,13445,8858,717.0,41.47534,-71.33994
+gould-island-ri,Gould Island RI,RI,newport,U.S. Navy,13407,13407,8827,717.0,41.53701,-71.34491
+ng-fort-indiantown-gap,NG Fort Indiantown Gap,PA,dauphin,Army National Guard,14280,14280,8799,311.0,40.43488,-76.63167
+seymour-johnson-air-force-base,Seymour Johnson Air Force Base,NC,wayne,U.S. Air Force,16494,16494,8703,363.0,35.3479,-77.96258
+bradley-iap,Bradley IAP,CT,capitol-planning-region,Air National Guard,14380,14380,8696,45.0,41.93499,-72.70126
+ng-camp-hartell,NG Camp Hartell,CT,capitol-planning-region,Army National Guard,13739,13739,8694,45.0,41.9421,-72.66587
+ng-aasf,NG AASF,CT,capitol-planning-region,Army National Guard,13432,13432,8694,45.0,41.9444,-72.67341
+ng-macon-readiness-center,NG Macon Readiness Center,GA,bibb,Army National Guard,16045,16045,8661,294.0,32.86139,-83.60565
+pine-bluff-arsenal,Pine Bluff Arsenal,AR,jefferson,U.S. Army,15756,15756,8583,227.0,34.32577,-92.085
+joliet-aap-elwood,Joliet AAP Elwood,IL,will,U.S. Army,24393,13599,8571,400.0,41.35756,-88.06587
+newington-defense-fuel-support-point,Newington Defense Fuel Support Point,NH,rockingham,U.S. Air Force,12539,12539,8547,649.0,43.10619,-70.79592
+pease-angb-nh,Pease ANGB NH,NH,rockingham,Air National Guard,12539,12539,8547,649.0,43.08908,-70.81865
+ng-sea-girt-nj-ngtc,NG Sea Girt NJ NGTC,NJ,monmouth,Army National Guard,12267,12267,8443,658.0,40.1238,-74.03727
+robins-afb,Robins AFB,GA,twiggs,U.S. Air Force,15583,15583,8404,242.0,32.61755,-83.58158
+birmingham-airport,Birmingham Airport,AL,jefferson,Air National Guard,22202,14972,8324,345.0,33.57128,-86.75424
+ng-aasf02-birmingham,NG AASF02 Birmingham,AL,jefferson,Army National Guard,22202,14972,8324,345.0,33.57105,-86.75015
+ng-camp-ravenna-joint-military-training-center,NG Camp Ravenna Joint Military Training Center,OH,portage,Army National Guard,15275,15275,8206,307.0,41.19718,-81.08483
+fairchild-air-force-base,Fairchild Air Force Base,WA,spokane,U.S. Air Force,22333,12488,8202,521.0,47.61866,-117.64839
+fairchild-recreation-annex,Fairchild Recreation Annex,WA,spokane,U.S. Air Force,22333,12488,8202,521.0,47.51885,-117.69173
+w-silver-spring-complex,W Silver Spring Complex,WI,milwaukee,U.S. Army Reserve,17724,13146,8196,311.0,43.1228,-87.97728
+new-boston-air-station,New Boston Air Station,NH,hillsborough,U.S. Air Force,12274,12274,8100,557.0,42.93717,-71.64125
+navrescen-w-palm-beach,NAVRESCEN W Palm Beach,FL,palm-beach,U.S. Navy Reserve,36784,11961,8048,540.0,26.6936,-80.09347
+white-bluff,White Bluff,WA,spokane,U.S. Air Force,22333,12143,8006,521.0,47.70266,-117.57747
+orchard-combat-training-center,Orchard Combat Training Center,ID,ada,Army National Guard,19806,11570,8005,627.0,43.23008,-116.14291
+joint-base-cape-cod,Joint Base Cape Cod,MA,barnstable,Army National Guard,11322,11322,7985,683.0,41.70044,-70.54477
+cso-nas-alameda,CSO NAS Alameda,CA,fresno,U.S. Navy,28123,11234,7908,525.0,36.78082,-119.70199
+fresno-yosemite-international-ang,Fresno Yosemite International ANG,CA,fresno,Air National Guard,28123,11234,7908,525.0,36.77205,-119.71344
+ng-training-site,NG Training Site,NH,strafford,Army National Guard,12064,12064,7840,495.0,43.27781,-71.12222
+naval-submarine-base-new-london,Naval Submarine Base New London,CT,southeastern-connecticut-planning-region,U.S. Navy,12438,12438,7839,49.0,41.39955,-72.08615
+ng-camp-smith-tng-site,NG Camp Smith Tng Site,NY,rockland,Army National Guard,11411,11411,7802,753.0,41.31175,-73.95068
+ng-jackson-bks,NG Jackson Bks,LA,orleans,Army National Guard,12720,12720,7761,383.0,29.96108,-90.00546
+marforres-hqtrs,MARFORRES HQTRS,LA,orleans,U.S. Marine Corps Reserve,12720,12720,7761,383.0,29.9502,-90.0367
+barnes-map-ang,Barnes Map ANG,MA,hampden,Air National Guard,14601,12477,7732,403.0,42.16937,-72.718
+military-ocean-terminal-sunny-point,Military Ocean Terminal Sunny Point,NC,new-hanover,U.S. Army,12754,12754,7625,491.0,34.01625,-77.97981
+west-point-military-reservation,West Point Military Reservation,NY,rockland,U.S. Army,10960,10960,7505,753.0,41.36149,-74.02489
+constitution-island,Constitution Island,NY,putnam,U.S. Army,10960,10960,7505,655.0,41.40509,-73.95353
+reno-tahoe-iap,Reno Tahoe IAP,NV,storey,Air National Guard,10272,10272,7475,532.0,39.50016,-119.77513
+woolmarket-de-soto,Woolmarket (De Soto),MS,harrison,U.S. Navy,14075,14075,7442,350.0,30.5417,-88.97182
+ng-hiller-readiness-center,NG Hiller Readiness Center,PA,fayette,Army National Guard,13159,13159,7421,224.0,40.01073,-79.90984
+naval-support-activity-panama-city,Naval Support Activity Panama City,FL,bay,U.S. Navy,15051,13000,7395,463.0,30.17256,-85.7522
+pittsburgh-iap-ars,Pittsburgh IAP ARS,PA,allegheny,AFR,23182,13030,7349,294.0,40.49357,-80.21105
+pittsburgh-iap-ang,Pittsburgh IAP ANG,PA,allegheny,Air National Guard,23182,13030,7349,294.0,40.49303,-80.2105
+navpmossp-mtn-view,NAVPMOSSP Mtn View,CA,alameda,U.S. Navy,9510,9000,7349,1053.0,37.41291,-122.0284
+westover-arb,Westover ARB,MA,hampden,AFR,14601,11650,7316,403.0,42.1991,-72.5365
+cbc-gulfport-ms,CBC Gulfport MS,MS,harrison,U.S. Navy,14019,13730,7308,350.0,30.37795,-89.1264
+gulfport-biloxi-regional-airport-ang,Gulfport-Biloxi Regional Airport (ANG),MS,harrison,Air National Guard,14019,13730,7308,350.0,30.41073,-89.06121
+ng-gulfport-avcrad,NG Gulfport AVCRAD,MS,harrison,Army National Guard,14019,13730,7308,350.0,30.41527,-89.0629
+keesler-training-annex-no-1,Keesler Training Annex No 1,MS,harrison,U.S. Air Force,14019,13730,7308,350.0,30.40803,-88.95814
+townsend-bombing-range,Townsend Bombing Range,GA,wayne,U.S. Marine Corps,15867,15867,7278,300.0,31.52245,-81.64913
+camp-frank-d-merrill,Camp Frank D Merrill,GA,lumpkin,U.S. Army,11167,11167,7269,419.0,34.62854,-84.1037
+tulsa-iap,Tulsa IAP,OK,tulsa,Air National Guard,22587,13323,7137,340.0,36.21701,-95.87477
+naval-base-ventura-county-point-mugu-operating-facility,Naval Base Ventura County - Point Mugu Operating Facility,CA,ventura,U.S. Navy,16381,8783,7055,1010.0,34.11233,-119.11001
+naval-base-ventura-county-port-hueneme-operating-facility,Naval Base Ventura County - Port Hueneme Operating Facility,CA,ventura,U.S. Navy,16381,8783,7055,1010.0,34.1629,-119.20841
+channel-islands-ang-station,Channel Islands ANG Station,CA,ventura,Air National Guard,16381,8783,7055,1010.0,34.13946,-119.11093
+ng-sparta-armory,NG Sparta Armory,IL,randolph,Army National Guard,12186,12186,7001,191.0,38.15991,-89.72396
+joint-base-elmendorf-richardson,Joint Base Elmendorf-Richardson,AK,anchorage,U.S. Air Force,16018,10574,6988,616.0,61.26541,-149.67055
+ng-rw-shepherd-hope-hull,NG RW Shepherd Hope Hull,AL,montgomery,Army National Guard,11941,11941,6739,332.0,32.28723,-86.39504
+ng-montgomery-jfhq-afrc-csms-01,NG Montgomery JFHQ AFRC / CSMS 01,AL,montgomery,Army National Guard,11936,11936,6730,332.0,32.40583,-86.25936
+maxwell-gunter-air-force-base,Maxwell-Gunter Air Force Base,AL,montgomery,U.S. Air Force,11936,11936,6730,332.0,32.38599,-86.34053
+montgomery-regional-airport-angb,Montgomery Regional Airport ANGB,AL,montgomery,Air National Guard,11909,11909,6722,332.0,32.30471,-86.40143
+pillar-point-space-force-station,Pillar Point Space Force Station,CA,san-mateo,U.S. Air Force,8175,8175,6674,1242.0,37.49894,-122.49802
+naval-air-station-whidbey-island,Naval Air Station Whidbey Island,WA,island,U.S. Navy,9273,9273,6623,691.0,48.33839,-122.66011
+racon-hill,Racon Hill,WA,island,U.S. Navy,9273,9273,6623,691.0,48.32266,-122.66456
+letterkenny-army-depot,Letterkenny Army Depot,PA,franklin,U.S. Army,10527,10527,6489,362.0,40.02033,-77.70182
+ng-camp-villere,NG Camp Villere,LA,st-tammany,Army National Guard,15406,10921,6408,395.0,30.32322,-89.80866
+ng-stones-ranch-military-res,NG Stones Ranch Military Res,CT,southeastern-connecticut-planning-region,Army National Guard,11560,11560,6373,49.0,41.36511,-72.27199
+ng-vts-catoosa,NG VTS Catoosa,GA,catoosa,Army National Guard,12176,12176,6349,345.0,34.93124,-85.05917
+ng-hammond-airport,NG Hammond Airport,LA,tangipahoa,Army National Guard,10702,10702,6300,336.0,30.52395,-90.41228
+ng-lane-county-afrc-fms-5,NG Lane County AFRC FMS 5,OR,lane,Army National Guard,11976,9007,6221,541.0,44.06567,-122.9778
+tobyhanna-army-depot,Tobyhanna Army Depot,PA,monroe,U.S. Army,10771,10771,6144,361.0,41.1976,-75.42952
+longhorn-aap,Longhorn AAP,TX,marion,U.S. Army,10801,10801,6104,267.0,32.67503,-94.13388
+chattanooga-vaap-usarc,Chattanooga (VAAP) USARC,TN,hamilton,U.S. Army Reserve,13682,11493,6071,411.0,35.07549,-85.15303
+barksdale-air-force-base,Barksdale Air Force Base,LA,bossier,U.S. Air Force,10439,10439,5937,390.0,32.50028,-93.59994
+hunt-stagefield-al,Hunt Stagefield AL,AL,dale,U.S. Army,10995,10995,5899,269.0,31.38016,-85.58011
+cpt-david-d-phillips-usarc,CPT David D Phillips USARC,MI,jackson,U.S. Army Reserve,10286,10286,5852,246.0,42.26129,-84.43091
+ng-camp-minden-training-site,NG Camp Minden Training Site,LA,webster,Army National Guard,10157,10157,5798,231.0,32.55944,-93.3934
+goldberg-stagefield-al,Goldberg Stagefield AL,AL,dale,U.S. Army,10749,10749,5770,269.0,31.41516,-85.4634
+fort-novosel,Fort Novosel,AL,dale,U.S. Army,10718,10718,5764,269.0,31.40392,-85.7473
+mcconnell-afb,McConnell AFB,KS,sedgwick,U.S. Air Force,19169,10925,5761,313.0,37.62176,-97.25641
+toth-stagefield-al,Toth Stagefield AL,AL,dale,U.S. Army,10608,10608,5715,269.0,31.22858,-85.55871
+cairns-basefield-al,Cairns Basefield AL,AL,dale,U.S. Army,10608,10608,5715,269.0,31.27861,-85.71499
+allen-stagefield-al,Allen Stagefield AL,AL,geneva,U.S. Army,10608,10608,5715,281.0,31.231,-85.65063
+des-moines-iap,Des Moines IAP,IA,polk,Air National Guard,15299,9744,5673,369.0,41.54435,-93.66604
+shell-basefield-al,Shell Basefield AL,AL,coffee,U.S. Army,10557,10557,5657,384.0,31.3626,-85.84898
+blakeslee-air-force-recreation-area,Blakeslee Air Force Recreation Area,NC,new-hanover,U.S. Air Force,9257,9257,5612,491.0,33.98117,-77.91659
+tyndall-air-force-base,Tyndall Air Force Base,FL,bay,U.S. Air Force,15051,9835,5603,463.0,30.0457,-85.55166
+ng-camp-nett,NG Camp Nett,CT,southeastern-connecticut-planning-region,Army National Guard,9263,9263,5559,49.0,41.3314,-72.18794
+ng-lexington-aasf-no-1,NG Lexington AASF No 1,OK,mcclain,Army National Guard,9865,9865,5501,371.0,35.02501,-97.2312
+camp-dodge,Camp Dodge,IA,polk,Army National Guard,15299,9392,5496,369.0,41.80989,-93.78114
+highbluff-stagefield-al,Highbluff Stagefield AL,AL,geneva,U.S. Army,10200,10200,5489,281.0,31.1507,-85.73758
+des-moines-ia,"Des Moines, IA",IA,polk,U.S. Marine Corps Reserve,15299,9331,5474,369.0,41.74039,-93.76808
+ng-frankfort-boone-ng-center,NG Frankfort Boone NG Center,KY,franklin,Army National Guard,9094,9094,5428,289.0,38.18531,-84.90899
+rivanna-station,Rivanna Station,VA,charlottesville-city,U.S. Army,8900,8900,5425,556.0,38.15549,-78.41368
+ng-hollis-plains-training-site,NG Hollis Plains Training Site,ME,york,Army National Guard,8223,8223,5329,500.0,43.66879,-70.66375
+ng-carville-gillis-long-center,NG Carville Gillis Long Center,LA,ascension,Army National Guard,8744,8744,5132,401.0,30.20112,-91.12895
+ng-santa-fe-onate-complex-ts,NG Santa Fe - Onate Complex TS,NM,santa-fe,Army National Guard,8296,8296,5042,536.0,35.56832,-106.08487
+ng-baton-rouge-afrc,NG Baton Rouge AFRC,LA,west-baton-rouge,Army National Guard,8512,8512,4986,370.0,30.35781,-91.14086
+ng-new-castle-readiness-center-fms-9,NG New Castle Readiness Center/FMS 9,PA,lawrence,Army National Guard,9434,9434,4946,216.0,40.97931,-80.32479
+new-castle-amsa-110-g,New Castle AMSA 110 (G),PA,lawrence,U.S. Army Reserve,9434,9434,4946,216.0,41.00788,-80.38664
+ng-mta-camp-crowder-neosho,NG MTA Camp Crowder Neosho,MO,newton,Army National Guard,9173,9173,4895,263.0,36.79338,-94.36502
+fort-huachuca,Fort Huachuca,AZ,santa-cruz,U.S. Army,8073,8073,4860,371.0,31.56748,-110.32958
+youngstown,Youngstown,OH,trumbull,AFR,9254,9254,4820,208.0,41.26644,-80.67217
+ng-st-cloud-ng-armory,NG St Cloud NG Armory,MN,benton,Army National Guard,7713,7713,4799,371.0,45.56488,-94.17742
+holston-army-ammunition-plant,Holston Army Ammunition Plant,TN,hawkins,U.S. Army,9321,9321,4791,304.0,36.52535,-82.64495
+toledo-exp-airport,Toledo/Exp Airport,OH,fulton,Air National Guard,8386,8386,4773,268.0,41.58653,-83.79197
+riverine-range,Riverine Range,MS,hancock,U.S. Navy,8157,8157,4764,312.0,30.39206,-89.65401
+nuwc-fishers-island-ny,NUWC Fishers Island NY,NY,suffolk,U.S. Navy,27658,7640,4723,721.0,41.25558,-72.006
+ng-st-cloud-aasf,NG St Cloud AASF,MN,benton,Army National Guard,7470,7470,4654,371.0,45.53908,-94.05579
+ng-fort-wolters,NG Fort Wolters,TX,parker,Army National Guard,9845,9062,4630,569.0,32.86483,-98.02964
+ng-johnson-city-gray,NG Johnson City Gray,TN,washington,Army National Guard,8878,8878,4586,383.0,36.42133,-82.48876
+naval-air-station-joint-reserve-base-new-orleans,Naval Air Station Joint Reserve Base New Orleans,LA,orleans,U.S. Navy Reserve,7591,7451,4495,383.0,29.83132,-90.02073
+ng-springfield-avcrad-new,NG Springfield AVCRAD (New),MO,greene,Army National Guard,11533,8354,4486,300.0,37.25328,-93.39096
+truax-angb,Truax ANGB,WI,dane,Air National Guard,7035,7035,4425,516.0,43.13066,-89.33594
+lake-of-the-ozarks-recreation,Lake Of The Ozarks Recreation,MO,camden,U.S. Army,8445,8445,4360,366.0,38.08934,-92.60502
+ng-auburn-training-site,NG Auburn Training Site,ME,androscoggin,Army National Guard,7173,7173,4309,378.0,44.08629,-70.2828
+runkle-stagefield-al,Runkle Stagefield AL,AL,coffee,U.S. Army,7821,7821,4215,384.0,31.34039,-86.09189
+stinson-5ab-stagefield-al,Stinson 5AB Stagefield AL,AL,coffee,U.S. Army,7821,7821,4215,384.0,31.35958,-86.01395
+brown-4b-stagefield-al,Brown 4b Stagefield AL,AL,coffee,U.S. Army,7821,7821,4215,384.0,31.38632,-85.97227
+ng-ctc-fort-custer-trng-center,NG CTC Fort Custer Trng Center,MI,kalamazoo,Army National Guard,7723,7723,4203,301.0,42.29944,-85.31772
+skelly-stagefield-al,Skelly Stagefield AL,AL,coffee,U.S. Army,7711,7711,4166,384.0,31.28573,-86.12984
+tac-x-stagefield-al,Tac X Stagefield AL,AL,geneva,U.S. Army,7711,7711,4166,281.0,31.12254,-85.9791
+yuma-proving-ground,Yuma Proving Ground,AZ,yuma,U.S. Army,15924,7085,4081,375.0,33.10532,-114.21361
+marine-corps-air-station-yuma,Marine Corps Air Station Yuma,AZ,yuma,U.S. Marine Corps,15924,7085,4081,375.0,32.64535,-114.60228
+barry-goldwater-range,Barry Goldwater Range,AZ,yuma,U.S. Marine Corps,15924,7085,4081,375.0,32.49828,-114.08323
+martinez-lake,Martinez Lake,AZ,yuma,U.S. Marine Corps,15924,7085,4081,375.0,32.98628,-114.47536
+west-bank,West Bank,LA,orleans,U.S. Navy,7591,6629,4047,383.0,29.94916,-90.03424
+fort-wayne-iap-3-8785-acres,Fort Wayne IAP-3 8785 Acres,IN,allen,Air National Guard,13519,7562,4007,283.0,40.98121,-85.17985
+fort-wayne-iap-2-1877-acres,Fort Wayne IAP-2 1877 Acres,IN,allen,Air National Guard,13519,7562,4007,283.0,40.98568,-85.17559
+galveston-tx-mcrc,Galveston TX MCRC,TX,galveston,U.S. Marine Corps Reserve,15609,7077,3971,441.0,29.33526,-94.7676
+nas-kingsville-tx,NAS Kingsville TX,TX,kleberg,U.S. Navy,7269,7269,3966,316.0,27.49718,-97.81306
+scranton-army-ammunition-plant,Scranton Army Ammunition Plant,PA,lackawanna,U.S. Army,7191,7191,3920,275.0,41.40418,-75.66591
+fort-leonard-wood,Fort Leonard Wood,MO,pulaski,U.S. Army,7537,7537,3861,326.0,37.70549,-92.15713
+pueblo-chemical-depot,Pueblo Chemical Depot,CO,pueblo,U.S. Army,14121,6692,3856,410.0,38.31715,-104.33242
+blue-grass-army-depot,Blue Grass Army Depot,KY,madison,U.S. Army,6889,6889,3837,355.0,37.69895,-84.21745
+naval-surface-warfare-center-carderock-division-acoustic-research-detachment,Naval Surface Warfare Center Carderock Division - Acoustic Research Detachment,ID,kootenai,U.S. Navy,8020,5600,3831,615.0,47.97732,-116.56156
+stewart-annex,Stewart Annex,NY,orange,U.S. Army,6783,5901,3831,516.0,41.49259,-74.09434
+stewart-iap,Stewart IAP,NY,orange,Air National Guard,6783,5901,3831,516.0,41.50141,-74.08435
+alf-orange,ALF Orange,TX,jim-wells,U.S. Navy,6922,6922,3808,308.0,27.8961,-98.04325
+fort-sill,Fort Sill,OK,comanche,U.S. Army,9150,7669,3784,313.0,34.68227,-98.4834
+ng-camp-sherman-joint-training-center,NG Camp Sherman Joint Training Center,OH,ross,Army National Guard,6857,6857,3719,268.0,39.35563,-82.95095
+ng-west-camp,NG West Camp,SD,pennington,Army National Guard,6383,6180,3703,457.0,44.07319,-103.30684
+ng-camp-rapid,NG Camp Rapid,SD,pennington,Army National Guard,6383,6180,3703,457.0,44.08014,-103.26695
+w-k-kellogg,W K Kellogg,MI,calhoun,Air National Guard,6800,6800,3702,234.0,42.31526,-85.25176
+moody-air-force-base,Moody Air Force Base,GA,lanier,U.S. Air Force,7211,7211,3628,308.0,30.9726,-83.16619
+fort-riley,Fort Riley,KS,riley,U.S. Army,7254,7254,3614,375.0,39.18668,-96.82087
+ng-camp-perry-joint-training-center,NG Camp Perry Joint Training Center,OH,ottawa,Army National Guard,6308,6308,3483,272.0,41.54237,-83.02165
+cheyenne-regional-airport,Cheyenne Regional Airport,WY,laramie,Air National Guard,8937,5743,3477,524.0,41.16185,-104.82028
+francis-e-warren-air-force-base,Francis E. Warren Air Force Base,WY,laramie,U.S. Air Force,8937,5743,3477,524.0,41.1648,-104.86321
+ellsworth-afb,Ellsworth AFB,SD,pennington,U.S. Air Force,6383,5729,3434,457.0,44.15187,-103.09353
+jackson-iap-thompson-field,Jackson IAP Thompson Field,MS,rankin,Air National Guard,9532,6085,3432,360.0,32.32394,-90.08265
+ng-lincoln-aasf-readiness-center,NG Lincoln AASF/Readiness Center,NE,lancaster,Army National Guard,8236,5562,3418,386.0,40.83728,-96.75497
+lincoln-map,Lincoln Map,NE,lancaster,Air National Guard,8236,5562,3418,386.0,40.84102,-96.75387
+badger-aap,Badger AAP,WI,sauk,U.S. Army,5182,5182,3395,369.0,43.35222,-89.73326
+anniston-army-depot,Anniston Army Depot,AL,calhoun,U.S. Army,6601,6601,3393,265.0,33.65325,-85.96913
+ng-clarke-range-complex,NG Clarke Range Complex,AL,calhoun,Army National Guard,6601,6601,3393,265.0,33.71792,-85.95019
+usar-keystone-ord-outdoor-tng,USAR Keystone Ord Outdoor Tng,PA,crawford,U.S. Army Reserve,6464,6464,3355,217.0,41.54933,-80.24317
+nsa-saratoga-springs-ny,NSA Saratoga Springs NY,NY,saratoga,U.S. Navy,5789,5789,3308,432.0,43.07983,-73.82131
+ng-youngstown-tng-site,NG Youngstown Tng Site,NY,niagara,Army National Guard,5971,5971,3234,261.0,43.2375,-78.97269
+niagara-falls,Niagara Falls,NY,niagara,AFR,5971,5971,3234,261.0,43.11322,-78.95006
+francis-s-gabreski-airport,Francis S Gabreski Airport,NY,suffolk,Air National Guard,27658,4793,3185,721.0,40.83672,-72.64311
+ng-bethany-beach-training-site,NG Bethany Beach Training Site,DE,sussex,Army National Guard,11464,5175,3175,457.0,38.5476,-75.0633
+ng-lansing-joint-forces-readiness-center,NG Lansing Joint Forces Readiness Center,MI,clinton,Army National Guard,5648,5648,3138,325.0,42.76816,-84.57132
+ng-biak-training-center-coutes,NG Biak Training Center COUTES,OR,deschutes,Army National Guard,7732,4380,3136,647.0,44.20003,-121.11666
+vandenberg-space-force-base,Vandenberg Space Force Base,CA,santa-barbara,U.S. Air Force,7745,4048,3131,833.0,34.71357,-120.55813
+nas-brunswick-me,NAS Brunswick ME,ME,sagadahoc,U.S. Navy,4853,4853,3100,437.0,43.88648,-69.93258
+outdoor-recreation-ctr,Outdoor Recreation Ctr,NY,saratoga,U.S. Navy,5382,5382,3050,432.0,43.03019,-73.89749
+ng-thunderbird-youth-academy,NG Thunderbird Youth Academy,OK,mayes,Army National Guard,5687,5687,2969,264.0,36.29569,-95.29213
+schenectady-ang-map,Schenectady ANG MAP,NY,schenectady,Air National Guard,5166,5166,2961,315.0,42.85218,-73.92281
+navrescen-schenectady,NAVRESCEN Schenectady,NY,schenectady,U.S. Navy,5166,5166,2961,315.0,42.85753,-73.93141
+dyess-air-force-base,Dyess Air Force Base,TX,taylor,U.S. Air Force,8280,5526,2921,358.0,32.42286,-99.83915
+nrc-mcrc-tallahassee,NRC-MCRC Tallahassee,FL,leon,U.S. Navy Reserve,8611,5310,2910,362.0,30.43006,-84.33809
+rock-island-arsenal,Rock Island Arsenal,IL,rock-island,U.S. Army,5334,5334,2907,214.0,41.51707,-90.54076
+whiteman-air-force-base,Whiteman Air Force Base,MO,johnson,U.S. Air Force,5550,5550,2904,382.0,38.72991,-93.55538
+radford-army-ammunition-plant,Radford Army Ammunition Plant,VA,radford-city,U.S. Army,5105,5105,2846,321.0,37.18708,-80.54249
+presidio-of-monterey,Presidio of Monterey,CA,santa-cruz,U.S. Army,3505,3505,2838,1047.0,36.60324,-121.91215
+navy-annex,Navy Annex,CA,santa-cruz,U.S. Navy,3505,3505,2838,1047.0,36.59165,-121.8608
+navsuppact-monterey-ca,NAVSUPPACT Monterey CA,CA,santa-cruz,U.S. Navy,3505,3505,2838,1047.0,36.59734,-121.87341
+ng-jfhq-augusta-me,NG JFHQ Augusta ME,ME,kennebec,Army National Guard,5017,5017,2811,358.0,44.35194,-69.79434
+joe-foss-field,Joe Foss Field,SD,minnehaha,Air National Guard,7541,4655,2774,397.0,43.57844,-96.7439
+ng-ts-ike-skelton-jefferson-city,NG TS Ike Skelton Jefferson City,MO,cole,Army National Guard,5142,5142,2769,308.0,38.55148,-92.0684
+ng-bend-cotef,NG Bend Cotef,OR,deschutes,Army National Guard,7732,3763,2764,647.0,44.0258,-121.12829
+ng-las-cruces,NG Las Cruces,NM,do-a-ana,Army National Guard,10451,4775,2746,394.0,32.27616,-106.93519
+watervliet-arsenal,Watervliet Arsenal,NY,rensselaer,U.S. Army,4612,4612,2743,338.0,42.71983,-73.70813
+yukon-weapons-range,Yukon Weapons Range,AK,fairbanks-north-star,U.S. Air Force,6166,4887,2686,500.0,64.76801,-146.88992
+eielson-air-force-base,Eielson Air Force Base,AK,fairbanks-north-star,U.S. Air Force,6166,4887,2686,500.0,64.67355,-147.06001
+arnold-air-force-base,Arnold Air Force Base,TN,coffee,U.S. Air Force,5338,5338,2611,372.0,35.36464,-86.07967
+ng-itc-camp-san-luis-obisbo,NG ITC Camp San Luis Obisbo,CA,san-luis-obispo,Army National Guard,5580,3192,2567,886.0,35.33955,-120.70305
+camp-roberts,Camp Roberts,CA,san-luis-obispo,Army National Guard,5580,3192,2567,886.0,35.7816,-120.78004
+rosecrans-map-139ag,Rosecrans MAP (139AG),MO,buchanan,Air National Guard,4374,4374,2539,231.0,39.76658,-94.902
+verona-defense-fuel-support-point,Verona Defense Fuel Support Point,NY,oneida,U.S. Air Force,4739,4739,2510,253.0,43.12692,-75.59124
+st-joseph-usarc,St Joseph USARC,MO,buchanan,U.S. Army Reserve,4278,4278,2495,231.0,39.77855,-94.80507
+ng-saint-george-fms-5b,NG Saint George/FMS 5B,UT,washington,Army National Guard,9914,3404,2347,567.0,37.03377,-113.54714
+forbes-field-ang,Forbes Field ANG,KS,shawnee,Air National Guard,5429,4321,2307,289.0,38.95754,-95.68113
+ng-jfhq-kansas,NG JFHQ-Kansas,KS,shawnee,Army National Guard,5429,4321,2307,289.0,39.02017,-95.68324
+general-wayne-a-downing-peoria-iap,General Wayne A Downing Peoria IAP,IL,peoria,Air National Guard,4969,4237,2298,204.0,40.66233,-89.70475
+malmstrom-air-force-base,Malmstrom Air Force Base,MT,cascade,U.S. Air Force,5408,3772,2257,435.0,47.50586,-111.18258
+great-falls-iap,Great Falls IAP,MT,cascade,Air National Guard,5408,3772,2257,435.0,47.47655,-111.36498
+ng-camp-gruber,NG Camp Gruber,OK,muskogee,Army National Guard,4435,4435,2199,248.0,35.6982,-95.16727
+mansfield-lahm-airport-ang-179th-aw,Mansfield Lahm Airport ANG 179th AW,OH,richland,Air National Guard,4126,4126,2166,233.0,40.81196,-82.51733
+ng-ts-camp-johnson,NG TS Camp Johnson,VT,chittenden,Army National Guard,3342,3342,2129,575.0,44.49962,-73.16462
+burlington-iap,Burlington IAP,VT,chittenden,Air National Guard,3342,3342,2129,575.0,44.47443,-73.14791
+ng-ethan-allen-afb-mta,NG Ethan Allen AFB MTA,VT,chittenden,Army National Guard,3342,3342,2129,575.0,44.5099,-73.16356
+ng-so-burlington-aasf-and-rc,NG So Burlington AASF and RC,VT,chittenden,Army National Guard,3342,3342,2129,575.0,44.48285,-73.165
+syracuse-mcrc,Syracuse MCRC,NY,onondaga,U.S. Marine Corps Reserve,6570,3896,2102,270.0,43.09865,-76.12353
+muscatatuck-urban-training-center,Muscatatuck Urban Training Center,IN,jennings,Army National Guard,3868,3868,2072,247.0,39.05134,-85.52474
+ng-marseilles-mta-tng-area,NG Marseilles (MTA Tng Area),IL,lasalle,Army National Guard,3466,3466,2048,248.0,41.28709,-88.68149
+joint-systems-manufacturing-center-lima,Joint Systems Manufacturing Center - Lima,OH,allen,U.S. Army,3851,3851,2030,243.0,40.69999,-84.13437
+ng-muskogee-afrc,NG Muskogee AFRC,OK,muskogee,Army National Guard,4089,4089,2029,248.0,35.66037,-95.37353
+hancock-field,Hancock Field,NY,onondaga,Air National Guard,6570,3733,2018,270.0,43.1066,-76.09983
+ng-ts-waco-lta,NG TS Waco LTA,MT,yellowstone,Army National Guard,7415,3403,2015,479.0,46.00865,-107.80786
+grissom-arb,Grissom ARB,IN,miami,AFR,4051,4051,2008,195.0,40.65753,-86.14734
+ng-rochester-nga-and-oms-2,NG Rochester NGA and OMS 2,MN,olmsted,Army National Guard,3135,3135,2000,418.0,43.99695,-92.43167
+kawaihae-mil-reserve,Kawaihae Mil Reserve,HI,hawaii,U.S. Army,5046,2945,1969,623.0,20.03188,-155.82995
+kilauea-mil-reserve,Kilauea Mil Reserve,HI,hawaii,U.S. Army,5046,2945,1969,623.0,19.43396,-155.27392
+pohakuloa-training-area,Pohakuloa Training Area,HI,hawaii,U.S. Army,5046,2945,1969,623.0,19.71491,-155.62703
+ng-ts-keaukaha-mil-res,NG TS Keaukaha Mil Res,HI,hawaii,Army National Guard,5046,2945,1969,623.0,19.70656,-155.03849
+morgantown-usarc,Morgantown USARC,WV,monongalia,U.S. Army Reserve,3616,3616,1944,381.0,39.58674,-79.95144
+ng-bangor-training-site,NG Bangor Training Site,ME,waldo,Army National Guard,3506,3506,1933,351.0,44.80955,-68.8334
+jefferson-proving-ground,Jefferson Proving Ground,IN,jefferson,U.S. Army,3574,3574,1924,252.0,38.95042,-85.41763
+duluth-iap,Duluth IAP,MN,carlton,Air National Guard,3111,3111,1892,350.0,46.84426,-92.17964
+ng-duluth-ng-armory,NG Duluth NG Armory,MN,carlton,Army National Guard,3111,3111,1892,350.0,46.8337,-92.15883
+hector-iap,Hector IAP,ND,cass,Air National Guard,4883,3124,1857,436.0,46.9137,-96.80442
+ng-mta-ft-wm-henry-harrison,NG MTA Ft Wm Henry Harrison,MT,jefferson,Army National Guard,2923,2923,1838,569.0,46.62615,-112.14646
+fort-wm-harrison-amsa-75-g,Fort Wm Harrison AMSA 75 G,MT,jefferson,U.S. Army Reserve,2923,2923,1838,569.0,46.6282,-112.09576
+ng-ts-ethan-allen-range,NG TS Ethan Allen Range,VT,chittenden,Army National Guard,2821,2821,1835,575.0,44.47171,-72.89621
+mountain-home-air-force-base,Mountain Home Air Force Base,ID,elmore,U.S. Air Force,3539,2976,1834,464.0,43.04893,-115.86586
+ng-springfield-ts-cp-lincoln,NG Springfield (TS Cp Lincoln),IL,sangamon,Army National Guard,5087,3282,1826,257.0,39.82366,-89.67001
+cannon-afb-site-2,Cannon AFB Site 2,NM,curry,U.S. Air Force,3714,3342,1826,333.0,34.40919,-103.32824
+capital-airport,Capital Airport,IL,sangamon,Air National Guard,5087,3282,1826,257.0,39.84789,-89.66772
+cannon-air-force-base,Cannon Air Force Base,NM,curry,U.S. Air Force,3714,3342,1826,333.0,34.38645,-103.31752
+joint-base-lewis-mcchord,Joint Base Lewis-McChord,WA,yakima,U.S. Army,7582,2887,1824,454.0,46.76585,-120.63907
+melrose-air-force-range,Melrose Air Force Range,NM,roosevelt,U.S. Air Force,3313,3313,1812,271.0,34.28607,-103.77945
+fort-smith-map,Fort Smith Map,AR,sebastian,Air National Guard,5243,3501,1786,278.0,35.26721,-94.12808
+ng-fort-chaffee-mtc,NG Fort Chaffee MTC,AR,sebastian,Army National Guard,5243,3501,1786,278.0,35.25681,-94.16373
+fort-mccoy,Fort McCoy,WI,monroe,U.S. Army Reserve,3062,3062,1784,346.0,44.03353,-90.67656
+ng-helena-aviation-rc-aasf-c12,NG Helena Aviation RC- AASF- C12,MT,broadwater,Army National Guard,2830,2830,1783,602.0,46.60844,-111.97105
+holloman-air-force-base,Holloman Air Force Base,NM,otero,U.S. Air Force,4261,3355,1780,336.0,32.91778,-106.13363
+mclaughlin-angb,McLaughlin ANGB,WV,kanawha,Air National Guard,5516,3270,1725,218.0,38.37319,-81.58952
+hulman-fld,Hulman Fld,IN,vigo,Air National Guard,3549,3549,1716,203.0,39.4525,-87.29611
+fort-drum,Fort Drum,NY,jefferson,U.S. Army,4592,3688,1716,312.0,44.12481,-75.59207
+ng-edgemeade-ts-mtn-home,NG Edgemeade TS Mtn Home,ID,elmore,Army National Guard,3539,2779,1712,464.0,43.14424,-115.65253
+biometric-technology-center-defense-forensics-and-biometrics,Biometric Technology Center Defense Forensics and Biometrics,WV,harrison,OTHER,3168,3168,1703,244.0,39.32645,-80.26495
+nevada-test-and-training-range,Nevada Test and Training Range,NV,nye,U.S. Air Force,5362,2732,1695,436.0,37.3064,-116.19855
+tonopah-auxiliary-airfield-annex-2,Tonopah Auxiliary Airfield Annex 2,NV,nye,U.S. Air Force,5362,2732,1695,436.0,37.88344,-116.7661
+hardwood-range,Hardwood Range,WI,wood,Air National Guard,3053,3053,1687,242.0,44.23459,-90.05405
+ng-hollidaysburg-readiness-center,NG Hollidaysburg Readiness Center,PA,blair,Army National Guard,3049,3040,1687,228.0,40.43916,-78.41481
+joint-expeditionary-base-little-creek-fort-story-wallops-island,Joint Expeditionary Base Little Creek-Fort Story - Wallops Island,VA,accomack,U.S. Navy,2895,2895,1674,362.0,37.88618,-75.46865
+lock-haven-usarc,Lock Haven USARC,PA,clinton,U.S. Army Reserve,2829,2829,1667,269.0,41.15239,-77.34875
+ng-volkstone,NG Volkstone,WV,preston,Army National Guard,3072,3072,1650,271.0,39.4548,-79.66925
+sheppard-afb,Sheppard AFB,TX,wichita,U.S. Air Force,5310,3670,1639,300.0,33.98434,-98.50037
+ng-jackson-county-afrc,NG Jackson County AFRC,WV,jackson,Army National Guard,3023,3023,1617,237.0,38.89339,-81.82968
+clarksburg-amsa-102-g,Clarksburg AMSA 102 G,WV,harrison,U.S. Army Reserve,2914,2914,1571,244.0,39.26916,-80.36607
+minot-air-force-base,Minot Air Force Base,ND,ward,U.S. Air Force,3721,2867,1567,415.0,48.42108,-101.33833
+bangor-iap,Bangor IAP,ME,waldo,Air National Guard,2906,2906,1566,351.0,44.81758,-68.8298
+louisville-stagefield-al,Louisville Stagefield AL,AL,barbour,U.S. Army,2961,2961,1552,248.0,31.81573,-85.6498
+milan-aap,Milan AAP,TN,gibson,U.S. Army,3270,3270,1550,265.0,35.87365,-88.70628
+ng-vts-milan,NG VTS Milan,TN,carroll,Army National Guard,3270,3270,1550,236.0,35.86199,-88.70212
+ng-mcconnelsville-training-site,NG McConnelsville Training Site,OH,morgan,Army National Guard,3131,3131,1536,260.0,39.66144,-81.8395
+ng-minot-afrc,NG Minot AFRC,ND,ward,Army National Guard,3721,2789,1534,415.0,48.27383,-101.28707
+ng-cambridge-springs-readiness-center-and-fms-5,NG Cambridge Springs Readiness Center and FMS 5,PA,crawford,Army National Guard,2819,2819,1528,217.0,41.79378,-80.04802
+ng-west-va-ord-works,NG West VA Ord Works,WV,mason,Army National Guard,2881,2881,1516,198.0,38.92451,-82.09366
+west-desert-test-center,West Desert Test Center,UT,tooele,U.S. Army,7725,2239,1481,598.0,40.15453,-113.28408
+marine-corps-logistics-base-albany,Marine Corps Logistics Base Albany,GA,dougherty,U.S. Marine Corps,3026,3026,1473,251.0,31.55117,-84.05474
+goodfellow-air-force-base,Goodfellow Air Force Base,TX,tom-green,U.S. Air Force,5806,2754,1458,338.0,31.43308,-100.4032
+camp-shelby,Camp Shelby,MS,perry,Army National Guard,3028,3028,1452,214.0,31.09025,-89.00687
+ng-jackson-airport-armory,NG Jackson Airport Armory,TN,madison,Army National Guard,4070,2954,1435,312.0,35.59815,-88.91296
+new-river-valley-mem-usarc,New River Valley Mem USARC,VA,pulaski,U.S. Army Reserve,2578,2578,1386,276.0,37.08518,-80.66878
+volk-angb,Volk ANGB,WI,juneau,Air National Guard,2517,2517,1358,280.0,44.16508,-90.10072
+columbus-air-force-base,Columbus Air Force Base,MS,lowndes,U.S. Air Force,3145,2535,1350,311.0,33.52249,-88.4728
+kingsley-field-cantonement-site-1,Kingsley Field Cantonement Site 1,OR,klamath,Air National Guard,3892,2167,1307,402.0,42.16008,-121.73823
+ng-ctc-camp-dawson-kingwood,NG CTC Camp Dawson-Kingwood,WV,preston,Army National Guard,2345,2345,1278,271.0,39.40874,-79.66024
+ng-westminster-training-site,NG Westminster Training Site,VT,windham,Army National Guard,2200,2200,1263,356.0,43.08591,-72.45125
+ng-camp-beauregard,NG Camp Beauregard,LA,rapides,Army National Guard,5044,2336,1251,301.0,31.37766,-92.38669
+ng-esler-field,NG Esler Field,LA,rapides,Army National Guard,5044,2336,1251,301.0,31.39773,-92.29728
+ng-beauregard-training-range,NG Beauregard Training Range,LA,lasalle,Army National Guard,2336,2336,1251,245.0,31.43935,-92.29522
+ng-williamstown,NG Williamstown,WV,wood,Army National Guard,2680,2428,1250,229.0,39.35308,-81.44231
+avon-park-af-range,Avon Park AF Range,FL,highlands,U.S. Air Force,5457,2334,1184,323.0,27.64692,-81.27673
+allegany-ballistics-lab,Allegany Ballistics Lab,WV,mineral,U.S. Navy,2239,2239,1153,243.0,39.54925,-78.84573
+england-authority,England Authority,LA,rapides,U.S. Army,5044,2088,1113,301.0,31.33467,-92.54034
+ng-bismarck-rjb-complex,NG Bismarck RJB Complex,ND,burleigh,Army National Guard,2704,1817,1106,483.0,46.82954,-100.71989
+lewis-and-clark-usarc,Lewis and Clark USARC,ND,burleigh,U.S. Army Reserve,2704,1817,1106,483.0,46.76732,-100.76196
+ng-mta-camp-rilea,NG MTA Camp Rilea,OR,clatsop,Army National Guard,1658,1620,1071,568.0,46.12874,-123.94423
+ng-camp-williams-tomah-mta,NG Camp Williams Tomah MTA,WI,juneau,Army National Guard,1837,1837,1032,280.0,43.92802,-90.26951
+red-river-army-depot,Red River Army Depot,TX,bowie,U.S. Army,2808,2119,1011,301.0,33.43374,-94.35567
+holtville-carrier-ls,Holtville Carrier LS,CA,imperial,U.S. Navy,5751,1453,974,501.0,32.83862,-115.25897
+target-101-shade-tree,Target 101 Shade Tree,CA,imperial,U.S. Navy,5751,1453,974,501.0,32.94896,-115.75066
+naf-el-centro,NAF El Centro,CA,imperial,U.S. Navy,5751,1453,974,501.0,32.82539,-115.66815
+air-force-maui-optical-and-supercomputing-site,Air Force Maui Optical and Supercomputing Site,HI,maui,U.S. Air Force,2227,1213,961,1051.0,20.7475,-156.43568
+fallon-range-complex,Fallon Range Complex,NV,churchill,U.S. Navy,2240,1547,904,497.0,39.40842,-118.47492
+dixie-valley,Dixie Valley,NV,churchill,U.S. Navy,2240,1547,904,497.0,39.42712,-118.18944
+rome-research-laboratory,Rome Research Laboratory,NY,oneida,U.S. Air Force,3955,1737,884,253.0,43.22181,-75.41083
+savanna-depot-act,Savanna Depot Act,IL,jo-daviess,U.S. Army,1614,1614,881,294.0,42.22799,-90.33685
+cusick-survival-training-site,Cusick Survival Training Site,WA,pend-oreille,U.S. Air Force,1406,1406,869,457.0,48.45162,-117.37389
+vance-air-force-base,Vance Air Force Base,OK,garfield,U.S. Air Force,2759,1654,858,269.0,36.33805,-97.91445
+ng-elkins-afrc,NG Elkins AFRC,WV,barbour,Army National Guard,1554,1554,846,218.0,38.9545,-79.97912
+kegelman-air-force-auxiliary-field,Kegelman Air Force Auxiliary Field,OK,alfalfa,U.S. Air Force,1534,1534,811,137.0,36.73674,-98.1206
+ng-salina-ks-training-center,NG Salina KS Training Center,KS,saline,Army National Guard,1553,1553,777,252.0,38.78603,-97.638
+sioux-gateway-airport-ang,Sioux Gateway Airport (ANG),IA,woodbury,Air National Guard,2261,1367,738,280.0,42.39391,-96.3733
+sioux-gateway-airport-ang-ce-site-2,Sioux Gateway Airport ANG-CE Site 2,IA,woodbury,Air National Guard,2261,1367,738,280.0,42.39408,-96.36928
+grand-forks-afb,Grand Forks AFB,ND,grand-forks,U.S. Air Force,2050,1245,722,394.0,47.95435,-97.38838
+olf-bravo,OLF Bravo,MS,kemper,U.S. Navy,1537,1537,721,238.0,32.79714,-88.83136
+kenai-regional-radar-site,Kenai Regional Radar Site,AK,kenai-peninsula,U.S. Air Force,2204,1163,713,473.0,60.55978,-151.25606
+altus-air-force-base,Altus Air Force Base,OK,jackson,U.S. Air Force,1642,1479,699,318.0,34.66376,-99.27454
+butte-usarc,Butte USARC,MT,silver-bow,U.S. Army Reserve,1432,1100,667,362.0,45.92461,-112.51118
+ng-grand-island-aasf-rc,NG Grand Island AASF/RC,NE,hall,Army National Guard,1924,1115,628,315.0,40.96182,-98.29879
+ng-bog-brook-training-site,NG Bog Brook Training Site,ME,oxford,Army National Guard,2232,1179,598,317.0,44.39651,-70.93654
+ng-greenlief-ts-utes-01,NG Greenlief TS/UTES 01,NE,clay,Army National Guard,1046,1046,598,209.0,40.54593,-98.27562
+laughlin-recreation-annex,Laughlin Recreation Annex,TX,val-verde,U.S. Air Force,2158,1085,597,353.0,29.47301,-101.03386
+ng-ts-mark-twain-natl-forest-wapp,NG TS Mark Twain Natl Forest Wapp,MO,butler,Army National Guard,1932,1301,578,220.0,36.89152,-90.27997
+gerry-usarc,Gerry USARC,NY,chautauqua,U.S. Army Reserve,1858,1162,529,191.0,42.19139,-79.24745
+dare-county-range,Dare County Range,NC,dare,U.S. Air Force,1190,743,504,605.0,35.7147,-75.87826
+smoky-hill-ang-range,Smoky Hill ANG Range,KS,saline,Air National Guard,1341,989,495,252.0,38.69867,-97.8317
+ng-mta-limestone-hills,NG MTA Limestone Hills,MT,broadwater,Army National Guard,726,726,463,602.0,46.27398,-111.5798
+ng-mta-limestone-hills-mt,NG MTA Limestone Hills,MT,broadwater,Army National Guard,726,726,463,602.0,46.27398,-111.5798
+ng-mta-camp-clark-nevada,NG MTA Camp Clark Nevada,MO,vernon,Army National Guard,942,942,457,208.0,37.82027,-94.29145
+iowa-army-ammunition-plant,Iowa Army Ammunition Plant,IA,des-moines,U.S. Army,945,945,453,192.0,40.792,-91.24562
+makaha-ridge,Makaha Ridge,HI,kauai,U.S. Navy,999,558,429,1025.0,22.13039,-159.72538
+pacific-missile-range-facility,Pacific Missile Range Facility,HI,kauai,U.S. Navy,999,558,429,1025.0,22.02514,-159.77383
+kamokala-ridge,Kamokala Ridge,HI,kauai,U.S. Navy,999,558,429,1025.0,22.03901,-159.75431
+mcalester-army-ammunition-plant,McAlester Army Ammunition Plant,OK,pittsburg,U.S. Army,1623,843,388,240.0,34.82206,-95.93961
+alpena-county-regional-airport,Alpena County Regional Airport,MI,presque-isle,Air National Guard,796,796,384,211.0,45.08343,-83.56947
+dfas-annex,DFAS Annex,ME,aroostook,U.S. Air Force,1768,802,365,227.0,46.93293,-67.89463
+ng-macon-ts,NG Macon TS,MO,macon,Army National Guard,750,750,361,207.0,39.67297,-92.50238
+ng-camp-maxey,NG Camp Maxey,TX,lamar,Army National Guard,1279,672,350,300.0,33.79909,-95.56029
+king-ranch,King Ranch,TX,jim-wells,U.S. Navy,786,711,346,308.0,27.52609,-98.10886
+point-arena-air-force-station,Point Arena Air Force Station,CA,mendocino,U.S. Air Force,1251,458,327,623.0,38.89184,-123.54658
+pocahontas-usarc,Pocahontas USARC,IA,pocahontas,U.S. Army Reserve,667,667,323,125.0,42.74634,-94.65042
+kirksville-usarc-r,Kirksville USARC R,MO,adair,U.S. Army Reserve,590,521,258,219.0,40.22508,-92.59382
+ng-camp-bowie-state,NG Camp Bowie (State),TX,brown,Army National Guard,1022,584,246,277.0,31.63986,-98.93549
+ng-mtch-camp-guernsey,NG MTCH Camp Guernsey,WY,platte,Army National Guard,470,470,244,356.0,42.33823,-104.80947
+ng-cta-camp-mccain,NG CTA Camp Mccain,MS,grenada,Army National Guard,604,526,239,226.0,33.71089,-89.68594
+naval-logistics-support-facility-cutler,Naval Logistics Support Facility Cutler,ME,washington,U.S. Navy,800,385,227,255.0,44.65079,-67.28457
+redington-township,Redington Township,ME,franklin,U.S. Navy,889,374,205,298.0,44.98879,-70.45042
+greenwood-usarc-amsa-144-g,Greenwood USARC/AMSA 144 (G),MS,carroll,U.S. Army Reserve,425,425,197,245.0,33.49659,-90.07395
+nalf-goliad,NALF Goliad,TX,goliad,U.S. Navy,397,397,191,417.0,28.61118,-97.61215
+ng-mitchell-complex,NG Mitchell Complex,SD,davison,Army National Guard,519,340,166,298.0,43.76187,-98.04389
+naval-logistics-support-activity-ketchikan,Naval Logistics Support Activity - Ketchikan,AK,ketchikan-gateway,U.S. Navy,384,251,159,615.0,55.54146,-131.7604
+pi-on-canyon-maneuver-site,Piñon Canyon Maneuver Site,CO,las-animas,U.S. Army,594,254,152,347.0,37.49759,-103.91806
+fort-wingate-depot-activity,Fort Wingate Depot Activity,NM,mckinley,U.S. Army,627,233,148,296.0,35.46232,-108.59829
+naval-weapons-systems-training-facility-boardman,Naval Weapons Systems Training Facility Boardman,OR,morrow,U.S. Navy,624,237,130,397.0,45.71936,-119.6909
+1sg-robert-l-kuhn-usarc,1SG Robert L Kuhn USARC,KS,ellis,U.S. Army Reserve,552,253,116,270.0,38.85988,-99.27867
+dodge-city-usarc-gta,Dodge City USARC GTA,KS,ford,U.S. Army Reserve,916,191,99,298.0,37.7249,-100.0345
+cavalier-space-force-station,Cavalier Space Force Station,ND,pembina,U.S. Air Force,139,139,59,210.0,48.72479,-97.90297
+ng-camp-grafton,NG Camp Grafton,ND,eddy,Army National Guard,73,73,46,240.0,47.77055,-98.71438
+hawthorne-army-depot,Hawthorne Army Depot,NV,mineral,U.S. Army,204,97,42,245.0,38.54115,-118.65478
+naval-logistics-support-activity-lamoure,Naval Logistics Support Activity LaMoure,ND,lamoure,U.S. Navy,77,77,37,197.0,46.36544,-98.33597
+laughlin-afb,Laughlin AFB,TX,kinney,U.S. Air Force,96,56,26,298.0,29.33546,-100.75523
+clear-space-force-station,Clear Space Force Station,AK,denali,U.S. Air Force,38,26,10,337.0,64.28816,-149.19071
+bridgeport,Bridgeport,CA,alpine,U.S. Marine Corps,13,6,3,620.0,38.37446,-119.54228
+king-salmon-long-range-radar-site,King Salmon Long Range Radar Site,AK,bristol-bay,U.S. Air Force,12,4,2,424.0,58.68559,-156.64483
+yankee-target-range,Yankee Target Range,TX,mcmullen,U.S. Navy,8,8,2,758.0,28.24628,-98.72391
+dixie-target-range,Dixie Target Range,TX,mcmullen,U.S. Navy,8,8,2,758.0,28.09738,-98.72836
+green-river-test-complex-ut,Green River Test Complex UT,UT,grand,U.S. Army,134,0,0,627.0,38.96298,-110.09574
+fort-irwin,Fort Irwin,CA,san-bernardino,U.S. Army,82871,0,0,628.0,35.37465,-116.63427
+sierra-army-depot,Sierra Army Depot,CA,plumas,U.S. Army,711,0,0,412.0,40.20695,-120.12445
+white-sands-missile-range,White Sands Missile Range,NM,sierra,U.S. Army,415,0,0,269.0,33.15951,-106.42569
+saylor-creek-air-force-range,Saylor Creek Air Force Range,ID,owyhee,U.S. Air Force,481,0,0,437.0,42.74016,-115.56319
+oliktok-long-range-radar-site,Oliktok Long Range Radar Site,AK,north-slope,U.S. Air Force,26,0,0,481.0,70.49501,-149.88045
+birch-lake-recreation-annex,Birch Lake Recreation Annex,AK,fairbanks-north-star,U.S. Air Force,6166,0,0,500.0,64.31776,-146.64708
+the-barry-m-goldwater-air-force-range,The Barry M Goldwater Air Force Range,AZ,yuma,U.S. Air Force,15924,0,0,375.0,32.64062,-113.05588
+haarp-research-station,Haarp Research Station,AK,copper-river,U.S. Air Force,21,9,0,246.0,62.40873,-145.15289
+fort-yukon-long-range-radar-site,Fort Yukon Long Range Radar Site,AK,fairbanks-north-star,U.S. Air Force,6166,0,0,500.0,66.56036,-145.20738
+point-barrow-long-range-radar-site,Point Barrow Long Range Radar Site,AK,north-slope,U.S. Air Force,26,0,0,481.0,71.32755,-156.62729
+marine-corps-air-ground-combat-center-twentynine-palms,Marine Corps Air Ground Combat Center Twentynine Palms,CA,san-bernardino,U.S. Marine Corps,82871,0,0,628.0,34.46192,-116.21084
+kodiak-tracking-station,Kodiak Tracking Station,AK,kodiak-island,U.S. Navy,460,0,0,693.0,57.82128,-152.33256
+trumbo-point-annex,Trumbo Point Annex,FL,monroe,U.S. Navy,2101,0,0,940.0,24.56436,-81.79121
+truman-annex,Truman Annex,FL,monroe,U.S. Navy,2101,0,0,940.0,24.54727,-81.80555
+san-nicolas-island,San Nicolas Island,CA,ventura,U.S. Navy,16381,0,0,1010.0,33.24785,-119.50595
+san-clemente-is-nalf,San Clemente IS NALF,CA,orange,U.S. Navy,29170,0,0,1053.0,32.90015,-118.48523
+santa-cruz-island,Santa Cruz Island,CA,ventura,U.S. Navy,16381,0,0,1010.0,33.99496,-119.6335
+camp-michael-monsoor,Camp Michael Monsoor,CA,san-diego,U.S. Navy,106572,0,0,1026.0,32.67372,-116.44371
+dredgers-key-sigsbee,Dredgers Key-Sigsbee,FL,monroe,U.S. Navy,2101,0,0,940.0,24.57855,-81.7736
+fleming-key-magazine,Fleming Key Magazine,FL,monroe,U.S. Navy,2101,0,0,940.0,24.57958,-81.79695
+nas-key-west-fl,NAS Key West FL,FL,monroe,U.S. Navy,2101,0,0,940.0,24.57341,-81.69137
+eareckson-air-station,Eareckson Air Station,AK,aleutians-west,U.S. Air Force,26,0,0,641.0,52.72104,174.10714
+barry-m-goldwater-range,Barry M Goldwater Range,AZ,maricopa,U.S. Air Force,206229,0,0,555.0,32.89016,-112.7282
+air-force-plant-42,Air Force Plant 42,CA,los-angeles,U.S. Air Force,109153,0,0,896.0,34.6291,-118.08702
+barter-island-regional-radar-site,Barter Island Regional Radar Site,AK,north-slope,U.S. Air Force,26,0,0,481.0,70.12757,-143.62224
+cold-bay-regional-radar-site,Cold Bay Regional Radar Site,AK,aleutians-east,U.S. Air Force,2,0,0,13.0,55.26322,-162.88707
+indian-mountain-regional-radar-site,Indian Mountain Regional Radar Site,AK,yukon-koyukuk,U.S. Air Force,23,0,0,236.0,66.02885,-153.72328
+kotzebue-regional-radar-site,Kotzebue Regional Radar Site,AK,northwest-arctic,U.S. Air Force,34,0,0,526.0,66.84718,-162.5932
+lisburne-regional-radar-site,Lisburne Regional Radar Site,AK,northwest-arctic,U.S. Air Force,34,0,0,526.0,68.87033,-166.10892
+romanzof-regional-radar-site,Romanzof Regional Radar Site,AK,kusilvak,U.S. Air Force,2,0,0,402.0,61.78402,-165.986
+sparrevohn-rrs,Sparrevohn RRS,AK,kenai-peninsula,U.S. Air Force,2204,0,0,473.0,61.1037,-155.58093
+tatalina-regional-radar-site,Tatalina Regional Radar Site,AK,bethel,U.S. Air Force,171,0,0,467.0,62.91069,-155.99423
+utah-test-and-training-range,Utah Test and Training Range,NV,elko,U.S. Air Force,3648,0,0,452.0,40.703,-113.43633
+cape-newenham-long-range-radar-site,Cape Newenham Long Range Radar Site,AK,dillingham,U.S. Air Force,37,0,0,565.0,58.64219,-162.0704
+creech-air-force-base,Creech Air Force Base,NV,clark,U.S. Air Force,128180,0,0,566.0,36.65155,-115.64019
+edwards-air-force-base,Edwards Air Force Base,CA,los-angeles,U.S. Air Force,109153,0,0,896.0,34.89035,-117.84885
+tin-city-long-range-radar-site,Tin City Long Range Radar Site,AK,nome,U.S. Air Force,92,0,0,493.0,65.56369,-167.94673
+narl-barrow-camp-tr1,NARL Barrow Camp Tr1,AK,north-slope,U.S. Navy,26,0,0,481.0,71.32139,-156.6498
+fort-greely,Fort Greely,AK,fairbanks-north-star,U.S. Army,6166,0,0,500.0,63.96005,-145.7274
+marine-corps-base-camp-pendleton,Marine Corps Base Camp Pendleton,CA,orange,U.S. Marine Corps,29170,0,0,1053.0,33.36243,-117.42303
+marine-corps-logistics-base-barstow,Marine Corps Logistics Base Barstow,CA,san-bernardino,U.S. Marine Corps,82871,0,0,628.0,34.85956,-116.94454
+camp-navajo,Camp Navajo,AZ,coconino,Army National Guard,3305,0,0,565.0,35.19496,-111.85071
+seward-recreation-area,Seward Recreation Area,AK,anchorage,U.S. Army,16018,0,0,616.0,60.13333,-149.43309
+yermo-area,Yermo Area,CA,san-bernardino,U.S. Marine Corps,82871,0,0,628.0,34.89056,-116.87024
+fort-hunter-liggett,Fort Hunter Liggett,CA,monterey,U.S. Army Reserve,6344,0,0,933.0,35.95511,-121.2539
+tr-si-saddlebunch-keys,TR SI Saddlebunch Keys,FL,monroe,U.S. Navy,2101,0,0,940.0,24.64828,-81.59771
+juniper-butte-range,Juniper Butte Range,ID,twin-falls,U.S. Air Force,4117,0,0,431.0,42.30632,-115.32874
+fort-tuthill-recreation-annex,Fort Tuthill Recreation Annex,AZ,coconino,U.S. Air Force,3305,0,0,565.0,35.13951,-111.69482
+special-forces-site-key-west,Special Forces Site Key West,FL,monroe,U.S. Army,2101,0,0,940.0,24.59333,-81.79727
+tonopah-afs-z164,Tonopah AFS Z164,NV,esmeralda,U.S. Air Force,1,0,0,160.0,38.13121,-117.20339

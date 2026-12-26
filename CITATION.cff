@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+title: "shinnslist. US Open Real Estate, Infrastructure, Distress & Zoning Benchmarks"
+message: "If you use these datasets, please cite them using the metadata below."
+type: dataset
+authors:
+  - name: "shinnslist. Research"
+date-released: 2026-12-26
+version: "2026.12.26"
+license: CC-BY-4.0
+url: "https://shinnslist.com/data-center"
+repository-code: "https://github.com/shinnjr/shinnslist-open-data"
+keywords:
+  - real-estate
+  - open-data
+  - zoning
+  - fema
+  - usace-dams
+  - gis
+  - mortgages
+  - infrastructure
