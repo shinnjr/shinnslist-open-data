@@ -14,13 +14,13 @@ Every pack includes `state_summary.csv`, `top_counties.csv`, `datapackage.json`,
 | [US Ski, MTB Singletrack & Distressed Outdoor Properties](./packs/us-ski-mtb-outdoor-distressed/README.md) | 1 | 4 | 40 | 60 |
 | [US Private Hot Springs & Geothermal Parcel Index](./packs/us-private-hot-springs-geothermal/README.md) | 1 | 2 | 20 | 30 |
 | [US Airstrip, Hangar & Abandoned Rail-Spur Parcels](./packs/us-airstrip-rail-spur-parcels/README.md) | 1 | 3 | 30 | 45 |
-| [50-State Abandoned & Dead-Trail Property Index (324 Sources)](./packs/us-abandoned-dead-trail-50-state/README.md) | 4 | 2 | 20 | 30 |
+| [50-State Abandoned & Dead-Trail Property Index (324 Sources)](./packs/us-abandoned-dead-trail-50-state/README.md) | 4 | 3 | 30 | 45 |
 | [US 50 Atypical Real Estate Asset Classes by State & County](./packs/us-50-atypical-real-estate-assets/README.md) | 1 | 41 | 266 | 395 |
 | [US Decommissioned Churches, Fraternal Lodges & VFW Halls](./packs/us-decommissioned-institutions-lodges/README.md) | 1 | 5 | 38 | 61 |
 | [US Industrial Relics: Grain Elevators, Sawmills, Quarries & Drive-Ins](./packs/us-industrial-relics-mills-quarries/README.md) | 1 | 3 | 21 | 31 |
 | [US Assumable VA/FHA/USDA Loans & 746 Military Base Corridors](./packs/us-assumable-va-fha-military-bases/README.md) | 2 | 2 | 20 | 30 |
 | [US Tracked Rental Buildings & Rent-Cap Coverage Index](./packs/us-420-city-rent-cap-atlas/README.md) | 2 | 1 | 10 | 15 |
-| [US NOAA Hail Swath & Home Insurance Drop Risk Index](./packs/us-storm-hail-insurance-drop-risk/README.md) | 2 | 3 | 30 | 45 |
+| [US NOAA Hail Swath & Home Insurance Drop Risk Index](./packs/us-storm-hail-insurance-drop-risk/README.md) | 2 | 4 | 40 | 60 |
 | [US Corporate Landlord Portfolios & Built-Next-Door Activity](./packs/us-corporate-landlord-block-ownership/README.md) | 2 | 1 | 10 | 15 |
 | [US Senior Water Rights, Grazing/CRP & Timber Carbon Index](./packs/us-rural-water-rights-grazing-timber/README.md) | 3 | 5 | 50 | 75 |
 | [US Wetlands Mitigation Credits & Section 170(h) Conservation Index](./packs/us-wetlands-conservation-tax-shields/README.md) | 3 | 4 | 40 | 60 |
