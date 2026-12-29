@@ -1,0 +1,217 @@
+ident,local_code,type,name,state,municipality,latitude_deg,longitude_deg,elevation_ft,scheduled_service
+0MD8,,closed,Security Ford Heliport,MD,Arbutus,39.2459,-76.6761,30,False
+5MD8,,closed,Edelen Field,MD,La Plata,38.491,-77.0116,151,False
+MD37,,closed,Citizens Bank Headquarters Heliport,MD,Laurel,39.08704,-76.89721,312,False
+MD43,,closed,Mountain Road Airport,MD,Lakeshore,39.1184,-76.4966,70,False
+MD68,,closed,Berg's Field,MD,Stevenson,39.41132,-76.71664,330,False
+MD79,,closed,Nuodex Inc. Heliport,MD,Worton,39.2529,-76.0844,60,False
+US-10210,,closed,PHH Heliport,MD,Hunt Valley,39.4942,-76.6567,330,False
+US-10393,,closed,Marble Head Farm Airport,MD,Ridgely,38.9894,-75.8667,70,False
+US-10394,,closed,Marsh Field,MD,Frostburg,39.5767,-78.9186,2600,False
+US-10395,,closed,Sinai Hospital Heliport,MD,Baltimore,39.3521,-76.6616,410,False
+US-10396,,closed,AAI Heliport,MD,Cockeysville,39.4696,-76.6405,350,False
+US-10397,,closed,Bluemel Field,MD,Princess Anne,38.1336,-75.7631,3,False
+US-10559,,closed,Spring Landing Airport,MD,Crumpton,39.2458,-75.8844,50,False
+US-10725,,closed,65th Street Heliport,MD,Ocean City,38.3893,-75.0721,7,False
+US-11219,,closed,Walter Reed Forest Glen Heliport,MD,Washington,39.00653,-77.0566,310,False
+US-11554,,closed,Washington Executive Airport Hyde Field,MD,Clinton,38.7483,-76.9328,249,False
+US-11627,,closed,Sacred Heart Hospital Heliport,MD,Cumberland,39.65542,-78.79552,1428,False
+US-11628,,closed,Meadow Brook Airport,MD,Queen Anne,38.9154,-75.971,50,False
+US-11629,,closed,Fallston General Hospital Heliport,MD,Bel Air,39.4978,-76.3908,450,False
+US-11630,,closed,Waredaca Farm Airport,MD,Brookeville,39.2307,-77.0833,530,False
+US-11631,,closed,Tinsley Airstrip,MD,Butler,39.5168,-76.733,400,False
+US-11632,,closed,Horn Point Airport,MD,Cambridge,38.5896,-76.1385,12,False
+US-11633,,closed,Haysfield Airport,MD,Clarksville,39.2382,-76.9466,420,False
+US-11634,,closed,Beltsville Shop Heliport,MD,Beltsville,39.0501,-76.8905,185,False
+US-11635,,closed,Craig Company Heliport,MD,Hagerstown,39.6418,-77.74948,628,False
+US-11636,,closed,Gaithersburg Heliport,MD,Gaithersburg,39.15344,-77.21665,424,False
+US-11637,,closed,Gary Field,MD,Denton,38.8983,-75.9106,50,False
+US-11638,,closed,Evapco Heliport,MD,Taneytown,39.65389,-77.18359,482,False
+US-11639,,closed,Mac Kinnis Airport,MD,Eden,38.29285,-75.72554,13,False
+US-11640,,closed,Dow Jones & Co. Inc. Heliport,MD,Silver Spring,39.0465,-76.9836,365,False
+US-11641,,closed,Clements Creek Seaplane Base,MD,Annapolis,39.0212,-76.5227,0,False
+US-11642,,closed,Carmean Airport,MD,Ridgely,38.93303,-75.89048,58,False
+US-11643,,closed,Farmington Airport,MD,Farmington,39.6765,-76.0369,445,False
+US-11644,,closed,Fort Ritchie Heliport,MD,Fort Ritchie,39.7001,-77.4997,760,False
+US-12378,,closed,Suburban Airport,MD,Laurel,39.0769,-76.828,148,False
+US-1243,,closed,Armacost Farms Airport,MD,Hampstead,39.60344,-76.74442,650,False
+US-12535,,closed,Washington Field,MD,Nanjemoy,38.45873,-77.23498,95,False
+US-12632,,closed,Carroll Airport,MD,Ridgely,38.99489,-75.88572,52,False
+US-1299,,closed,Peninsula General Hospital Ground Level Heliport,MD,Salisbury,38.36178,-75.59854,26,False
+US-3924,,closed,Beltsville Airport,MD,Beltsville,39.02728,-76.82113,159,False
+US-5681,,closed,Houghton Airport,MD,Federalsburg,38.75755,-75.7916,46,False
+US-5682,,closed,Lower Marlboro Airport,MD,Lower Marlboro,38.65158,-76.67811,25,False
+US-5684,,closed,Park Hall Airport,MD,Lexington Park,38.22566,-76.44852,90,False
+US-5685,,closed,Half Pone Point Airport,MD,Hollywood,38.35145,-76.50452,18,False
+US-5686,,closed,La Plata Airfield,MD,La Plata,38.54409,-76.91969,193,False
+US-6453,,closed,Meekins Neck Airport,MD,Church Creek,38.38575,-76.25375,2,False
+US-6895,,closed,MRP Airpark,MD,Union Bridge,39.58884,-77.18764,518,False
+US-7503,,closed,Murphy Airport,MD,Westover,38.08787,-75.66454,16,False
+US-9478,,closed,Johns Hopkins Hospital Heliport,MD,Baltimore,39.29772,-76.59294,260,False
+US-9479,,closed,UM Laurel Medical Center Heliport,MD,Laurel,39.08789,-76.88228,285,False
+US-9680,,closed,Krastel Farms Airport,MD,Kennedyville,39.309,-75.9877,75,False
+US-9681,,closed,Washington County Hospital Heliport,MD,Hagerstown,39.63765,-77.71581,589,False
+US-9833,,closed,Schlosser Airport,MD,Galena,39.36281,-75.81268,53,False
+KADW,ADW,medium_airport,Joint Base Andrews,MD,Camp Springs,38.8108,-76.867,280,False
+KAPG,APG,medium_airport,Phillips Army Air Field,MD,Aberdeen,39.4662,-76.1688,57,False
+KFME,FME,medium_airport,Fort Meade Executive Airport,MD,Fort Meade(Odenton),39.0854,-76.7594,150,False
+KHGR,HGR,medium_airport,Hagerstown Regional Richard A Henson Field,MD,Hagerstown,39.70877,-77.72801,703,True
+KMTN,MTN,medium_airport,Martin State Airport,MD,Baltimore,39.3257,-76.4138,21,False
+KNHK,NHK,medium_airport,Patuxent River Naval Air Station (Trapnell Field),MD,Patuxent River,38.286,-76.4118,39,False
+KOXB,OXB,medium_airport,Ocean City Municipal Airport,MD,Ocean City,38.3104,-75.124,11,True
+KSBY,SBY,medium_airport,Salisbury Ocean City Wicomico Regional Airport,MD,Salisbury,38.3405,-75.5103,52,True
+01MD,01MD,seaplane_base,Annapolis Seaplane Base,MD,Annapolis,38.9992,-76.456,,False
+1C4,1C4,seaplane_base,Raintree Seaplane Base,MD,Elkton,39.5692,-75.8478,,False
+23MD,23MD,seaplane_base,Breezecroft Seaplane Base,MD,Chestertown,39.2556,-76.2069,10,False
+33MD,33MD,seaplane_base,"Coastal Seaplanes, Smith Island Seaplane Base",MD,Ewell,37.98728,-76.02015,,False
+57MD,57MD,seaplane_base,St Michaels Seaplane Base,MD,St Michaels,38.78679,-76.19285,,False
+8MD8,8MD8,seaplane_base,Coastal Seaplanes Baltimore Air Harbor,MD,Baltimore,39.27437,-76.58308,0,False
+M06,M06,seaplane_base,Havre De Grace Seaplane Base,MD,Havre De Grace,39.5415,-76.0697,,False
+MD81,MD81,seaplane_base,South River Seaplane Base,MD,Edgewater,38.9147,-76.5047,,False
+00MD,00MD,small_airport,Slater Field,MD,Federalsburg,38.7571,-75.7538,45,False
+02MD,02MD,small_airport,Garner Field,MD,Brandywine,38.67254,-76.70974,141,False
+05MD,05MD,small_airport,Breezecroft Airport,MD,Chestertown,39.24423,-76.19866,20,False
+07MD,07MD,small_airport,Baugher's Orchard Airport,MD,Westminster,39.6083,-77.0519,700,False
+0MD1,0MD1,small_airport,Taylor Field,MD,Sudlersville,39.1873,-75.7927,75,False
+0MD2,0MD2,small_airport,Squier Landing Airport,MD,Newburg,38.28778,-76.86758,16,False
+0MD4,0MD4,small_airport,Pond View Private Airport,MD,Chestertown,39.2668,-76.1872,47,False
+0MD6,0MD6,small_airport,Walters Airport,MD,Mount Airy,39.3812,-77.1058,750,False
+11MD,11MD,small_airport,Tim's Airport,MD,Salisbury,38.42002,-75.63168,42,False
+16MD,16MD,small_airport,High Valley Airport,MD,North East,39.66861,-75.96028,363,False
+1MD1,1MD1,small_airport,Big Oak Farm Airport,MD,Cambridge,38.56913,-76.28619,4,False
+1MD8,1MD8,small_airport,Mayberry Run Airport,MD,Westminster/Silver Run,39.6829,-77.0972,580,False
+1N5,1N5,small_airport,Bennett Airport,MD,Salisbury,38.4111,-75.61469,42,False
+1W3,1W3,small_airport,Mexico Farms Airport,MD,Cumberland,39.6048,-78.7606,607,False
+22MD,22MD,small_airport,Laura's Landing Airport,MD,Hagerstown,39.5869,-77.645,550,False
+25MD,25MD,small_airport,Whalen Field,MD,Sudlersville,39.1675,-75.8402,70,False
+27MD,27MD,small_airport,Myles Landing Airport,MD,Church Hill,39.09833,-75.89503,70,False
+2MD0,2MD0,small_airport,Anderson Farm Airport,MD,Marion,38.04897,-75.70417,8,False
+2MD1,2MD1,small_airport,Recompense Farm Airport,MD,Clements,38.30435,-76.7288,30,False
+2MD3,2MD3,small_airport,Fly Away Farm Airport,MD,Boyds,39.229,-77.34533,501,False
+2MD4,2MD4,small_airport,Ennis Aerodrome,MD,Salisbury,38.3946,-75.5574,44,False
+2MD6,2MD6,small_airport,Cherry Field,MD,Lexington Park,38.144,-76.4722,8,False
+2MD8,2MD8,small_airport,Greater Gortner Airport,MD,Oakland,39.3334,-79.4414,2500,False
+2W2,2W2,small_airport,Clearview Airpark,MD,Westminster,39.467,-77.0174,799,False
+32MD,32MD,small_airport,Roseland Airport,MD,Sudlersville,39.1894,-75.8768,70,False
+39MD,39MD,small_airport,Barton Hall Airfield,MD,Leonardtown,38.27499,-76.72405,21,False
+3MD0,3MD0,small_airport,Burhans Memorial Airport,MD,Frederick,39.3482,-77.3361,490,False
+3MD4,3MD4,small_airport,Fairview Airport,MD,Annapolis,38.9776,-76.6394,150,False
+3MD5,3MD5,small_airport,Hidden Hills Airport,MD,Hurlock,38.6212,-75.8413,20,False
+3MD6,3MD6,small_airport,West St Mary's Airport,MD,Drayden,38.189,-76.4469,50,False
+3MD8,3MD8,small_airport,Pokety Airport,MD,Cambridge,38.6123,-76.1711,10,False
+3MD9,3MD9,small_airport,Chandler Airport,MD,Ridge,38.1182,-76.3913,17,False
+3W3,3W3,small_airport,Kentmorr Airpark,MD,Stevensville,38.9182,-76.358,10,False
+42MD,42MD,small_airport,Herrington Field,MD,Oakland,39.4683,-79.4253,2470,False
+48MD,48MD,small_airport,Le Champ Airport,MD,Princess Anne,38.14906,-75.66216,14,False
+4MD0,4MD0,small_airport,Mears Creek Airfield,MD,Lusby,38.3743,-76.483,27,False
+4MD1,4MD1,small_airport,Bunting's Field,MD,Berlin,38.3682,-75.2307,5,False
+4MD2,4MD2,small_airport,Ward's Airport,MD,Oakland,39.43038,-79.45431,2500,False
+4MD3,4MD3,small_airport,Carey Field,MD,Bishopville,38.43992,-75.15939,23,False
+4MD4,4MD4,small_airport,Clements Airport,MD,Clements,38.3406,-76.7372,105,False
+4MD6,4MD6,small_airport,Moxley's Airport,MD,Dublin,39.625,-76.2625,410,False
+4MD7,4MD7,small_airport,Catoctin Crosswind Airport,MD,Thurmont,39.64525,-77.36783,451,False
+4MD8,4MD8,small_airport,Ijamsville Airport,MD,Frederick,39.3583,-77.3397,490,False
+4MD9,4MD9,small_airport,St John Airport,MD,Owings Mills,39.4806,-76.7606,461,False
+5MD5,5MD5,small_airport,Arcadia Farms Airport,MD,Princess Anne,38.19648,-75.70964,18,False
+62MD,62MD,small_airport,Sandy Point Airport,MD,Prince Frederick,38.48881,-76.64363,20,False
+65MD,65MD,small_airport,Willow Bee Farm Airfield,MD,Piney Point,38.17003,-76.52094,7,False
+67MD,67MD,small_airport,Willows Landing,MD,Union Bridge,39.55472,-77.23056,576,False
+68MD,68MD,small_airport,Highrock Airfield,MD,Rawlings,39.47419,-78.94272,756,False
+6MD1,6MD1,small_airport,Dileo Field,MD,Denton,38.84245,-75.91574,50,False
+6MD3,6MD3,small_airport,Harp Airport,MD,Wolfsville,39.5969,-77.5467,1360,False
+6MD4,6MD4,small_airport,Pembroke Farm Airport,MD,Conowingo,39.7194,-76.2084,380,False
+6MD7,6MD7,small_airport,D'Angelo Airport,MD,Golts,39.3392,-75.7667,82,False
+6MD8,6MD8,small_airport,Delmarvair Airport,MD,Pittsville,38.44146,-75.40308,55,False
+73MD,73MD,small_airport,Swan Creek Airport,MD,Rock Hall,39.17528,-76.2425,26,False
+7MD0,7MD0,small_airport,Our Domain Airport,MD,Marydel,39.0667,-75.7333,65,False
+7MD1,7MD1,small_airport,Magennis Farm Airport,MD,Federalsburg,38.7034,-75.851,40,False
+7MD7,7MD7,small_airport,Boomers Field,MD,Pocomoke,38.0004,-75.583,22,False
+7MD8,7MD8,small_airport,Kent Fort Manor Airport,MD,Stevensville,38.8565,-76.3616,10,False
+7MD9,7MD9,small_airport,Tilghman Whipp Airport,MD,Tilghman,38.7361,-76.3167,5,False
+88MD,88MD,small_airport,Beaven Field,MD,Easton,38.80437,-75.95341,50,False
+8MD0,8MD0,small_airport,Suzie Field,MD,Woodbine,39.377,-77.01716,560,False
+8MD4,8MD4,small_airport,Spiering Airport,MD,Greensboro,38.9806,-75.7778,55,False
+8MD5,8MD5,small_airport,Harrison Farm Airport,MD,Libertytown,39.4983,-77.2217,610,False
+8MD6,8MD6,small_airport,Burgess Field,MD,Riverside,38.3971,-77.1469,35,False
+8MD7,8MD7,small_airport,Deerfield Airport,MD,Leonardtown,38.2386,-76.6597,25,False
+93MD,93MD,small_airport,Knollwood Farm Airport,MD,Elkton,39.56183,-75.83483,100,False
+94MD,94MD,small_airport,Conquest Field,MD,Centreville,39.08827,-76.13053,16,False
+9MD9,9MD9,small_airport,G W Farm Airport,MD,Denton,38.852,-75.6893,50,False
+K0W3,0W3,small_airport,Harford County Airport,MD,Churchville,39.5668,-76.2024,409,False
+K2G4,2G4,small_airport,Garrett County Airport,MD,Accident,39.58082,-79.33573,2933,False
+K2W5,2W5,small_airport,Maryland Airport,MD,Indian Head,38.59657,-77.07264,170,False
+K2W6,2W6,small_airport,St. Mary's County Regional Airport,MD,California,38.3154,-76.5501,142,False
+K58M,58M,small_airport,Cecil County Airport,MD,Elkton,39.5742,-75.8698,106,False
+KANP,ANP,small_airport,Lee Airport,MD,Annapolis,38.9429,-76.5684,34,False
+KCGE,CGE,small_airport,Cambridge Dorchester Airport,MD,Cambridge,38.5393,-76.0304,20,False
+KCGS,CGS,small_airport,College Park Airport,MD,College Park,38.9806,-76.9223,48,False
+KDMW,DMW,small_airport,Carroll County Regional Jack B Poage Field,MD,Westminster,39.6083,-77.0077,789,False
+KEDG,EDG,small_airport,Weide (Aberdeen Proving Ground) Army Heliport,MD,Edgewood Arsenal,39.3916,-76.2911,21,False
+KESN,ESN,small_airport,Easton Airport / Newnam Field,MD,Easton,38.8042,-76.069,72,False
+KFDK,FDK,small_airport,Frederick Municipal Airport,MD,Frederick,39.4176,-77.3743,303,False
+KGAI,GAI,small_airport,Montgomery County Airpark,MD,Gaithersburg,39.1683,-77.166,539,False
+KNUI,NUI,small_airport,Naval Outlying Landing Field Webster,MD,St Inigoes,38.14422,-76.42689,22,False
+KRJD,RJD,small_airport,Ridgely Airpark,MD,Ridgely,38.9701,-75.8663,64,False
+KW41,W41,small_airport,Crisfield-Somerset County Airport,MD,Crisfield,38.01828,-75.82583,4,False
+MD00,MD00,small_airport,Fair's Airport,MD,Pocomoke City,38.0462,-75.5533,22,False
+MD01,MD01,small_airport,Wingfield Airport,MD,Dameron,38.14325,-76.35724,20,False
+MD03,MD03,small_airport,Woodstock Airport,MD,Chesapeake City,39.48839,-75.81153,81,False
+MD04,MD04,small_airport,Rossneck Airport,MD,Cambridge,38.5689,-76.2358,5,False
+MD05,MD05,small_airport,Finagin Airfield,MD,Welcome,38.51092,-77.12219,185,False
+MD06,MD06,small_airport,Pilots Cove Airport,MD,Newburg,38.33676,-76.88058,20,False
+MD1,MD1,small_airport,Massey Aerodrome,MD,Massey,39.2992,-75.7994,73,False
+MD11,MD11,small_airport,Wright Field,MD,Chestertown,39.2771,-76.0627,80,False
+MD12,MD12,small_airport,Bell Airport,MD,Emmittsburg,39.6364,-77.2928,370,False
+MD14,MD14,small_airport,Robinson Airport,MD,Benedict,38.52421,-76.68316,20,False
+MD19,MD19,small_airport,Hybarc Farm Airport,MD,Chestertown,39.2032,-76.0249,50,False
+MD20,MD20,small_airport,Greer Airport,MD,Taneytown,39.63592,-77.12289,520,False
+MD21,MD21,small_airport,Ashland Landing Farm Airport,MD,Centreville,39.1181,-76.0964,10,False
+MD22,MD22,small_airport,Deale Airport,MD,Deale,38.7834,-76.5647,15,False
+MD23,MD23,small_airport,Kennersley Airport,MD,Church Hill,39.1448,-76.0405,30,False
+MD28,MD28,small_airport,Ewing Airport,MD,Easton,38.8093,-75.9922,50,False
+MD31,MD31,small_airport,Forest Hill Airport,MD,Forest Hill,39.5801,-76.3747,476,False
+MD35,MD35,small_airport,Spring Hill Airport,MD,Salisbury,38.43218,-75.65924,42,False
+MD39,MD39,small_airport,Buds Ferry Airport,MD,Indian Head,38.521,-77.2519,50,False
+MD42,MD42,small_airport,Keymar Airpark,MD,Keymar,39.61939,-77.22854,437,False
+MD45,MD45,small_airport,Hampton Airport,MD,Leonardtown,38.2307,-76.6288,18,False
+MD46,MD46,small_airport,Glenair Airport,MD,Dayton,39.2696,-77.0053,590,False
+MD47,MD47,small_airport,Barnes Airport,MD,Lisbon,39.3329,-77.0969,780,False
+MD48,MD48,small_airport,Albrecht Airstrip,MD,Long Green,39.4734,-76.5002,325,False
+MD50,MD50,small_airport,Chesapeake Ranch Airport,MD,Lusby,38.3612,-76.4052,116,False
+MD55,MD55,small_airport,Holly Springs Farm Airport,MD,Nanjemoy,38.3976,-77.1861,90,False
+MD56,MD56,small_airport,Three J Airport,MD,New Windsor,39.569,-77.1214,510,False
+MD57,MD57,small_airport,Beverly Airport,MD,Pocomoke City,38.00597,-75.61624,10,False
+MD59,MD59,small_airport,Silver Hill Airport,MD,Chestertown,39.1398,-76.0936,30,False
+MD62,MD62,small_airport,Church Hill Airport,MD,Church Hill,39.125,-76.0016,70,False
+MD63,MD63,small_airport,Cromwell Farm Airport,MD,Chestertown,39.2748,-76.0099,65,False
+MD64,MD64,small_airport,Stewart Airport,MD,McDaniel,38.7996,-76.2724,10,False
+MD66,MD66,small_airport,Smith Field,MD,Chestertown,39.3379,-76.098,60,False
+MD69,MD69,small_airport,Harris Airport,MD,Still Pond,39.3334,-76.083,80,False
+MD70,MD70,small_airport,Flying Acres Airport,MD,Sudlersville,39.1812,-75.9088,70,False
+MD73,MD73,small_airport,Happy Landings Farm Airport,MD,Mount Airy,39.45826,-77.14956,693,False
+MD74,MD74,small_airport,Good Neighbor Farm Airport,MD,Mount Airy,39.4743,-77.1953,580,False
+MD75,MD75,small_airport,Stolcrest STOLport,MD,Urbana,39.3418,-77.3036,530,False
+MD77,MD77,small_airport,Flying M Farms Airport,MD,Comus,39.2598,-77.3414,590,False
+MD78,MD78,small_airport,Woodbine Airport,MD,Woodbine,39.3834,-77.0703,720,False
+MD82,MD82,small_airport,Ragged Island Airport,MD,Cambridge,38.5398,-76.2755,5,False
+MD83,MD83,small_airport,Ty-Ti-To Airport,MD,La Plata,38.51983,-77.06909,170,False
+MD88,MD88,small_airport,Links Airport,MD,Pylesville,39.68002,-76.45277,450,False
+MD91,MD91,small_airport,Saxon Farms Airport,MD,Church Hill,39.1523,-76.0186,70,False
+MD93,MD93,small_airport,Hexton Farms Airport,MD,Cecilton,39.3751,-75.9066,65,False
+MD95,MD95,small_airport,Reservoir Airport,MD,Finksburg,39.482,-76.8816,550,False
+MD97,MD97,small_airport,Lanseair Farms Airport,MD,La Plata,38.4615,-77.0464,40,False
+MD99,MD99,small_airport,Moran Field,MD,Westernport,39.5006,-79.0723,2080,False
+US-0433,MD80,small_airport,Barren Creek Field Airport,MD,Mardela Springs,38.45538,-75.79717,21,False
+US-0461,5MD4,small_airport,Oak Grove Farm Airport,MD,Federalsburg,38.65717,-75.72151,45,False
+US-12643,MD85,small_airport,OAG Unmanned Center Airport,MD,Piney Point,38.14846,-76.52218,9,False
+US-5559,,small_airport,Wroten Island Airport,MD,Crapo,38.32299,-76.1966,2,False
+US-5683,,small_airport,Mellomar Airport,MD,Lower Marlboro,38.652,-76.674,46,False
+US-5687,MD84,small_airport,Nyce Airport,MD,Newburg,38.35103,-76.86327,19,False
+US-6508,,small_airport,Castle Haven Airport,MD,Cambridge,38.61304,-76.19133,6,False
+US-8421,4MD5,small_airport,Hunting Creek Farm Airport,MD,Prince Frederick,38.55903,-76.64528,30,False
+VKX,VKX,small_airport,Potomac Airfield,MD,Friendly,38.74839,-76.95624,118,False
+W00,W00,small_airport,Freeway Airport,MD,Bowie,38.9414,-76.7724,168,False
+W29,W29,small_airport,Bay Bridge Airport,MD,Stevensville,38.9764,-76.3296,15,False
+W42,W42,small_airport,Fallston Airport,MD,Fallston,39.5015,-76.4111,460,False
+W48,W48,small_airport,Essex Skypark Airport,MD,Baltimore,39.2626,-76.433,15,False
+W50,W50,small_airport,Davis Airstrip,MD,Laytonsville,39.2445,-77.1486,630,False

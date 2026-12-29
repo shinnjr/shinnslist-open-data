@@ -1,0 +1,27 @@
+state,county,fips5,parcel_count,direct_waterfront_count,distress_flagged_count,top_trout_water
+CO,Eagle,08037,1914,739,948,Eagle River
+CO,Garfield,08045,1514,482,736,Roaring Fork (Fryingpan River to Colorado River)
+CO,Summit,08117,768,229,233,Blue River (Dillon Res. to Hamilton Creek Road bridge)
+CO,Chaffee,08015,759,378,307,Arkansas River (Lake Fork of the Arkansas to Parkdale)
+CO,Rio Grande,08105,670,255,378,Rio Grande River (CO149 bridge to Rio Grande canal diversion)
+CO,Gunnison,08051,555,219,288,Gunnison River (Almont to US 50 bridge)
+CO,Larimer,08069,490,178,233,Boyd Lake
+CO,Grand,08049,459,131,122,Lake Granby
+CO,Pitkin,08097,330,127,198,Roaring Fork River
+CO,La Plata,08067,328,107,248,Animas River (Lightner Creek to Rivera Crossing bridge)
+CO,Fremont,08043,213,111,127,Arkansas River (Lake Fork of the Arkansas to Parkdale)
+CO,Morgan,08087,161,61,84,Jackson Lake
+CO,Montrose,08085,145,30,16,Uncompahgre River
+CO,Conejos,08021,137,62,0,Conejos River
+CO,Mineral,08079,117,45,0,Rio Grande River
+CO,Douglas,08035,55,44,14,South Platte River (N. boundary of Wigwam Club to Scraggy View picnic)
+CO,Routt,08107,42,2,14,Stagecoach Reservoir
+CO,Lake,08065,34,3,19,Arkansas River (Lake Fork of the Arkansas to Parkdale)
+CO,Ouray,08091,14,5,8,Uncompahgre River
+CO,Archuleta,08007,12,6,6,Echo Canyon Reservoir
+CO,Delta,08029,6,2,0,Gunnison River (200 yds. below Crystal Res. dam to North Fork)
+CO,Park,08093,5,1,1,Middle Fork South Platte (Highway 9 bridge to South Fork confluence)
+CO,Las Animas,08071,4,0,0,North Lake
+CO,Jefferson,08059,3,3,1,South Platte River (N. boundary of Wigwam Club to Scraggy View picnic)
+CO,Hinsdale,08053,1,0,1,Lake Fork Gunnison River
+CO,Weld,08123,1,0,1,St. Vrain State Park - Blue Heron Pond
