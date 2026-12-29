@@ -12,8 +12,8 @@ Free, zero-PII, CC-BY 4.0 aggregate US real estate dataset published by [shinnsl
 
 - [Wetlands Mitigation Credits](https://shinnslist.com/wetlands-credits): **1,900** records (49 states) | [Free Embed](https://shinnslist.com/embed/niche/wetlands-credits)
 - [Conservation Easement Tax Shields](https://shinnslist.com/conservation-tax): **1,797** records (38 states) | [Free Embed](https://shinnslist.com/embed/niche/conservation-tax)
-- [Species & Habitat Mitigation Credits (Severable Rights & Plays)](https://shinnslist.com/find/right-species-habitat-credits): **1,797** records (10 states) | [Free Embed](https://shinnslist.com/embed/niche/right-species-habitat-credits)
-- [Stream Mitigation Bank Credits (Severable Rights & Plays)](https://shinnslist.com/find/right-stream-mitigation-credits): **1,900** records (10 states) | [Free Embed](https://shinnslist.com/embed/niche/right-stream-mitigation-credits)
+- [Species & Habitat Mitigation Credits (Severable Rights & Plays)](https://shinnslist.com/find/right-species-habitat-credits): **1,797** records (38 states) | [Free Embed](https://shinnslist.com/embed/niche/right-species-habitat-credits)
+- [Stream Mitigation Bank Credits (Severable Rights & Plays)](https://shinnslist.com/find/right-stream-mitigation-credits): **1,900** records (46 states) | [Free Embed](https://shinnslist.com/embed/niche/right-stream-mitigation-credits)
 
 ## License
 Creative Commons Attribution 4.0 (CC-BY-4.0). Attribute with a link to `https://shinnslist.com/`.
