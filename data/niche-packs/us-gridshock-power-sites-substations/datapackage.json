@@ -1,0 +1,21 @@
+{
+  "name": "us-gridshock-power-sites-substations",
+  "title": "US GridShock Power Sites, Substations & Retiring Power Plants",
+  "license": "CC-BY-4.0",
+  "homepage": "https://shinnslist.com/find",
+  "updated": "2026-12-29",
+  "total_records_summed": 8015,
+  "niche_count": 5,
+  "resources": [
+    {
+      "name": "state_summary",
+      "path": "state_summary.csv",
+      "format": "csv"
+    },
+    {
+      "name": "top_counties",
+      "path": "top_counties.csv",
+      "format": "csv"
+    }
+  ]
+}

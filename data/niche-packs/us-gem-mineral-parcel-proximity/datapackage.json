@@ -1,0 +1,21 @@
+{
+  "name": "us-gem-mineral-parcel-proximity",
+  "title": "US Gem, Mineral & Rockhounding Parcel Proximity Index",
+  "license": "CC-BY-4.0",
+  "homepage": "https://shinnslist.com/find",
+  "updated": "2026-12-29",
+  "total_records_summed": 2688,
+  "niche_count": 13,
+  "resources": [
+    {
+      "name": "state_summary",
+      "path": "state_summary.csv",
+      "format": "csv"
+    },
+    {
+      "name": "top_counties",
+      "path": "top_counties.csv",
+      "format": "csv"
+    }
+  ]
+}

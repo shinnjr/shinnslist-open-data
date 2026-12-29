@@ -1,0 +1,21 @@
+{
+  "name": "us-seller-finance-creative-rentals",
+  "title": "US Clean Seller-Finance & Creative Rental Targets by State",
+  "license": "CC-BY-4.0",
+  "homepage": "https://shinnslist.com/find",
+  "updated": "2026-12-29",
+  "total_records_summed": 435494,
+  "niche_count": 2,
+  "resources": [
+    {
+      "name": "state_summary",
+      "path": "state_summary.csv",
+      "format": "csv"
+    },
+    {
+      "name": "top_counties",
+      "path": "top_counties.csv",
+      "format": "csv"
+    }
+  ]
+}

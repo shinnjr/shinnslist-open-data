@@ -1,0 +1,21 @@
+{
+  "name": "us-abandoned-dead-trail-50-state",
+  "title": "50-State Abandoned & Dead-Trail Property Index (324 Sources)",
+  "license": "CC-BY-4.0",
+  "homepage": "https://shinnslist.com/find",
+  "updated": "2026-12-29",
+  "total_records_summed": 2900,
+  "niche_count": 2,
+  "resources": [
+    {
+      "name": "state_summary",
+      "path": "state_summary.csv",
+      "format": "csv"
+    },
+    {
+      "name": "top_counties",
+      "path": "top_counties.csv",
+      "format": "csv"
+    }
+  ]
+}

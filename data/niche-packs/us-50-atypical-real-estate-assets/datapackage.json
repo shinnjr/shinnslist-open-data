@@ -1,0 +1,21 @@
+{
+  "name": "us-50-atypical-real-estate-assets",
+  "title": "US 50 Atypical Real Estate Asset Classes by State & County",
+  "license": "CC-BY-4.0",
+  "homepage": "https://shinnslist.com/find",
+  "updated": "2026-12-29",
+  "total_records_summed": 328756,
+  "niche_count": 41,
+  "resources": [
+    {
+      "name": "state_summary",
+      "path": "state_summary.csv",
+      "format": "csv"
+    },
+    {
+      "name": "top_counties",
+      "path": "top_counties.csv",
+      "format": "csv"
+    }
+  ]
+}

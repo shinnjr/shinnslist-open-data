@@ -1,0 +1,21 @@
+{
+  "name": "us-cell-tower-billboard-air-rights",
+  "title": "US Cell Tower Leases, Billboard Easements & Air-Rights Index",
+  "license": "CC-BY-4.0",
+  "homepage": "https://shinnslist.com/find",
+  "updated": "2026-12-29",
+  "total_records_summed": 6481,
+  "niche_count": 4,
+  "resources": [
+    {
+      "name": "state_summary",
+      "path": "state_summary.csv",
+      "format": "csv"
+    },
+    {
+      "name": "top_counties",
+      "path": "top_counties.csv",
+      "format": "csv"
+    }
+  ]
+}

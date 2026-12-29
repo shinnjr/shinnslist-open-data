@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+title: "US Tracked Rental Buildings & Rent-Cap Coverage Index"
+message: "If you use this public-record aggregate dataset, please cite shinnslist."
+authors:
+  - name: "shinnslist. Public Data Team"
+date-released: "2026-12-29"
+license: "CC-BY-4.0"
+url: "https://shinnslist.com/data-center"
