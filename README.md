@@ -4,22 +4,34 @@ Zero-PII, public US county, ZIP code, jurisdiction, and state aggregate datasets
 
 Every dataset in this repository is free to download, analyze, cite, and redistribute under **CC-BY 4.0** with attribution to `shinnslist.` ([https://shinnslist.com/data-center](https://shinnslist.com/data-center)).
 
-## Canonical Live Snapshot (2026-12-26)
+## Canonical Live Snapshot (2026-12-28)
 
 | Metric | Value |
 | --- | ---: |
-| Live parcel counties (US total) | 2,897 (3,144 total; 2,961 civic-live) |
+| Live parcel counties (US total) | 2,904 (3,144 total; 2,961 civic-live) |
 | Canonical US parcels | 142,955,247 (127,191,434 ML-scored) |
 | Vacant land index parcels | 48,141,107 |
-| Open dead-trail records | 208,028 (11,502 dissolved-entity + 191,010 estate/trust + private) |
+| Open dead-trail records | 317,291 (11,577 dissolved-entity + 300,105 estate/trust + private) |
 | Zoning-repricing lag parcels | 601,801 across 310 counties (483 Tier 1 confirmed dockets) |
-| Rent-tracked buildings | 235,360 across 24,561 cities (420 global rent-ordinance cities) |
+| Rent-tracked buildings | 259,962 across 24,561 cities (420 global rent-ordinance cities) |
 | Outdoor basecamp properties | 112,060,222 |
+| Unified niche property maps | 616 (604 indexable live) |
 | Polygon neighborhoods | 49,410 sellable (49,790 total) |
-| GridShock ZIPs / TapWall utilities | 33,976 / 12,980 |
+| GridShock ZIPs / TapWall utilities | 33,827 / 12,818 |
 | Live MCP tools / Answers playbooks | 20 / 668 |
 
-## Datasets in This Repository (9 CC-BY 4.0 Datasets)
+## 25 Themed Niche Data Packs (CC-BY 4.0)
+
+In addition to the 9 county/ZIP reference CSVs below, [`data/niche-packs/`](data/niche-packs/README.md) publishes **25 zero-PII, aggregate state and county summary packs** (1,386 state rows, 2,110 county rows, each with `state_summary.csv`, `top_counties.csv`, `datapackage.json`, and `CITATION.cff`):
+
+- **Outdoor & Mineral Niches:** Gem & mineral deposit proximity, critical minerals/lithium/rare earths, Gold Medal trout water, walk-to-crag climbing basecamps, hunting/greenspace/trails, ski/MTB singletrack, private hot springs, airstrips & rail spurs.
+- **Atypical Assets & Adaptive Reuse:** 50 atypical real estate asset classes, decommissioned churches/fraternal lodges/VFW halls, industrial relics (grain elevators, sawmills, quarries).
+- **Distress, Debt & Housing:** 50-state abandoned/dead-trail index, assumable VA/FHA/USDA loans near 746 military bases, tracked rental buildings & rent caps, NOAA hail & insurance drop risk, corporate landlord portfolios, code violations/probate/pre-foreclosure, seller-finance targets.
+- **Land, Energy & Severable Rights:** Western water rights/grazing/timber, wetlands mitigation & conservation tax shields, zoning repricing lag & ADUs, GridShock power sites/substations, cell tower/billboard/air rights, brownfields/carbon pore space, and 34 severable real-asset rights.
+
+Browse all 616 live zero-login maps and free embeddable widgets at **[shinnslist.com/find](https://shinnslist.com/find)**, or query live counts via our remote MCP server at **[shinnslist.com/mcp](https://shinnslist.com/mcp)**.
+
+## Datasets in This Repository (9 Core County/ZIP CC-BY 4.0 Datasets)
 
 | File | Granularity | Rows | Cols | Size | Description |
 | --- | --- | ---: | ---: | ---: | --- |
@@ -66,12 +78,14 @@ zdf = pd.read_csv(zip_url, dtype={"zip": str})
 ## Privacy & Data Honesty Disclosures
 
 - **Zero PII:** Strictly geographic and public-entity aggregates. Contains zero homeowner names, zero personal phone numbers, zero email addresses, zero SSNs, and zero unmasked street house numbers.
-- **Dead-Trail Column Definition:** In `us-county-distress-abandoned-tax-signals.csv`, the column `abandoned_dissolved_llc_count` represents open dead-trail records (`208,028` total nationally, combining `11,502` confirmed dissolved-entity records, `191,010` estate/trust records, and private records). Never cite the combined total solely as dissolved LLCs.
+- **Dead-Trail Column Definition:** In `us-county-distress-abandoned-tax-signals.csv` (snapshot dated 2026-12-26), the column `abandoned_dissolved_llc_count` represents open dead-trail records (`208,028` in that snapshot; `317,291` live nationally as of 2026-12-28 across `11,577` confirmed dissolved-entity, `300,105` estate/trust, and private records). Never cite the combined total solely as dissolved LLCs.
 - **Virginia Locality Hold Compliance:** Excludes Rockingham County (FIPS `51165`), Waynesboro City (FIPS `51820`), and ZIP `22980` pending county parcel-ID reconciliation.
 - **Primary Public Sources:** County tax-assessor rolls, US Census Bureau (FY2025 Building Permits, ACS), FFIEC HMDA, IRS SOI Migration & ZIP Income, EIA-860M, FERC EQR, EPA ECHO/NPDES/TRI/Superfund, FEMA National Risk Index & OpenFEMA, USACE National Inventory of Dams & RIBITS, HUD FMR/SAFMR/LIHTC, NOAA Storm Events, and DoD Installations.
 
 ## Related Links & Remote MCP Server
 
+- **All 616 Niche Property Maps:** [https://shinnslist.com/find](https://shinnslist.com/find)
+- **189 Verified Stats (Brag Book):** [https://shinnslist.com/stats](https://shinnslist.com/stats)
 - **Open Data Center:** [https://shinnslist.com/data-center](https://shinnslist.com/data-center)
 - **Research & Methodology:** [https://shinnslist.com/research](https://shinnslist.com/research)
 - **Free Learning Hub (8 Lessons):** [https://shinnslist.com/learn](https://shinnslist.com/learn)
