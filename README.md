@@ -4,6 +4,15 @@ Zero-PII, public US county, ZIP code, jurisdiction, and state aggregate datasets
 
 Every dataset in this repository is free to download, analyze, cite, and redistribute under **CC-BY 4.0** with attribution to `shinnslist.` ([https://shinnslist.com/data-center](https://shinnslist.com/data-center)).
 
+## Zero-Setup Classroom & Analysis Lab (Colab + QGIS)
+
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/shinnjr/shinnslist-open-data/blob/main/tutorials/qgis-dead-trail-blight-lab/dead_trail_blight_colab.ipynb)
+
+Skip TIGER shapefile downloads and manual FIPS joins. Use the [QGIS Dead-Trail Blight Lab](tutorials/qgis-dead-trail-blight-lab/README.md) to load one pre-joined, zero-PII US county GeoJSON (`995 KB`, 3,140 counties) directly in QGIS, ArcGIS Online, or Google Colab and pinpoint the 311 land-bank blind-spot counties:
+
+- **Direct GeoJSON URL (3,140 counties, CC-BY 4.0):** `https://raw.githubusercontent.com/shinnjr/shinnslist-open-data/main/tutorials/qgis-dead-trail-blight-lab/us_county_dead_trail_signals.geojson`
+- **Accuracy & Falsification Ledger:** 21 of 39 classic "motivated seller" signals failed out-of-sample backtesting across 27.79M parcels, published upfront at [shinnslist.com/accuracy#what-failed](https://shinnslist.com/accuracy#what-failed).
+
 ## Canonical Live Snapshot (2026-12-28)
 
 | Metric | Value |
@@ -47,6 +56,17 @@ Browse all 616 live zero-login maps and free embeddable widgets at **[shinnslist
 
 *(The two files above 1 MB uncompressed are stored as `.csv.gz` inside git to keep clones fast; uncompressed CSV copies are attached to the [`v2026.12.26` GitHub Release](https://github.com/shinnjr/shinnslist-open-data/releases/tag/v2026.12.26).)*
 
+### Focused Research Slices (Aviation, State & Metro)
+
+| File | Scope | Description |
+| --- | --- | --- |
+| [`data/aviation/us_fixed_wing_and_closed_strips_no_heliports.csv.gz`](data/aviation/us_fixed_wing_and_closed_strips_no_heliports.csv.gz) | 24,379 US sites | Fixed-wing and closed airfields nationwide with all 8,229 heliports excluded (OurAirports/FAA). |
+| [`data/aviation/us_fixed_wing_strips_by_state_no_heliports.csv`](data/aviation/us_fixed_wing_strips_by_state_no_heliports.csv) | 50 states + DC | State totals of fixed-wing and closed strips with heliports excluded. |
+| [`data/aviation/maryland_fixed_wing_and_closed_strips_no_heliports.csv`](data/aviation/maryland_fixed_wing_and_closed_strips_no_heliports.csv) | 216 MD sites | Maryland fixed-wing and closed fields with all 85 heliports excluded. |
+| [`data/city-slices/dc_dissolved_entity_zip_summary.csv`](data/city-slices/dc_dissolved_entity_zip_summary.csv) | Washington, DC | Audited ZIP and property-class split separating residential/vacant parcels from commercial and SPV records. |
+| [`data/state-slices/wisconsin_hunting_border_counties.csv`](data/state-slices/wisconsin_hunting_border_counties.csv) | 70 WI counties | Private parcels abutting public hunting land across Wisconsin counties. |
+| [`data/state-slices/colorado_gold_medal_trout_counties.csv`](data/state-slices/colorado_gold_medal_trout_counties.csv) | 26 CO counties | Colorado parcels on or near Gold Medal trout water (8,737 total). |
+
 Direct raw download URL pattern:
 `https://raw.githubusercontent.com/shinnjr/shinnslist-open-data/main/data/<filename>`
 
@@ -87,6 +107,7 @@ zdf = pd.read_csv(zip_url, dtype={"zip": str})
 - **All 616 Niche Property Maps:** [https://shinnslist.com/find](https://shinnslist.com/find)
 - **189 Verified Stats (Brag Book):** [https://shinnslist.com/stats](https://shinnslist.com/stats)
 - **Open Data Center:** [https://shinnslist.com/data-center](https://shinnslist.com/data-center)
+- **Accuracy & Falsification Ledger (What Failed):** [https://shinnslist.com/accuracy#what-failed](https://shinnslist.com/accuracy#what-failed)
 - **Research & Methodology:** [https://shinnslist.com/research](https://shinnslist.com/research)
 - **Free Learning Hub (8 Lessons):** [https://shinnslist.com/learn](https://shinnslist.com/learn)
 - **Remote MCP Server (20 Live Tools):** [https://shinnslist.com/mcp](https://shinnslist.com/mcp)
