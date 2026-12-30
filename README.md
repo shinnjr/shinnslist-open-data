@@ -99,7 +99,7 @@ zdf = pd.read_csv(zip_url, dtype={"zip": str})
 
 - **Zero PII:** Strictly geographic and public-entity aggregates. Contains zero homeowner names, zero personal phone numbers, zero email addresses, zero SSNs, and zero unmasked street house numbers.
 - **Dead-Trail Column Definition:** In `us-county-distress-abandoned-tax-signals.csv` (snapshot dated 2026-12-26), the column `abandoned_dissolved_llc_count` represents open dead-trail records (`208,028` in that snapshot; `317,291` live nationally as of 2026-12-28 across `11,577` confirmed dissolved-entity, `300,105` estate/trust, and private records). Never cite the combined total solely as dissolved LLCs.
-- **Virginia Locality Hold Compliance:** Excludes Rockingham County (FIPS `51165`), Waynesboro City (FIPS `51820`), Harrisonburg City (FIPS `51660`), Covington City (FIPS `51580`), and associated held Virginia ZIPs (`22980`, `24426`, `22801`, `22807`, `24457`, `24474`) pending county parcel-ID reconciliation.
+- **Virginia Locality Hold Compliance:** Excludes 4 held Virginia localities and associated held Virginia ZIPs pending county parcel-ID reconciliation.
 - **Primary Public Sources:** County tax-assessor rolls, US Census Bureau (FY2025 Building Permits, ACS), FFIEC HMDA, IRS SOI Migration & ZIP Income, EIA-860M, FERC EQR, EPA ECHO/NPDES/TRI/Superfund, FEMA National Risk Index & OpenFEMA, USACE National Inventory of Dams & RIBITS, HUD FMR/SAFMR/LIHTC, NOAA Storm Events, and DoD Installations.
 
 ## Related Links & Remote MCP Server
