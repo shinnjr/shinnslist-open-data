@@ -1,45 +1,56 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-30T08:26:47Z",
+  "generated_at_utc": "2026-12-30T09:57:36Z",
   "privacy_guarantee": "Zero PII (HMAC-SHA256 salted ephemeral parcel hashes only; zero addresses, owner/grantor/grantee names, emails, or phone numbers). Select Virginia holdback localities are excluded fail-closed.",
   "audit_datasets": {
     "signals": {
       "filename": "shinnslist-signals-audit-sample-v2.csv.gz",
       "download_url": "/api/proof/audit-kit/signals.csv.gz",
       "rows_exported": 100000,
-      "total_panel_rows": 2200784,
-      "bytes": 2433064,
-      "sha256": "896086e2aad7d56e984c6ca252f36b28a261a3a68fd64a3f25f448bb8636488f",
+      "total_panel_rows": 2200745,
+      "bytes": 2434409,
+      "sha256": "f2e81ce680996ed250c94fcb4a1f7cdd942ed2e804ee5f2f490b31da418bf72a",
       "states_count": 26,
-      "voluntary_sales_180d": 1381
+      "voluntary_sales_180d": 1489
     },
     "avm": {
       "filename": "shinnslist-avm-audit-sample-v2.csv.gz",
       "download_url": "/api/proof/audit-kit/avm.csv.gz",
       "rows_exported": 25000,
       "total_panel_rows": 312325,
-      "bytes": 873925,
-      "sha256": "ea95ec98ec1c5e6e803af5d2b7d429477290da301bf01836cf23fb4bcb36e970",
+      "bytes": 874180,
+      "sha256": "c49d4d1f21593152b5ac07f32c1214e871d1769c367687b156492656dbebd1b5",
       "states_count": 32
     }
   },
   "verifier_script": {
     "filename": "verify_shinnslist_proof.py",
     "download_url": "/whitepapers/verify_shinnslist_proof.py",
-    "sha256": "8b3e552192d1ac95d457cf50fdf1a64eb0e24a05a691e761d7f70e47769b73ff"
+    "sha256": "2ff661ac1e89e6ca359259883583591e2b57f8932014f66e1999abb9a762b5ee"
   },
   "frozen_prospective_cohorts": [
     {
       "filename": "cohort_2026-12-28_15buytypes.json",
       "source_kind": "buytype_holdout",
       "bytes": 4511,
-      "sha256": "1162712a29a210a229eef2c89f467bf11fc57bedb1aa6f4104dc24bffc4385dc"
+      "sha256": "af1b9c72698e91a20e97b6f747b25784f212b9a60957158b417a899b441c6ad7"
     },
     {
       "filename": "foia_queue_wave2.json",
       "source_kind": "buytype_holdout",
       "bytes": 173293,
       "sha256": "50b261599f559716838e1b98c25c1d59c654b933955f4b17e6a5c7a4d4f3a841"
+    },
+    {
+      "filename": "prospective_cohorts/2026-12/commitment.json",
+      "source_kind": "monthly_prospective_cohort",
+      "cohort_id": "2026-12",
+      "commitment_sha256": "e42874b59b19530385c2eff1e8e6eaa7bf59c076a6854ffbfe42ab3c652fdf26",
+      "merkle_root_sha256": "3e03bb7b0ba81e9166dcb7e2bb07f8932f64d7e5eb92d6991bacbdb3f2f13969",
+      "total_parcels": 1491057,
+      "counties_count": 3140,
+      "freetsa_verified": true,
+      "github_anchor_url": "https://github.com/shinnjr/shinnslist-open-data/commit/c8c601893b9e27a0ac899c1144263971b04c1415"
     }
   ]
 }
