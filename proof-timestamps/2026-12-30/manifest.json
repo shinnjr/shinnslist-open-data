@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-30T10:55:01Z",
+  "generated_at_utc": "2026-12-30T10:55:40Z",
   "privacy_guarantee": "Zero PII (HMAC-SHA256 salted ephemeral parcel hashes only; zero addresses, owner/grantor/grantee names, emails, or phone numbers). Select Virginia holdback localities are excluded fail-closed.",
   "audit_datasets": {
     "signals": {
@@ -8,8 +8,8 @@
       "download_url": "/api/proof/audit-kit/signals.csv.gz",
       "rows_exported": 100000,
       "total_panel_rows": 2200745,
-      "bytes": 2434386,
-      "sha256": "116264a6bb0690bcaeb9d60b730df06e4f9ca13463e1d8882fe1335df67faf85",
+      "bytes": 2433744,
+      "sha256": "2117c687ffe1364ba051c7b8c5d775d37cec587050b685828fa5e60b764ca068",
       "states_count": 26,
       "voluntary_sales_180d": 1489
     },
@@ -18,8 +18,8 @@
       "download_url": "/api/proof/audit-kit/avm.csv.gz",
       "rows_exported": 25000,
       "total_panel_rows": 312325,
-      "bytes": 874402,
-      "sha256": "a90116be71a94928463632348dae535212daa552ff08fc1efd083caa1dafea20",
+      "bytes": 874370,
+      "sha256": "dbede47d1ba75d97a97672d41173333755b4cb25e0bd359de3df92de46b06bd7",
       "states_count": 32
     },
     "valuation_avm_audit": {
@@ -33,14 +33,14 @@
     {
       "filename": "shinnslist-signals-audit-sample-v2.csv.gz",
       "download_url": "/api/proof/audit-kit/signals.csv.gz",
-      "bytes": 2434386,
-      "sha256": "116264a6bb0690bcaeb9d60b730df06e4f9ca13463e1d8882fe1335df67faf85"
+      "bytes": 2433744,
+      "sha256": "2117c687ffe1364ba051c7b8c5d775d37cec587050b685828fa5e60b764ca068"
     },
     {
       "filename": "shinnslist-avm-audit-sample-v2.csv.gz",
       "download_url": "/api/proof/audit-kit/avm.csv.gz",
-      "bytes": 874402,
-      "sha256": "a90116be71a94928463632348dae535212daa552ff08fc1efd083caa1dafea20"
+      "bytes": 874370,
+      "sha256": "dbede47d1ba75d97a97672d41173333755b4cb25e0bd359de3df92de46b06bd7"
     },
     {
       "filename": "valuation-avm-audit-v1.json",
@@ -84,10 +84,13 @@
       "cohort_id": "2026-12-avm",
       "commitment_sha256": "2c4ff6648f3407197ffec22fe37ecd97750289da85291c620fa0f99287f8cf92",
       "merkle_root_sha256": "9ea14f73af2040a9349acb970b3286fd8e0c908a174483af109896743febb7fc",
-      "total_parcels": 0,
+      "total_parcels": 2043,
       "counties_count": 0,
-      "freetsa_verified": false,
-      "github_anchor_url": null
+      "freetsa_verified": true,
+      "github_anchor_url": null,
+      "total_frozen_listings": 2043,
+      "states_count": 37,
+      "conformal_verified_count": 189
     }
   ]
 }
