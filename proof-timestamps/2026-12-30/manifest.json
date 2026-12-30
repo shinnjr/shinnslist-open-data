@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-30T12:50:08Z",
+  "generated_at_utc": "2026-12-30T13:05:16Z",
   "privacy_guarantee": "Zero PII (HMAC-SHA256 salted ephemeral parcel hashes only; zero addresses, owner/grantor/grantee names, emails, or phone numbers). Select Virginia holdback localities are excluded fail-closed.",
   "audit_datasets": {
     "signals": {
@@ -8,8 +8,8 @@
       "download_url": "/api/proof/audit-kit/signals.csv.gz",
       "rows_exported": 100000,
       "total_panel_rows": 2200745,
-      "bytes": 2434364,
-      "sha256": "0c52debc0806602320203629c70d3d1d6c84601678b25a2fcedf3b3f2707ec17",
+      "bytes": 2434082,
+      "sha256": "b127cad26a0a5a0add44bb4318ce6cf9561eee0e9f0d77c9e9e76c0d101e6edd",
       "states_count": 26,
       "voluntary_sales_180d": 1489
     },
@@ -18,8 +18,8 @@
       "download_url": "/api/proof/audit-kit/avm.csv.gz",
       "rows_exported": 25000,
       "total_panel_rows": 312325,
-      "bytes": 874304,
-      "sha256": "626ce49321454109f693198a8120df92a41f4eef3f7d966c3c3fba19b9b0fb07",
+      "bytes": 874186,
+      "sha256": "adaed815ca8bc4a9e045c0a907ed3100b9ee62337de65b82b8dc363219eea0c3",
       "states_count": 32
     },
     "valuation_avm_audit": {
@@ -33,14 +33,14 @@
     {
       "filename": "shinnslist-signals-audit-sample-v2.csv.gz",
       "download_url": "/api/proof/audit-kit/signals.csv.gz",
-      "bytes": 2434364,
-      "sha256": "0c52debc0806602320203629c70d3d1d6c84601678b25a2fcedf3b3f2707ec17"
+      "bytes": 2434082,
+      "sha256": "b127cad26a0a5a0add44bb4318ce6cf9561eee0e9f0d77c9e9e76c0d101e6edd"
     },
     {
       "filename": "shinnslist-avm-audit-sample-v2.csv.gz",
       "download_url": "/api/proof/audit-kit/avm.csv.gz",
-      "bytes": 874304,
-      "sha256": "626ce49321454109f693198a8120df92a41f4eef3f7d966c3c3fba19b9b0fb07"
+      "bytes": 874186,
+      "sha256": "adaed815ca8bc4a9e045c0a907ed3100b9ee62337de65b82b8dc363219eea0c3"
     },
     {
       "filename": "valuation-avm-audit-v1.json",
@@ -52,7 +52,7 @@
   "verifier_script": {
     "filename": "verify_shinnslist_proof.py",
     "download_url": "/whitepapers/verify_shinnslist_proof.py",
-    "sha256": "fdc8629b65cdf2c38f4a77d49ac2ece011787a4a9987ab6908ad5ca685467add"
+    "sha256": "3b5cfe81136b9b48259f2ab3be35dceb50a4faa0b338572968dfd2068d973575"
   },
   "frozen_prospective_cohorts": [
     {
