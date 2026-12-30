@@ -11,12 +11,33 @@ Every dataset in this repository is free to download, analyze, cite, and redistr
 Skip TIGER shapefile downloads and manual FIPS joins. Use the [QGIS Dead-Trail Blight Lab](tutorials/qgis-dead-trail-blight-lab/README.md) to load one pre-joined, zero-PII US county GeoJSON (`995 KB`, 3,140 counties) directly in QGIS, ArcGIS Online, or Google Colab and pinpoint the 311 land-bank blind-spot counties:
 
 - **Direct GeoJSON URL (3,140 counties, CC-BY 4.0):** `https://raw.githubusercontent.com/shinnjr/shinnslist-open-data/main/tutorials/qgis-dead-trail-blight-lab/us_county_dead_trail_signals.geojson`
-- **Accuracy & Falsification Ledger:** 21 of 39 classic "motivated seller" signals failed out-of-sample backtesting across 27.79M parcels, published upfront at [shinnslist.com/accuracy#what-failed](https://shinnslist.com/accuracy#what-failed).
+- **Accuracy & Falsification Ledger (Wave 10):** Across **50 US jurisdictions** (38 priced disclosure + 12 non-disclosure transfer-verified; DE pending FOIA), **561 graded counties**, **51,466,755 clean control parcels**, and **9,351,781 voluntary deed sales indexed**, 22 of 39 classic "motivated seller" signals showed no lift and were demoted (9 proven, 7 provisional, 22 no-lift demoted, 1 prospective-pending). Published upfront at [shinnslist.com/accuracy#what-failed](https://shinnslist.com/accuracy#what-failed).
 
-## Canonical Live Snapshot (2026-12-28)
+## Cryptographic Audit & Trust Architecture
+
+Every core backtest claim, prospective holdout list, and global benchmark is independently verifiable with zero PII:
+
+- **One-Command Remote Verifier:**
+  ```bash
+  curl -sO https://shinnslist.com/whitepapers/verify_shinnslist_proof.py && python3 verify_shinnslist_proof.py --remote
+  ```
+- **Latest Audit Kit Anchor (`proof-timestamps/2026-12-30/`):** FreeTSA RFC-3161 verified (`Dec 30 09:57:36.485 2026 GMT`, `Verification: OK`) and GitHub-anchored at commit [`8a0942fe`](https://github.com/shinnjr/shinnslist-open-data/commit/8a0942fef674e94e5f64eb8785e922f163e13a57). Contains zero-PII SHA-256 manifests for the 100K-row signals audit kit, 25K-row AVM audit kit, and `verify_shinnslist_proof.py`.
+- **Monthly Prospective Scoreboard (`2026-12`):** `1,491,057` frozen prospective parcels across `3,140` counties in `51` jurisdictions, cryptographically committed before outcome maturation with FreeTSA RFC-3161 verification and GitHub anchor commit [`c8c60189`](https://github.com/shinnjr/shinnslist-open-data/commit/c8c601893b9e27a0ac899c1144263971b04c1415). Browse live status at [shinnslist.com/accuracy?view=diligence#prospective-scoreboard](https://shinnslist.com/accuracy?view=diligence#prospective-scoreboard).
+- **Global 7+11 Empirical Proof:** `20,332,050` global deeds and transfers (`2,867,420` OOT AVM sales) across 7 parcel-level deed-backtested countries (US, UK, France, Taiwan, Ireland, Singapore, Poland) plus 11 separate regional registry ledgers. Read the report at [shinnslist.com/whitepapers/global-empirical-proof](https://shinnslist.com/whitepapers/global-empirical-proof).
+- **Proof & Whitepaper Hubs:** [15 Buy-Type Whitepapers & Master PDF](https://shinnslist.com/whitepapers) | [1-Page Mixer Proof Card](https://shinnslist.com/mixer) | [Global Proof Report](https://shinnslist.com/whitepapers/global-empirical-proof) | [Prospective Scoreboard](https://shinnslist.com/accuracy?view=diligence#prospective-scoreboard)
+
+## Canonical Live Proof Snapshot (2026-12-30)
 
 | Metric | Value |
 | --- | ---: |
+| Graded US jurisdictions | 50 (38 priced disclosure + 12 non-disclosure; DE pending FOIA) |
+| Graded counties / clean control parcels | 561 / 51,466,755 |
+| Voluntary deed sales indexed | 9,351,781 |
+| Signal audit (39 tested, 180-day window) | 9 proven, 7 provisional, 22 no-lift demoted, 1 prospective-pending |
+| Stacked 2+ families vs single family (180d) | 1.57x lift (n=756,607) vs 0.96x (n=2,698,833) = 1.63x multiplier |
+| Repeat-sale spread audit (30 states) | 188,821 pairs (median hold 114.0d, gross spread $42,400) |
+| Global proof (7+11 markets) | 20,332,050 transfers / 2,867,420 OOT AVM sales |
+| Monthly Prospective Scoreboard (2026-12) | 1,491,057 parcels / 3,140 counties / 51 jurisdictions |
 | Live parcel counties (US total) | 2,904 (3,144 total; 2,961 civic-live) |
 | Canonical US parcels | 142,955,247 (127,191,434 ML-scored) |
 | Vacant land index parcels | 48,141,107 |
@@ -25,7 +46,7 @@ Skip TIGER shapefile downloads and manual FIPS joins. Use the [QGIS Dead-Trail B
 | Rent-tracked buildings | 259,962 across 24,561 cities (420 global rent-ordinance cities) |
 | Outdoor basecamp properties | 112,060,222 |
 | Unified niche property maps | 616 (604 indexable live) |
-| Polygon neighborhoods | 49,410 sellable (49,790 total) |
+| Polygon neighborhoods | 49,779 across 2,906 counties (Local Edge Atlas) |
 | GridShock ZIPs / TapWall utilities | 33,827 / 12,818 |
 | Live MCP tools / Answers playbooks | 20 / 668 |
 
@@ -104,6 +125,10 @@ zdf = pd.read_csv(zip_url, dtype={"zip": str})
 
 ## Related Links & Remote MCP Server
 
+- **Whitepapers & Master Backtest PDF:** [https://shinnslist.com/whitepapers](https://shinnslist.com/whitepapers)
+- **Global 7+11 Empirical Proof:** [https://shinnslist.com/whitepapers/global-empirical-proof](https://shinnslist.com/whitepapers/global-empirical-proof)
+- **Prospective Scoreboard (2026-12):** [https://shinnslist.com/accuracy?view=diligence#prospective-scoreboard](https://shinnslist.com/accuracy?view=diligence#prospective-scoreboard)
+- **1-Page Mixer Proof Card:** [https://shinnslist.com/mixer](https://shinnslist.com/mixer)
 - **All 616 Niche Property Maps:** [https://shinnslist.com/find](https://shinnslist.com/find)
 - **189 Verified Stats (Brag Book):** [https://shinnslist.com/stats](https://shinnslist.com/stats)
 - **Open Data Center:** [https://shinnslist.com/data-center](https://shinnslist.com/data-center)
