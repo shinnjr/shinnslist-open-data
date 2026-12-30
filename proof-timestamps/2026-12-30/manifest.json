@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-30T09:57:36Z",
+  "generated_at_utc": "2026-12-30T10:55:01Z",
   "privacy_guarantee": "Zero PII (HMAC-SHA256 salted ephemeral parcel hashes only; zero addresses, owner/grantor/grantee names, emails, or phone numbers). Select Virginia holdback localities are excluded fail-closed.",
   "audit_datasets": {
     "signals": {
@@ -8,8 +8,8 @@
       "download_url": "/api/proof/audit-kit/signals.csv.gz",
       "rows_exported": 100000,
       "total_panel_rows": 2200745,
-      "bytes": 2434409,
-      "sha256": "f2e81ce680996ed250c94fcb4a1f7cdd942ed2e804ee5f2f490b31da418bf72a",
+      "bytes": 2434386,
+      "sha256": "116264a6bb0690bcaeb9d60b730df06e4f9ca13463e1d8882fe1335df67faf85",
       "states_count": 26,
       "voluntary_sales_180d": 1489
     },
@@ -18,22 +18,48 @@
       "download_url": "/api/proof/audit-kit/avm.csv.gz",
       "rows_exported": 25000,
       "total_panel_rows": 312325,
-      "bytes": 874180,
-      "sha256": "c49d4d1f21593152b5ac07f32c1214e871d1769c367687b156492656dbebd1b5",
+      "bytes": 874402,
+      "sha256": "a90116be71a94928463632348dae535212daa552ff08fc1efd083caa1dafea20",
       "states_count": 32
+    },
+    "valuation_avm_audit": {
+      "filename": "valuation-avm-audit-v1.json",
+      "download_url": "/api/proof/audit-kit/valuation-avm-audit-v1.json",
+      "bytes": 74696,
+      "sha256": "c88d80a603b891801a023494a23437c6a585d5fe24f4019efe3e5602eb644c18"
     }
   },
+  "files": [
+    {
+      "filename": "shinnslist-signals-audit-sample-v2.csv.gz",
+      "download_url": "/api/proof/audit-kit/signals.csv.gz",
+      "bytes": 2434386,
+      "sha256": "116264a6bb0690bcaeb9d60b730df06e4f9ca13463e1d8882fe1335df67faf85"
+    },
+    {
+      "filename": "shinnslist-avm-audit-sample-v2.csv.gz",
+      "download_url": "/api/proof/audit-kit/avm.csv.gz",
+      "bytes": 874402,
+      "sha256": "a90116be71a94928463632348dae535212daa552ff08fc1efd083caa1dafea20"
+    },
+    {
+      "filename": "valuation-avm-audit-v1.json",
+      "download_url": "/api/proof/audit-kit/valuation-avm-audit-v1.json",
+      "bytes": 74696,
+      "sha256": "c88d80a603b891801a023494a23437c6a585d5fe24f4019efe3e5602eb644c18"
+    }
+  ],
   "verifier_script": {
     "filename": "verify_shinnslist_proof.py",
     "download_url": "/whitepapers/verify_shinnslist_proof.py",
-    "sha256": "2ff661ac1e89e6ca359259883583591e2b57f8932014f66e1999abb9a762b5ee"
+    "sha256": "549dade387679e1e66f8e3c10c50a201f6f6c5fd9045ea91558608a517807c09"
   },
   "frozen_prospective_cohorts": [
     {
       "filename": "cohort_2026-12-28_15buytypes.json",
       "source_kind": "buytype_holdout",
       "bytes": 4511,
-      "sha256": "af1b9c72698e91a20e97b6f747b25784f212b9a60957158b417a899b441c6ad7"
+      "sha256": "620cf24a2360692be10e5a0aeda6090a43f99ed75311c680c7b2e321a29c3f49"
     },
     {
       "filename": "foia_queue_wave2.json",
@@ -51,6 +77,17 @@
       "counties_count": 3140,
       "freetsa_verified": true,
       "github_anchor_url": "https://github.com/shinnjr/shinnslist-open-data/commit/c8c601893b9e27a0ac899c1144263971b04c1415"
+    },
+    {
+      "filename": "prospective_cohorts/2026-12-avm/commitment.json",
+      "source_kind": "monthly_prospective_avm_cohort",
+      "cohort_id": "2026-12-avm",
+      "commitment_sha256": "2c4ff6648f3407197ffec22fe37ecd97750289da85291c620fa0f99287f8cf92",
+      "merkle_root_sha256": "9ea14f73af2040a9349acb970b3286fd8e0c908a174483af109896743febb7fc",
+      "total_parcels": 0,
+      "counties_count": 0,
+      "freetsa_verified": false,
+      "github_anchor_url": null
     }
   ]
 }
