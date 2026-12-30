@@ -1,26 +1,26 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-30T05:42:48Z",
+  "generated_at_utc": "2026-12-30T07:48:58Z",
   "privacy_guarantee": "Zero PII (HMAC-SHA256 salted ephemeral parcel hashes only; zero addresses, owner/grantor/grantee names, emails, or phone numbers). Zero held Virginia localities (51165, 51820, 51660, 51580, 22980, 24426).",
   "audit_datasets": {
     "signals": {
       "filename": "shinnslist-signals-audit-sample-v2.csv.gz",
       "download_url": "/api/proof/audit-kit/signals.csv.gz",
       "rows_exported": 100000,
-      "total_panel_rows": 2082537,
-      "bytes": 2410659,
-      "sha256": "c9fbdaae75ecffc3e87e980bba935cbb54c0880305ef1b88c4b3110411244a44",
+      "total_panel_rows": 2200784,
+      "bytes": 2431955,
+      "sha256": "e105871a9c3fa2b94ab198c966691e8433d8dbec1198ac2204585f3244ed3c36",
       "states_count": 26,
-      "voluntary_sales_180d": 1310
+      "voluntary_sales_180d": 1369
     },
     "avm": {
       "filename": "shinnslist-avm-audit-sample-v2.csv.gz",
       "download_url": "/api/proof/audit-kit/avm.csv.gz",
       "rows_exported": 25000,
-      "total_panel_rows": 245020,
-      "bytes": 879247,
-      "sha256": "8718ca6e3febeba428f9fef6b97dbf15eca573b17f628f48afe56c16ad6a2b55",
-      "states_count": 20
+      "total_panel_rows": 312325,
+      "bytes": 873926,
+      "sha256": "2b20bb291a0b677127bb0b19e9106d2d75d7ceac9dad938aa13be35c644b4e5e",
+      "states_count": 32
     }
   },
   "verifier_script": {
@@ -33,7 +33,7 @@
       "filename": "cohort_2026-12-28_15buytypes.json",
       "source_kind": "buytype_holdout",
       "bytes": 4511,
-      "sha256": "7e59f28f193efabefc33ae29ac9793f5cf2b0673a3aca33a9c958e54a0f9fe8a"
+      "sha256": "62207e403bab226792709c343108e42333c88749939bf29225dafdb98b47d88d"
     },
     {
       "filename": "foia_queue_wave2.json",
