@@ -1,0 +1,107 @@
+{
+  "schema_version": 1,
+  "cohort_type": "highlighted_parcels_cohort_b",
+  "cohort_id": "2026-12-31",
+  "frozen_date": "2026-12-31",
+  "frozen_at_utc": "2026-12-31T00:30:21Z",
+  "model_version": "v1.0.1",
+  "episode_count": 10,
+  "privacy_guarantee": "Zero personal PII. Contains only salted HMAC-SHA256 parcel digests with cryptographic salt retained offline (0600). Fail-closed Virginia held localities excluded.",
+  "hashes_filename": "hashes.csv",
+  "hashes_file_sha256": "f4d12154f906f2e46b0b0591ce6d67daf3eb6621a35ea2c53c1a1a7dda998aea",
+  "merkle_root_sha256": "0edd62c9ca2e5b5d79a087c2c336a490479355dc60983f69039e6d49ce00e49b",
+  "merkle_scheme": "sha256-sorted-hmac-leaf00-node01",
+  "active_listing_suppression_sha256": "4fc7e25ad5a00eec1d4b0df9a42a92031ac65783d36c3f118bd44873cdd4e261",
+  "episodes_index": [
+    {
+      "episode_id": "HP-2026-12-31-004",
+      "parcel_hmac_prefix": "08af2bbc43a46580",
+      "series_slug": "pays_its_own_mortgage",
+      "track_class": "asset_backed_discovery",
+      "state": "FL",
+      "fips5": "12075",
+      "frozen_date": "2026-12-31"
+    },
+    {
+      "episode_id": "HP-2026-12-31-005",
+      "parcel_hmac_prefix": "1a0dc6c589aa6f34",
+      "series_slug": "pays_its_own_mortgage",
+      "track_class": "asset_backed_discovery",
+      "state": "NC",
+      "fips5": "37119",
+      "frozen_date": "2026-12-31"
+    },
+    {
+      "episode_id": "HP-2026-12-31-008",
+      "parcel_hmac_prefix": "51f38f5f15afa2fe",
+      "series_slug": "calling_the_shot",
+      "track_class": "cmbs_debt_wall",
+      "state": "OH",
+      "fips5": "39035",
+      "frozen_date": "2026-12-31"
+    },
+    {
+      "episode_id": "HP-2026-12-31-006",
+      "parcel_hmac_prefix": "7e1835a746ecf787",
+      "series_slug": "pays_its_own_mortgage",
+      "track_class": "asset_backed_discovery",
+      "state": "ID",
+      "fips5": "16047",
+      "frozen_date": "2026-12-31"
+    },
+    {
+      "episode_id": "HP-2026-12-31-007",
+      "parcel_hmac_prefix": "8c21e0830078cddc",
+      "series_slug": "calling_the_shot",
+      "track_class": "cmbs_debt_wall",
+      "state": "OR",
+      "fips5": "41051",
+      "frozen_date": "2026-12-31"
+    },
+    {
+      "episode_id": "HP-2026-12-31-009",
+      "parcel_hmac_prefix": "8facf74e2f2091a8",
+      "series_slug": "calling_the_shot",
+      "track_class": "sell_prediction",
+      "state": "FL",
+      "fips5": "12095",
+      "frozen_date": "2026-12-31"
+    },
+    {
+      "episode_id": "HP-2026-12-31-002",
+      "parcel_hmac_prefix": "9237470346047738",
+      "series_slug": "off_mls_unlisted",
+      "track_class": "weird_landmark",
+      "state": "NY",
+      "fips5": "36039",
+      "frozen_date": "2026-12-31"
+    },
+    {
+      "episode_id": "HP-2026-12-31-010",
+      "parcel_hmac_prefix": "93bfe55333884146",
+      "series_slug": "calling_the_shot",
+      "track_class": "sell_prediction",
+      "state": "WA",
+      "fips5": "53033",
+      "frozen_date": "2026-12-31"
+    },
+    {
+      "episode_id": "HP-2026-12-31-001",
+      "parcel_hmac_prefix": "b90669bbaeed6e5a",
+      "series_slug": "off_mls_unlisted",
+      "track_class": "weird_landmark",
+      "state": "MT",
+      "fips5": "30029",
+      "frozen_date": "2026-12-31"
+    },
+    {
+      "episode_id": "HP-2026-12-31-003",
+      "parcel_hmac_prefix": "f520f88de2d042f4",
+      "series_slug": "off_mls_unlisted",
+      "track_class": "weird_landmark",
+      "state": "CO",
+      "fips5": "08069",
+      "frozen_date": "2026-12-31"
+    }
+  ]
+}

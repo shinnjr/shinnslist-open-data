@@ -1,0 +1,11 @@
+parcel_hmac,episode_id,series_slug,track_class,state,fips5,frozen_date,model_version
+08af2bbc43a46580cdc09b49e982fd6228b314f6668dc8674b8a3df46ca47741,HP-2026-12-31-004,pays_its_own_mortgage,asset_backed_discovery,FL,12075,2026-12-31,v1.0.1
+1a0dc6c589aa6f34d5c103c9831f0ff374231d37a3d596247b2cfa04b8b32745,HP-2026-12-31-005,pays_its_own_mortgage,asset_backed_discovery,NC,37119,2026-12-31,v1.0.1
+51f38f5f15afa2fed1803af7d8bab47b83251e985b59cd60158882bea60cfc49,HP-2026-12-31-008,calling_the_shot,cmbs_debt_wall,OH,39035,2026-12-31,v1.0.1
+7e1835a746ecf787afa827f74138c1bf0b2ca3203e71638ea49f600ce6c22777,HP-2026-12-31-006,pays_its_own_mortgage,asset_backed_discovery,ID,16047,2026-12-31,v1.0.1
+8c21e0830078cddcb8dab3a83fba024cbf3947e28a9d6f7cf647297ffa39f361,HP-2026-12-31-007,calling_the_shot,cmbs_debt_wall,OR,41051,2026-12-31,v1.0.1
+8facf74e2f2091a8579e3fa6bf1ca7c11fb3265ee37ee6bd379529bb29f9af55,HP-2026-12-31-009,calling_the_shot,sell_prediction,FL,12095,2026-12-31,v1.0.1
+9237470346047738fc76c9d1e4dcd244f8ff4d993f9c100ac6834aff2c286960,HP-2026-12-31-002,off_mls_unlisted,weird_landmark,NY,36039,2026-12-31,v1.0.1
+93bfe55333884146231b7f2ae6c5346966c7db2970372e4d43b383958369e7e8,HP-2026-12-31-010,calling_the_shot,sell_prediction,WA,53033,2026-12-31,v1.0.1
+b90669bbaeed6e5ae2dae8126a2d6b2bd76a11908ef7a9e601bfd7ec405fb702,HP-2026-12-31-001,off_mls_unlisted,weird_landmark,MT,30029,2026-12-31,v1.0.1
+f520f88de2d042f4a7c50b3e69be689c2a241cbf826b0a78bff1360ffaf64b52,HP-2026-12-31-003,off_mls_unlisted,weird_landmark,CO,08069,2026-12-31,v1.0.1
