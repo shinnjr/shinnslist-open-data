@@ -1,27 +1,75 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-30T08:18:52Z",
-  "as_of_date": "2026-12-30",
+  "generated_at_utc": "2027-01-01T11:18:01Z",
+  "as_of_date": "2027-01-01",
   "privacy_guarantee": "Zero PII. Aggregate counts, HMAC Merkle roots, and RFC-3161 receipts only. Fail-closed Virginia held localities excluded.",
   "methodology": "Immutable monthly freeze on the 1st of each month across all active desks and 50 states + DC. Active MLS listings and VA holds excluded before decile assignment. Graded strictly on voluntary arms-length sales recorded strictly after frozen_date at 90 and 180 day horizons.",
   "github_repo": "https://github.com/shinnjr/shinnslist-open-data",
   "summary": {
-    "total_cohorts": 2,
-    "monthly_prospective_cohorts": 1,
+    "total_cohorts": 3,
+    "monthly_prospective_cohorts": 2,
     "legacy_holdout_cohorts": 1,
-    "freetsa_verified_cohorts": 1,
-    "github_anchored_cohorts": 1,
+    "freetsa_verified_cohorts": 2,
+    "github_anchored_cohorts": 2,
     "graded_90d_cohorts": 0,
     "graded_180d_cohorts": 0,
-    "latest_cohort_id": "2026-12",
-    "latest_total_parcels": 1491057,
+    "latest_cohort_id": "2027-01",
+    "latest_total_parcels": 1490645,
     "latest_states_count": 51,
     "latest_counties_count": 3140,
-    "latest_active_listing_excluded_n": 0,
-    "latest_active_listing_feed_rows_checked": 219,
-    "latest_active_listing_feed_states_count": 15
+    "latest_active_listing_excluded_n": 5,
+    "latest_active_listing_feed_rows_checked": 808,
+    "latest_active_listing_feed_states_count": 14
   },
   "cohorts": [
+    {
+      "cohort_id": "2027-01",
+      "cohort_kind": "monthly_prospective",
+      "has_deciles": true,
+      "has_desk_slug": true,
+      "frozen_date": "2027-01-01",
+      "frozen_at_utc": "2027-01-01T11:15:09Z",
+      "total_parcels": 1490645,
+      "states_count": 51,
+      "counties_count": 3140,
+      "active_listing_excluded_n": 5,
+      "active_listing_feed_rows_checked": 808,
+      "active_listing_feed_states_count": 14,
+      "va_held_excluded_n": 1406,
+      "merkle_root_sha256": "83d2bf9ccd90f197f7edb7d7bd6792416e45f8ce611c6edb0244ec1b4acab3b6",
+      "hashes_file_sha256": "fd0de61b10c1f3cc506009f4bc91e3c6708a6d797dfce5ce92cec19a7f8b2f1d",
+      "freetsa_verified": true,
+      "freetsa_timestamp_utc": "Jan  1 11:17:35.913 2027 GMT",
+      "github_anchored": true,
+      "github_commit_sha": null,
+      "github_anchor_url": null,
+      "audit_kit_urls": {
+        "commitment_json": "/api/proof/audit-kit/prospective/2027-01/commitment.json",
+        "commitment_tsr": "/api/proof/audit-kit/prospective/2027-01/commitment.tsr",
+        "cacert_pem": "/api/proof/audit-kit/prospective/2027-01/cacert.pem",
+        "tsa_crt": "/api/proof/audit-kit/prospective/2027-01/tsa.crt"
+      },
+      "horizons": {
+        "90d": {
+          "status": "maturing",
+          "horizon_days": 90,
+          "days_elapsed": 0,
+          "days_remaining": 90,
+          "matures_on_date": "2027-04-01",
+          "interim_observed_sales": 0,
+          "interim_note": "Interim count only, non-final until day 90 maturation."
+        },
+        "180d": {
+          "status": "maturing",
+          "horizon_days": 180,
+          "days_elapsed": 0,
+          "days_remaining": 180,
+          "matures_on_date": "2027-06-30",
+          "interim_observed_sales": 0,
+          "interim_note": "Interim count only, non-final until day 180 maturation."
+        }
+      }
+    },
     {
       "cohort_id": "2026-12",
       "cohort_kind": "monthly_prospective",
@@ -41,8 +89,8 @@
       "freetsa_verified": true,
       "freetsa_timestamp_utc": "Dec 30 08:17:51.338 2026 GMT",
       "github_anchored": true,
-      "github_commit_sha": null,
-      "github_anchor_url": null,
+      "github_commit_sha": "c8c601893b9e27a0ac899c1144263971b04c1415",
+      "github_anchor_url": "https://github.com/shinnjr/shinnslist-open-data/commit/c8c601893b9e27a0ac899c1144263971b04c1415",
       "audit_kit_urls": {
         "commitment_json": "/api/proof/audit-kit/prospective/2026-12/commitment.json",
         "commitment_tsr": "/api/proof/audit-kit/prospective/2026-12/commitment.tsr",
@@ -53,8 +101,8 @@
         "90d": {
           "status": "maturing",
           "horizon_days": 90,
-          "days_elapsed": 0,
-          "days_remaining": 90,
+          "days_elapsed": 2,
+          "days_remaining": 88,
           "matures_on_date": "2027-03-30",
           "interim_observed_sales": 0,
           "interim_note": "Interim count only, non-final until day 90 maturation."
@@ -62,8 +110,8 @@
         "180d": {
           "status": "maturing",
           "horizon_days": 180,
-          "days_elapsed": 0,
-          "days_remaining": 180,
+          "days_elapsed": 2,
+          "days_remaining": 178,
           "matures_on_date": "2027-06-28",
           "interim_observed_sales": 0,
           "interim_note": "Interim count only, non-final until day 180 maturation."
@@ -81,8 +129,8 @@
       "states_count": 51,
       "counties_count": 1684,
       "active_listing_excluded_n": 0,
-      "active_listing_feed_rows_checked": 219,
-      "active_listing_feed_states_count": 15,
+      "active_listing_feed_rows_checked": 808,
+      "active_listing_feed_states_count": 14,
       "va_held_excluded_n": 0,
       "merkle_root_sha256": null,
       "hashes_file_sha256": null,
@@ -96,8 +144,8 @@
         "90d": {
           "status": "maturing",
           "horizon_days": 90,
-          "days_elapsed": 9,
-          "days_remaining": 81,
+          "days_elapsed": 11,
+          "days_remaining": 79,
           "matures_on_date": "2027-03-21",
           "interim_observed_sales": 27,
           "interim_note": "Interim count only, non-final until day 90 maturation."
@@ -105,8 +153,8 @@
         "180d": {
           "status": "maturing",
           "horizon_days": 180,
-          "days_elapsed": 9,
-          "days_remaining": 171,
+          "days_elapsed": 11,
+          "days_remaining": 169,
           "matures_on_date": "2027-06-19",
           "interim_observed_sales": 27,
           "interim_note": "Interim count only, non-final until day 180 maturation."
